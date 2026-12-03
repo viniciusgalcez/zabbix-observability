@@ -1,0 +1,500 @@
+{
+  "SCL-URD-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - gi2/0/12",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi2/0/12"
+    }
+  },
+  "FIA-CPD-SW01": {
+    "gi1/0/48": {
+      "alias": "UPLINK-SW-TPLINK",
+      "kind": "uplink",
+      "peer": "",
+      "peerIf": ""
+    }
+  },
+  "FIA-ARM-SW01": {
+    "gi1/0/24": {
+      "alias": "UPLINK-SW-TPLINK",
+      "kind": "uplink",
+      "peer": "",
+      "peerIf": ""
+    }
+  },
+  "SCL-ACA-SW01": {
+    "te1/0/2": {
+      "alias": "Uplink SCL-CLD-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "SCL-CLD-SW01",
+      "peerIf": "te1/0/1"
+    },
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - te3/0/10",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te3/0/10"
+    },
+    "gi1/0/8": {
+      "alias": "Uplink (SCL-CLD-SW01)",
+      "kind": "uplink",
+      "peer": "SCL-CLD-SW01",
+      "peerIf": ""
+    }
+  },
+  "BGP-TEC-SW02": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/7",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/7"
+    }
+  },
+  "SCL-EXP-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - gi1/0/12",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi1/0/12"
+    }
+  },
+  "BGP-REV-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/5",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/5"
+    }
+  },
+  "BGP-TEC-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/8",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/8"
+    }
+  },
+  "BGP-ACA-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/6",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/6"
+    }
+  },
+  "BGP-CPD-SW01": {
+    "te2/0/4": {
+      "alias": "Uplink BGP-EXP-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-EXP-SW01",
+      "peerIf": "te1/0/1"
+    },
+    "te2/0/2": {
+      "alias": "Uplink BGP-PRT-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-PRT-SW01",
+      "peerIf": "te1/0/1"
+    },
+    "te3/0/7": {
+      "alias": "Uplink BGP-TEC-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "te2/0/3": {
+      "alias": "Uplink BGP-ADM-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-ADM-SW01",
+      "peerIf": "te1/0/1"
+    },
+    "te3/0/9": {
+      "alias": "Uplink BGP-TEC-SW03 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW03",
+      "peerIf": "te1/0/2"
+    },
+    "te3/0/3": {
+      "alias": "Uplink BGP-ADM-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-ADM-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "te2/0/6": {
+      "alias": "Uplink BGP-ACA-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-ACA-SW01",
+      "peerIf": "te1/0/1"
+    },
+    "te2/0/10": {
+      "alias": "Uplink BGP-TEC-SW04 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW04",
+      "peerIf": "te1/0/1"
+    },
+    "te1/0/3": {
+      "alias": "Uplink BGP-CPD-SW03 - te1/0/23",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW03",
+      "peerIf": "te1/0/23"
+    },
+    "te2/0/1": {
+      "alias": "Uplink BGP-CPD-SW02 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW02",
+      "peerIf": "te1/0/1"
+    },
+    "gi1/0/47": {
+      "alias": "Uplink BGP-CPD-SW02 - gi2/0/24",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW02",
+      "peerIf": "gi2/0/24"
+    },
+    "po2": {
+      "alias": "Uplink BGP-CPD-SW02 - gi1/0/24, gi2/0/24",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW02",
+      "peerIf": "gi1/0/24, gi2/0/24"
+    },
+    "te3/0/8": {
+      "alias": "Uplink BGP-TEC-SW02 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW02",
+      "peerIf": "te1/0/2"
+    },
+    "te3/0/5": {
+      "alias": "Uplink BGP-REV-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-REV-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "te3/0/10": {
+      "alias": "Uplink BGP-TEC-SW04 - te1/0/2",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW04",
+      "peerIf": "te1/0/2"
+    },
+    "te2/0/7": {
+      "alias": "Uplink BGP-TEC-SW02 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW02",
+      "peerIf": "te1/0/1"
+    },
+    "te2/0/9": {
+      "alias": "Uplink BGP-TEC-SW03 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-TEC-SW03",
+      "peerIf": "te1/0/1"
+    },
+    "po4": {
+      "alias": "LAG_WAN_FW1",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po6": {
+      "alias": "LAG_WAN_FW2",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po3": {
+      "alias": "LAG_LAN_FW1",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    },
+    "po7": {
+      "alias": "LAG_LAN_FW1",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    },
+    "po5": {
+      "alias": "LAG_LAN_FW2",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    },
+    "po8": {
+      "alias": "LAG_LAN_FW2",
+      "kind": "uplink",
+      "peer": "BGP-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    }
+  },
+  "SCL-TIN-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - te3/0/1",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te3/0/1"
+    }
+  },
+  "SCL-TEC1-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - gi1/0/13",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi1/0/13"
+    }
+  },
+  "BGP-CPD-SW02": {
+    "gi1/0/48": {
+      "alias": "Uplink BGP-CPD-SW01 - te1/0/4",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te1/0/4"
+    },
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te1/0/4",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te1/0/4"
+    }
+  },
+  "SCL-MAN-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - gi2/0/10",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi2/0/10"
+    },
+    "te1/0/2": {
+      "alias": "Uplink SCL-CLD-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "SCL-CLD-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "gi1/0/46": {
+      "alias": "SCL-CLD-SW01 - gi1/0/22",
+      "kind": "peer",
+      "peer": "SCL-CLD-SW01",
+      "peerIf": "gi1/0/22"
+    }
+  },
+  "SCL-CPD-SW02": {
+    "te1/0/3": {
+      "alias": "Uplink SCL-CPD-SW01 - te1/0/4",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te1/0/4"
+    }
+  },
+  "BGP-ADM-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/3",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/3"
+    }
+  },
+  "BGP-POR-SW01": {
+    "te1/0/2": {
+      "alias": "Uplink BGP-CPD-SW01 - gi1/0/8",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "gi1/0/8"
+    },
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te1/0/1",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te1/0/1"
+    }
+  },
+  "SCL-TEC2-SW02": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-TEC2-SW01 - te1/0/3",
+      "kind": "uplink",
+      "peer": "SCL-TEC2-SW01",
+      "peerIf": "te1/0/3"
+    },
+    "te1/0/2": {
+      "alias": "Uplink SCL-TEC2-SW02 - te1/0/3",
+      "kind": "uplink",
+      "peer": "SCL-TEC2-SW02",
+      "peerIf": "te1/0/3"
+    }
+  },
+  "SCL-TEC1-SW02": {
+    "te1/0/3": {
+      "alias": "Uplink SCL-CPD-SW01 - gi1/0/10",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi1/0/10"
+    },
+    "gi2/0/47": {
+      "alias": "SCL-TEC1-SW04 - gi1/0/24",
+      "kind": "peer",
+      "peer": "SCL-TEC1-SW04",
+      "peerIf": "gi1/0/24"
+    }
+  },
+  "SCL-TIN-SW02": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - te3/0/2",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te3/0/2"
+    }
+  },
+  "SCL-DRH-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - te2/0/1",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te2/0/1"
+    }
+  },
+  "BGP-TEC-SW04": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/10",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/10"
+    }
+  },
+  "SCL-ALM-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-CPD-SW01 - te3/0/4",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "te3/0/4"
+    }
+  },
+  "BGP-EXP-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/4",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/4"
+    }
+  },
+  "BGP-TEC-SW03": {
+    "te1/0/1": {
+      "alias": "Uplink BGP-CPD-SW01 - te2/0/9",
+      "kind": "uplink",
+      "peer": "BGP-CPD-SW01",
+      "peerIf": "te2/0/9"
+    }
+  },
+  "SCL-TEC1-SW04": {
+    "gi1/0/48": {
+      "alias": "Uplink SCL-CPD-SW01 - gi2/0/15",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi2/0/15"
+    }
+  },
+  "SCL-TEC2-SW01": {
+    "te1/0/4": {
+      "alias": "Uplink SCL-CPD-SW01 - gi1/0/11",
+      "kind": "uplink",
+      "peer": "SCL-CPD-SW01",
+      "peerIf": "gi1/0/11"
+    }
+  },
+  "SPO-CPD-SW01": {
+    "po1": {
+      "alias": "Uplink SPO-CPD-SW02 - gi1/0/47-48",
+      "kind": "uplink",
+      "peer": "SPO-CPD-SW02",
+      "peerIf": "gi1/0/47-48"
+    },
+    "gi1/0/47": {
+      "alias": "Uplink SPO-CPD-SW02 - gi1/0/47",
+      "kind": "uplink",
+      "peer": "SPO-CPD-SW02",
+      "peerIf": "gi1/0/47"
+    },
+    "gi1/0/48": {
+      "alias": "Uplink SPO-CPD-SW02 - gi1/0/48",
+      "kind": "uplink",
+      "peer": "SPO-CPD-SW02",
+      "peerIf": "gi1/0/48"
+    },
+    "po3": {
+      "alias": "LAG3_WAN_FW1",
+      "kind": "uplink",
+      "peer": "SPO-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po4": {
+      "alias": "LAG4_LAN_FW1",
+      "kind": "uplink",
+      "peer": "SPO-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    },
+    "po6": {
+      "alias": "LAG6_WAN_FW2",
+      "kind": "uplink",
+      "peer": "SPO-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po7": {
+      "alias": "LAG7_LAN_FW2",
+      "kind": "uplink",
+      "peer": "SPO-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    }
+  },
+  "SCL-CPD-SW01": {
+    "gi2/0/15": {
+      "alias": "SCL-TEC1-SW06 - gi1/0/48",
+      "kind": "peer",
+      "peer": "SCL-TEC1-SW06",
+      "peerIf": "gi1/0/48"
+    },
+    "te3/0/7": {
+      "alias": "SCL-TEC2-SW01 - gi1/0/48",
+      "kind": "peer",
+      "peer": "SCL-TEC2-SW01",
+      "peerIf": "gi1/0/48"
+    },
+    "po5": {
+      "alias": "LAG5_WAN_FW1",
+      "kind": "uplink",
+      "peer": "SCL-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po7": {
+      "alias": "LAG7_WAN_FW2",
+      "kind": "uplink",
+      "peer": "SCL-CPD-FW01",
+      "peerIf": "AGGR_WAN"
+    },
+    "po2": {
+      "alias": "LAG2_LAN_FW1",
+      "kind": "uplink",
+      "peer": "SCL-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    },
+    "po3": {
+      "alias": "LAG3_LAN_FW2",
+      "kind": "uplink",
+      "peer": "SCL-CPD-FW01",
+      "peerIf": "AGGR_LAN"
+    }
+  },
+  "SCL-CLD-SW01": {
+    "te1/0/1": {
+      "alias": "Uplink SCL-ACA-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "SCL-ACA-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "te1/0/2": {
+      "alias": "Uplink SCL-MAN-SW01 - te1/0/2",
+      "kind": "uplink",
+      "peer": "SCL-MAN-SW01",
+      "peerIf": "te1/0/2"
+    },
+    "po1": {
+      "alias": "UpLink (Acabamento e Manutenção)",
+      "kind": "uplink",
+      "peer": "SCL-ACA-SW01 / SCL-MAN-SW01",
+      "peerIf": ""
+    }
+  }
+}

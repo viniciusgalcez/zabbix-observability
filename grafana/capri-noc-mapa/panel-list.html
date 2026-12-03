@@ -1,0 +1,190 @@
+<style id="capri-noc-theme">
+html,body,.grafana-app,.main-view,.page-dashboard,.dashboard-container,
+.dashboard-scroll,.react-grid-layout,[class*="page-content"],
+[class*="DashboardPage"],[class*="scrollbar-view"]{background:#000!important}
+.react-grid-item>div,.panel-container,[class*="panel-container"],[data-viz-panel-key],section[data-panelid]{
+  border-radius:14px!important;overflow:hidden!important}
+.panel-container,[class*="PanelContainer"],.react-grid-item .panel,div[data-panelid]{
+  background:#0A0A0A!important;border:1px solid #1A1A1A!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)!important}
+[class*="panel-title"],[class*="PanelHeader"],.panel-title{background:transparent!important;border:none!important}
+[class*="panel-content"],.panel-content{background:#0A0A0A!important}
+footer,[class*="sidemenu"],[class*="submenu"],.sidemenu{background:#000!important;border-color:#1A1A1A!important}
+</style><style>
+#capri-loc{box-sizing:border-box;width:100%;height:100%;margin:0;padding:0;background:#0A0A0A;color:#F2F2F2;font-family:"Segoe UI",Arial,Helvetica,sans-serif;display:flex;flex-direction:column;overflow:hidden;border-radius:12px;border:1px solid #1A1A1A}
+#capri-loc *{box-sizing:border-box}
+#capri-loc .loc-h{padding:12px 14px;border-bottom:1px solid #1A1A1A;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#8A8A8A;display:flex;justify-content:space-between;align-items:center}
+#capri-loc .loc-h .tag{color:#22C55E;font-size:9px;letter-spacing:.12em}
+#capri-loc .loc-cols,#capri-loc .loc-row{display:grid;grid-template-columns:52px minmax(110px,1.2fr) 56px 78px minmax(90px,1fr);gap:8px;align-items:center;padding:0 14px;width:100%}
+#capri-loc .loc-cols{padding-top:8px;padding-bottom:8px;border-bottom:1px solid #1A1A1A;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#666}
+#capri-loc .loc-row{padding-top:11px;padding-bottom:11px;border-bottom:1px solid #141414;font-size:12px}
+#capri-loc .loc-row:last-child{border-bottom:none}
+#capri-loc .loc-row:hover{background:#111}
+#capri-loc .c{font-family:Consolas,"Courier New",monospace;font-weight:700;font-size:11px;white-space:nowrap}
+#capri-loc .c .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:middle}
+#capri-loc .n{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#capri-loc .a{font-size:10px;color:#8A8A8A;margin-top:2px;font-family:Consolas,"Courier New",monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#capri-loc .up{font-weight:700;font-size:15px;letter-spacing:.04em}
+#capri-loc .up.is-up{color:#22C55E}
+#capri-loc .up.is-down{color:#EF4444}
+#capri-loc .rtt{font-family:Consolas,"Courier New",monospace;font-size:14px;color:#A3A3A3;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+#capri-loc .rtt.ok{color:#22C55E}
+#capri-loc .rtt.warn{color:#EAB308}
+#capri-loc .rtt.bad{color:#EF4444}
+#capri-loc .ln{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
+#capri-loc .ln a{color:#F2F2F2;text-decoration:none;border-bottom:1px solid transparent}
+#capri-loc .ln a:hover{border-bottom-color:#CC3366;color:#fff}
+#capri-loc .sep{color:#555;margin:0 4px}
+</style>
+<div id="capri-loc">
+  <div class="loc-h"><span>Localidades</span><span class="tag">● AO VIVO</span></div>
+  <div class="loc-cols"><div>Site</div><div>Local / FW</div><div>UP</div><div>RTT</div><div>Links</div></div>
+  <div class="loc-row" data-code="BGP">
+        <div class="c"><span class="dot" style="background:#4FC3F7;box-shadow:0 0 10px #4FC3F766"></span>BGP</div>
+        <div class="meta"><div class="n">Braganca Paulista</div><div class="a">BGP-CPD-FW01</div></div>
+        <div class="up" data-up>—</div>
+        <div class="rtt" data-rtt>—</div>
+        <div class="ln"><a href="/d/capri-topo-logica?var-site=BGP">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=BGP-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=BGP-CPD-SW01">Switch</a><span class="sep">·</span><a href="/d/bgp-cpd-racks">Racks</a></div>
+      </div><div class="loc-row" data-code="SCL">
+        <div class="c"><span class="dot" style="background:#81C784;box-shadow:0 0 10px #81C78466"></span>SCL</div>
+        <div class="meta"><div class="n">Sao Carlos · Av. Faber</div><div class="a">SCL-CPD-FW01</div></div>
+        <div class="up" data-up>—</div>
+        <div class="rtt" data-rtt>—</div>
+        <div class="ln"><a href="/d/capri-topo-logica?var-site=SCL">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=SCL-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=SCL-CPD-SW01">Switch</a></div>
+      </div><div class="loc-row" data-code="FIA">
+        <div class="c"><span class="dot" style="background:#CE93D8;box-shadow:0 0 10px #CE93D866"></span>FIA</div>
+        <div class="meta"><div class="n">Sao Carlos · FIA</div><div class="a">FIA-CPD-FW01</div></div>
+        <div class="up" data-up>—</div>
+        <div class="rtt" data-rtt>—</div>
+        <div class="ln"><a href="/d/fortinet-cpd-fw-3d?var-host=FIA-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=FIA-CPD-SW01">Switch</a></div>
+      </div><div class="loc-row" data-code="SPO">
+        <div class="c"><span class="dot" style="background:#CC3366;box-shadow:0 0 10px #CC336666"></span>SPO</div>
+        <div class="meta"><div class="n">Sao Paulo · Av. Angelica</div><div class="a">SPO-CPD-FW01</div></div>
+        <div class="up" data-up>—</div>
+        <div class="rtt" data-rtt>—</div>
+        <div class="ln"><a href="/d/capri-topo-logica?var-site=SPO">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=SPO-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=SPO-CPD-SW01">Switch</a></div>
+      </div><div class="loc-row" data-code="DEN">
+        <div class="c"><span class="dot" style="background:#FFB74D;box-shadow:0 0 10px #FFB74D66"></span>DEN</div>
+        <div class="meta"><div class="n">Denim City · Bras</div><div class="a">DEN-CPD-FW01</div></div>
+        <div class="up" data-up>—</div>
+        <div class="rtt" data-rtt>—</div>
+        <div class="ln"><a href="/d/capri-topo-logica?var-site=DCT">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=DEN-CPD-FW01">Firewall</a></div>
+      </div>
+</div>
+<script>
+(function(){
+  var SITES = [{"code":"BGP","fw":"BGP-CPD-FW01","color":"#4FC3F7"},{"code":"SCL","fw":"SCL-CPD-FW01","color":"#81C784"},{"code":"FIA","fw":"FIA-CPD-FW01","color":"#CE93D8"},{"code":"SPO","fw":"SPO-CPD-FW01","color":"#CC3366"},{"code":"DEN","fw":"DEN-CPD-FW01","color":"#FFB74D"}];
+  var DS = { type: "alexanderzobnin-zabbix-datasource", uid: "PA67C5EADE9207728" };
+
+  function escRe(s){ return String(s).replace(/[.*+?^$()|[\]\\]/g, "\\$&"); }
+
+  function zbxQuery(host, item, refId){
+    return {
+      refId: refId,
+      datasource: DS,
+      schema: 12,
+      queryType: "0",
+      group: { filter: "/.*/" },
+      host: { filter: "/" + escRe(host) + "/" },
+      application: { filter: "" },
+      item: { filter: "/^" + escRe(item) + "$/" },
+      itemTag: { filter: "" },
+      proxy: { filter: "" },
+      trigger: { filter: "" },
+      tags: { filter: "" },
+      macro: { filter: "" },
+      textFilter: "",
+      mode: 0,
+      functions: [],
+      options: {
+        showDisabledItems: false,
+        skipEmptyValues: false,
+        disableDataAlignment: false,
+        useTrends: "default",
+        useZabbixValueMapping: false,
+        count: false,
+        legendFormat: "{{host}}"
+      },
+      resultFormat: "time_series"
+    };
+  }
+
+  function lastNumber(frame){
+    try {
+      var fields = frame.schema.fields || [];
+      var values = frame.data.values || [];
+      var idx = -1;
+      for (var i = 0; i < fields.length; i++) {
+        if (fields[i].type === "number" && fields[i].name !== "Time") { idx = i; break; }
+      }
+      if (idx < 0) {
+        for (var j = fields.length - 1; j >= 0; j--) {
+          if (fields[j].type === "number") { idx = j; break; }
+        }
+      }
+      if (idx < 0) return null;
+      var arr = values[idx] || [];
+      for (var k = arr.length - 1; k >= 0; k--) {
+        if (arr[k] !== null && arr[k] !== undefined && !isNaN(arr[k])) return Number(arr[k]);
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function fmtRtt(sec){
+    if (sec === null || sec === undefined || isNaN(sec)) return "—";
+    if (sec < 0.001) return (sec * 1e6).toFixed(0) + " µs";
+    if (sec < 1) return (sec * 1000).toFixed(2) + " ms";
+    return sec.toFixed(2) + " s";
+  }
+
+  function rttClass(sec){
+    if (sec === null || isNaN(sec)) return "";
+    if (sec >= 0.12) return "bad";
+    if (sec >= 0.05) return "warn";
+    return "ok";
+  }
+
+  function apply(code, ping, rtt){
+    var row = document.querySelector('#capri-loc .loc-row[data-code="' + code + '"]');
+    if (!row) return;
+    var upEl = row.querySelector("[data-up]");
+    var rttEl = row.querySelector("[data-rtt]");
+    if (upEl) {
+      if (ping === 1) { upEl.textContent = "UP"; upEl.className = "up is-up"; }
+      else if (ping === 0) { upEl.textContent = "DOWN"; upEl.className = "up is-down"; }
+      else { upEl.textContent = "—"; upEl.className = "up"; }
+    }
+    if (rttEl) {
+      rttEl.textContent = fmtRtt(rtt);
+      rttEl.className = "rtt " + rttClass(rtt);
+    }
+  }
+
+  async function refresh(){
+    var queries = [];
+    SITES.forEach(function(s, i){
+      queries.push(zbxQuery(s.fw, "ICMP ping", "P" + i));
+      queries.push(zbxQuery(s.fw, "ICMP response time", "R" + i));
+    });
+    try {
+      var res = await fetch("/api/ds/query", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ queries: queries, from: "now-15m", to: "now" })
+      });
+      var json = await res.json();
+      var results = json.results || {};
+      SITES.forEach(function(s, i){
+        var pingFrame = (results["P" + i] && results["P" + i].frames && results["P" + i].frames[0]) || null;
+        var rttFrame = (results["R" + i] && results["R" + i].frames && results["R" + i].frames[0]) || null;
+        apply(s.code, lastNumber(pingFrame), lastNumber(rttFrame));
+      });
+    } catch (e) {}
+  }
+
+  refresh();
+  setInterval(refresh, 10000);
+})();
+</script>

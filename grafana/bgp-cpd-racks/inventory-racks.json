@@ -1,0 +1,69 @@
+{
+  "site": "Braganca Paulista · CPD",
+  "notes": "Rack A = rede/switches · Rack B = servidores/QNAP · nobreak no chao entre os racks (fora).",
+  "floor": [
+    {
+      "host": "BGP-CPD-UPS01",
+      "role": "ups",
+      "model": "APC Smart-UPS 1500",
+      "label": "Nobreak",
+      "note": "No chao, entre os dois racks (fora do 19\"). Sensor ambiente APC = temperatura CPD.",
+      "metrics": {
+        "tempCpd": "Port 1 Temp 1: Temperature sensor",
+        "load": "Output load",
+        "battery": "Battery capacity",
+        "runtime": "Battery runtime remaining",
+        "vin": "Input voltage",
+        "battTemp": "Battery temperature"
+      },
+      "metricKeys": {
+        "tempCpd": "external.sensor.temperature[uioSensorStatusTemperatureDegC.1.1.1]",
+        "load": "output.load[upsHighPrecOutputLoad]",
+        "battery": "battery.capacity[upsHighPrecBatteryCapacity]",
+        "runtime": "battery.runtime_remaining[upsAdvBatteryRunTimeRemaining]",
+        "vin": "input.voltage[upsHighPrecInputLineVoltage]",
+        "battTemp": "battery.temperature[upsHighPrecBatteryTemperature]"
+      }
+    }
+  ],
+  "racks": [
+    {
+      "id": "A",
+      "name": "Rack A · Switches",
+      "heightU": 42,
+      "photo": "rack-a-face.jpg",
+      "description": "Firewall + switches Cisco (rede)",
+      "units": [
+        { "uStart": 42, "uHeight": 1, "host": "BGP-CPD-FW01", "role": "fw", "model": "FortiGate 90G", "link": "/d/fortinet-cpd-fw-3d?var-host=BGP-CPD-FW01" },
+        { "uStart": 41, "uHeight": 1, "host": null, "role": "cable", "model": "Cable mgmt", "link": null },
+        { "uStart": 40, "uHeight": 1, "host": "BGP-CPD-SW01", "role": "sw", "model": "CBS350-48P-4X", "link": "/d/cisco-sw-frontal?var-host=BGP-CPD-SW01" },
+        { "uStart": 39, "uHeight": 1, "host": null, "role": "cable", "model": "Cable mgmt", "link": null },
+        { "uStart": 38, "uHeight": 1, "host": "BGP-CPD-SW02", "role": "sw", "model": "CBS350-48P-4X", "link": "/d/cisco-sw-frontal?var-host=BGP-CPD-SW02" },
+        { "uStart": 37, "uHeight": 1, "host": null, "role": "cable", "model": "Cable mgmt", "link": null },
+        { "uStart": 36, "uHeight": 1, "host": "BGP-CPD-SW05", "role": "sw", "model": "Switch CPD", "link": "/d/cisco-sw-frontal?var-host=BGP-CPD-SW05" },
+        { "uStart": 35, "uHeight": 1, "host": null, "role": "cable", "model": "Cable mgmt", "link": null },
+        { "uStart": 1, "uHeight": 34, "host": null, "role": "blank", "model": "Espaco / reservado", "link": null }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Rack B · Servidores / QNAP",
+      "heightU": 42,
+      "photo": "rack-b-face.jpg",
+      "description": "Hyper-V, FREP, FAD e storages QNAP",
+      "units": [
+        { "uStart": 42, "uHeight": 2, "host": "BGP-SRV-FHV01", "role": "srv", "model": "Hyper-V 01 (Dell)", "link": null, "idrac": "IDRAC-BGP-SRV-FHV01" },
+        { "uStart": 40, "uHeight": 2, "host": "BGP-SRV-FHV02", "role": "srv", "model": "Hyper-V 02 (Dell)", "link": null, "idrac": "IDRAC-BGP-SRV-FHV02" },
+        { "uStart": 38, "uHeight": 2, "host": "BGP-SRV-FHV03", "role": "srv", "model": "Hyper-V 03 (Dell)", "link": null, "idrac": "IDRAC-BGP-SRV-FHV03" },
+        { "uStart": 36, "uHeight": 2, "host": "BGP-SRV-FREP", "role": "srv", "model": "FREP", "link": null, "idrac": "IDRAC-BGP-SRV-FREP" },
+        { "uStart": 34, "uHeight": 1, "host": "BGP-SRV-FAD01", "role": "srv", "model": "FAD01", "link": null },
+        { "uStart": 32, "uHeight": 1, "host": null, "role": "cable", "model": "Cable mgmt", "link": null },
+        { "uStart": 31, "uHeight": 1, "host": "BGP-NAS-Hyperv", "role": "nas", "model": "QNAP Hyper-V", "link": null },
+        { "uStart": 30, "uHeight": 1, "host": "BGP-NAS-DB", "role": "nas", "model": "QNAP DB", "link": null },
+        { "uStart": 29, "uHeight": 1, "host": "BGP-NAS-03", "role": "nas", "model": "QNAP 03", "link": null },
+        { "uStart": 28, "uHeight": 1, "host": "BGP-CPD-ST01", "role": "nas", "model": "ST01 / storage", "link": null },
+        { "uStart": 1, "uHeight": 27, "host": null, "role": "blank", "model": "Espaco inferior", "link": null }
+      ]
+    }
+  ]
+}

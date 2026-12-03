@@ -1,0 +1,102 @@
+{
+  "title": "Capricornio NOC Rede",
+  "region": "Sudeste · Sao Paulo",
+  "map": {
+    "tile": "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+    "attribution": "&copy; OpenStreetMap &copy; CARTO",
+    "defaultZoom": 8
+  },
+  "sites": [
+    {
+      "code": "BGP",
+      "name": "Braganca Paulista",
+      "address": "Braganca Paulista, SP",
+      "short": "BGP",
+      "lat": -22.9520235,
+      "lng": -46.5418586,
+      "role": "Planta / CPD principal",
+      "fw": "BGP-CPD-FW01",
+      "color": "#4FC3F7",
+      "hostFilter": "/^BGP-/",
+      "links": {
+        "topo": "/d/capri-topo-logica?var-site=BGP",
+        "fw": "/d/fortinet-cpd-fw-3d?var-host=BGP-CPD-FW01",
+        "sw": "/d/cisco-sw-frontal?var-host=BGP-CPD-SW01",
+        "racks": "/d/bgp-cpd-racks"
+      }
+    },
+    {
+      "code": "SCL",
+      "name": "Sao Carlos · Av. Faber",
+      "address": "Av. Faber / Faber-Castell, Sao Carlos, SP",
+      "short": "SCL",
+      "lat": -22.0439363,
+      "lng": -47.8776294,
+      "role": "Planta / CPD",
+      "fw": "SCL-CPD-FW01",
+      "color": "#81C784",
+      "hostFilter": "/^SCL-/",
+      "links": {
+        "topo": "/d/capri-topo-logica?var-site=SCL",
+        "fw": "/d/fortinet-cpd-fw-3d?var-host=SCL-CPD-FW01",
+        "sw": "/d/cisco-sw-frontal?var-host=SCL-CPD-SW01"
+      }
+    },
+    {
+      "code": "FIA",
+      "name": "Sao Carlos · FIA",
+      "address": "Fiacao / Sao Carlos, SP",
+      "short": "FIA",
+      "lat": -22.0268793,
+      "lng": -47.892807,
+      "role": "Unidade FIA",
+      "fw": "FIA-CPD-FW01",
+      "color": "#CE93D8",
+      "hostFilter": "/^FIA-/",
+      "links": {
+        "fw": "/d/fortinet-cpd-fw-3d?var-host=FIA-CPD-FW01",
+        "sw": "/d/cisco-sw-frontal?var-host=FIA-CPD-SW01"
+      }
+    },
+    {
+      "code": "SPO",
+      "name": "Sao Paulo · Av. Angelica",
+      "address": "Av. Angelica, Higienopolis, Sao Paulo, SP",
+      "short": "SPO",
+      "lat": -23.5458958,
+      "lng": -46.6577897,
+      "role": "Escritorio / CPD",
+      "fw": "SPO-CPD-FW01",
+      "color": "#CC3366",
+      "hostFilter": "/^SPO-(?!DCT)/",
+      "links": {
+        "topo": "/d/capri-topo-logica?var-site=SPO",
+        "fw": "/d/fortinet-cpd-fw-3d?var-host=SPO-CPD-FW01",
+        "sw": "/d/cisco-sw-frontal?var-host=SPO-CPD-SW01"
+      }
+    },
+    {
+      "code": "DEN",
+      "name": "Denim City · Bras",
+      "address": "Bras, Sao Paulo, SP",
+      "short": "DEN",
+      "lat": -23.5451136,
+      "lng": -46.6163224,
+      "role": "Unidade Denim City",
+      "fw": "DEN-CPD-FW01",
+      "color": "#FFB74D",
+      "hostFilter": "/^(DEN-|SPO-DCT)/",
+      "links": {
+        "topo": "/d/capri-topo-logica?var-site=DCT",
+        "fw": "/d/fortinet-cpd-fw-3d?var-host=DEN-CPD-FW01"
+      }
+    }
+  ],
+  "arcs": [
+    ["BGP", "SCL"],
+    ["BGP", "SPO"],
+    ["SCL", "FIA"],
+    ["SPO", "DEN"],
+    ["SCL", "SPO"]
+  ]
+}

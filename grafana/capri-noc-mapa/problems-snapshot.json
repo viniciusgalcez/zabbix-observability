@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-02 16:28 America/Sao_Paulo",
+  "source": "problem_active_get severities 2,4,5",
+  "problems": [
+    {
+      "eventid": "19815159",
+      "host": "BGP-TRN-AP03",
+      "name": "Unavailable by ICMP ping",
+      "severity": 4,
+      "clock": 1796156475
+    },
+    {
+      "eventid": "19836538",
+      "host": "SCL-EXP-PB01",
+      "name": "Toner vazio: Toner em SCL-EXP-PB01",
+      "severity": 2,
+      "clock": 1796221228
+    }
+  ]
+}

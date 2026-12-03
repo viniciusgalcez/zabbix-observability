@@ -1,0 +1,5578 @@
+{
+  "generatedAt": "2026-12-02T15:15:43.058Z",
+  "nextUiStep": {
+    "tipEnrich": [
+      "alias",
+      "peer",
+      "peerIf",
+      "kind",
+      "lagFromSnmpAlias"
+    ],
+    "addTablePanel": {
+      "filter": "/^Interface .*((Operational status)|(Speed)|(Bits received)|(Bits sent)|(packets with errors))$/",
+      "host": "$host",
+      "group": "/.*/",
+      "schema": 12
+    },
+    "doNot": [
+      "inventOperStatusOnLed",
+      "paintDownAsUp"
+    ]
+  },
+  "byHost": {
+    "BGP-CPD-SW01": {
+      "1": {
+        "zabbixIf": "1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "2": {
+        "zabbixIf": "2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "4": {
+        "zabbixIf": "4",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "6": {
+        "zabbixIf": "6",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "8": {
+        "zabbixIf": "8",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "10": {
+        "zabbixIf": "10",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "14": {
+        "zabbixIf": "14",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "23": {
+        "zabbixIf": "23",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "50": {
+        "zabbixIf": "50",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "51": {
+        "zabbixIf": "51",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "52": {
+        "zabbixIf": "52",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "53": {
+        "zabbixIf": "53",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "70": {
+        "zabbixIf": "70",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "100": {
+        "zabbixIf": "100",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "112": {
+        "zabbixIf": "112",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "114": {
+        "zabbixIf": "114",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "115": {
+        "zabbixIf": "115",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "200": {
+        "zabbixIf": "200",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "310": {
+        "zabbixIf": "310",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "gi1/0/1": {
+        "zabbixIf": "gi1/0/1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/2": {
+        "zabbixIf": "gi1/0/2",
+        "alias": "BGP-QUA-AP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/3": {
+        "zabbixIf": "gi1/0/3",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/4": {
+        "zabbixIf": "gi1/0/4",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/5": {
+        "zabbixIf": "gi1/0/5",
+        "alias": "Roteador Vivo",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/6": {
+        "zabbixIf": "gi1/0/6",
+        "alias": "BGP-CPD-UPS01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/14": {
+        "zabbixIf": "gi1/0/14",
+        "alias": "BGP-CPD-ST01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/15": {
+        "zabbixIf": "gi1/0/15",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/19": {
+        "zabbixIf": "gi1/0/19",
+        "alias": "BGP-SRV-FAD01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/22": {
+        "zabbixIf": "gi1/0/22",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/24": {
+        "zabbixIf": "gi1/0/24",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/26": {
+        "zabbixIf": "gi1/0/26",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/30": {
+        "zabbixIf": "gi1/0/30",
+        "alias": "LINK_HOSTFIBER",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/31": {
+        "zabbixIf": "gi1/0/31",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/33": {
+        "zabbixIf": "gi1/0/33",
+        "alias": "BGP-TRN-AP03",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/34": {
+        "zabbixIf": "gi1/0/34",
+        "alias": "BGP-RES-CTR13",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/35": {
+        "zabbixIf": "gi1/0/35",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/36": {
+        "zabbixIf": "gi1/0/36",
+        "alias": "BGP-QLD-TERM01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/37": {
+        "zabbixIf": "gi1/0/37",
+        "alias": "BGP-MAN-PB01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/38": {
+        "zabbixIf": "gi1/0/38",
+        "alias": "BGP-TRN-AP02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/39": {
+        "zabbixIf": "gi1/0/39",
+        "alias": "BGP-MAN-AP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/40": {
+        "zabbixIf": "gi1/0/40",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/42": {
+        "zabbixIf": "gi1/0/42",
+        "alias": "LAN2 Firewall 02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/43": {
+        "zabbixIf": "gi1/0/43",
+        "alias": "BGP-QLD-PB01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/44": {
+        "zabbixIf": "gi1/0/44",
+        "alias": "LAN1 Firewall 02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/46": {
+        "zabbixIf": "gi1/0/46",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/47": {
+        "zabbixIf": "gi1/0/47",
+        "alias": "Uplink BGP-CPD-SW02 - gi2/0/24",
+        "peer": "BGP-CPD-SW02",
+        "peerIf": "gi2/0/24",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/48": {
+        "zabbixIf": "gi1/0/48",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "te1/0/3": {
+        "zabbixIf": "te1/0/3",
+        "alias": "Uplink BGP-CPD-SW03 - te1/0/23",
+        "peer": "BGP-CPD-SW03",
+        "peerIf": "te1/0/23",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te1/0/4": {
+        "zabbixIf": "te1/0/4",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "te2/0/1": {
+        "zabbixIf": "te2/0/1",
+        "alias": "Uplink BGP-CPD-SW02 - te1/0/1",
+        "peer": "BGP-CPD-SW02",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te2/0/2": {
+        "zabbixIf": "te2/0/2",
+        "alias": "Uplink BGP-PRT-SW01 - te1/0/1",
+        "peer": "BGP-PRT-SW01",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te2/0/3": {
+        "zabbixIf": "te2/0/3",
+        "alias": "Uplink BGP-ADM-SW01 - te1/0/1",
+        "peer": "BGP-ADM-SW01",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te2/0/4": {
+        "zabbixIf": "te2/0/4",
+        "alias": "Uplink BGP-EXP-SW01 - te1/0/1",
+        "peer": "BGP-EXP-SW01",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te3/0/1": {
+        "zabbixIf": "te3/0/1",
+        "alias": "Uplink BGP-CPD-SW02 - te1/0/2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te3/0/2": {
+        "zabbixIf": "te3/0/2",
+        "alias": "Uplink BGP-PRT-SW01 - te1/0/2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te3/0/3": {
+        "zabbixIf": "te3/0/3",
+        "alias": "Uplink BGP-ADM-SW01 - te1/0/2",
+        "peer": "BGP-ADM-SW01",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "te3/0/4": {
+        "zabbixIf": "te3/0/4",
+        "alias": "Uplink BGP-EXP-SW01 - te1/0/2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "Po2": {
+        "zabbixIf": "Po2",
+        "alias": "Uplink BGP-CPD-SW02 - gi1/0/24, gi2/0/24",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po3": {
+        "zabbixIf": "Po3",
+        "alias": "LAG_LAN_FW1",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po4": {
+        "zabbixIf": "Po4",
+        "alias": "LAG_WAN_FW1",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po5": {
+        "zabbixIf": "Po5",
+        "alias": "LAG_LAN_FW2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po6": {
+        "zabbixIf": "Po6",
+        "alias": "LAG_WAN_FW2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po7": {
+        "zabbixIf": "Po7",
+        "alias": "LAG_LAN_FW1",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "Po8": {
+        "zabbixIf": "Po8",
+        "alias": "LAG_LAN_FW2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/5": {
+        "zabbixIf": "te2/0/5",
+        "alias": "Uplink BGP-REV-SW01 - te1/0/1",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/6": {
+        "zabbixIf": "te2/0/6",
+        "alias": "Uplink BGP-ACA-SW01 - te1/0/1",
+        "peer": "BGP-ACA-SW01",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/7": {
+        "zabbixIf": "te2/0/7",
+        "alias": "Uplink BGP-TEC-SW02 - te1/0/1",
+        "peer": "BGP-TEC-SW02",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/8": {
+        "zabbixIf": "te2/0/8",
+        "alias": "Uplink BGP-TEC-SW01 - te1/0/1",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/9": {
+        "zabbixIf": "te2/0/9",
+        "alias": "Uplink BGP-TEC-SW03 - te1/0/1",
+        "peer": "BGP-TEC-SW03",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/10": {
+        "zabbixIf": "te2/0/10",
+        "alias": "Uplink BGP-TEC-SW04 - te1/0/1",
+        "peer": "BGP-TEC-SW04",
+        "peerIf": "te1/0/1",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/11": {
+        "zabbixIf": "te2/0/11",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te2/0/13": {
+        "zabbixIf": "te2/0/13",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/5": {
+        "zabbixIf": "te3/0/5",
+        "alias": "Uplink BGP-REV-SW01 - te1/0/2",
+        "peer": "BGP-REV-SW01",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/6": {
+        "zabbixIf": "te3/0/6",
+        "alias": "Uplink BGP-ACA-SW01 - te1/0/2",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/7": {
+        "zabbixIf": "te3/0/7",
+        "alias": "Uplink BGP-TEC-SW01 - te1/0/2",
+        "peer": "BGP-TEC-SW01",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/8": {
+        "zabbixIf": "te3/0/8",
+        "alias": "Uplink BGP-TEC-SW02 - te1/0/2",
+        "peer": "BGP-TEC-SW02",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/9": {
+        "zabbixIf": "te3/0/9",
+        "alias": "Uplink BGP-TEC-SW03 - te1/0/2",
+        "peer": "BGP-TEC-SW03",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "te3/0/10": {
+        "zabbixIf": "te3/0/10",
+        "alias": "Uplink BGP-TEC-SW04 - te1/0/2",
+        "peer": "BGP-TEC-SW04",
+        "peerIf": "te1/0/2",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "loopback1": {
+        "zabbixIf": "loopback1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "stack-port": {
+        "zabbixIf": "stack-port",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      }
+    },
+    "BGP-ACA-SW01": {
+      "1": {
+        "zabbixIf": "1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "4": {
+        "zabbixIf": "4",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "6": {
+        "zabbixIf": "6",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "10": {
+        "zabbixIf": "10",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "14": {
+        "zabbixIf": "14",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "23": {
+        "zabbixIf": "23",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "100": {
+        "zabbixIf": "100",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "112": {
+        "zabbixIf": "112",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "114": {
+        "zabbixIf": "114",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "310": {
+        "zabbixIf": "310",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "gi1/0/1": {
+        "zabbixIf": "gi1/0/1",
+        "alias": "BGP-ACA-AP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/2": {
+        "zabbixIf": "gi1/0/2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/3": {
+        "zabbixIf": "gi1/0/3",
+        "alias": "BGP-EXP-AP08",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/4": {
+        "zabbixIf": "gi1/0/4",
+        "alias": "BGP-ACA-REP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/5": {
+        "zabbixIf": "gi1/0/5",
+        "alias": "BGP-EXP-AP07",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/6": {
+        "zabbixIf": "gi1/0/6",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/8": {
+        "zabbixIf": "gi1/0/8",
+        "alias": "BGP-QUA-AP02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/9": {
+        "zabbixIf": "gi1/0/9",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/11": {
+        "zabbixIf": "gi1/0/11",
+        "alias": "BGP-PCP-COLOR01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/12": {
+        "zabbixIf": "gi1/0/12",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/17": {
+        "zabbixIf": "gi1/0/17",
+        "alias": "BGP-ACA-UPS01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/18": {
+        "zabbixIf": "gi1/0/18",
+        "alias": "BGP-QLD-TERM02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/19": {
+        "zabbixIf": "gi1/0/19",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/20": {
+        "zabbixIf": "gi1/0/20",
+        "alias": "BGP-EXP-AP09",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/21": {
+        "zabbixIf": "gi1/0/21",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/22": {
+        "zabbixIf": "gi1/0/22",
+        "alias": "BGP-PCP-AP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/23": {
+        "zabbixIf": "gi1/0/23",
+        "alias": "BGP-ACA-REP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/24": {
+        "zabbixIf": "gi1/0/24",
+        "alias": "BGP-EXP-AP10",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/27": {
+        "zabbixIf": "gi1/0/27",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/29": {
+        "zabbixIf": "gi1/0/29",
+        "alias": "BGP-REV-TERM03",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/33": {
+        "zabbixIf": "gi1/0/33",
+        "alias": "BGP-PCP-TERM01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/35": {
+        "zabbixIf": "gi1/0/35",
+        "alias": "BGP-REV-AP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/38": {
+        "zabbixIf": "gi1/0/38",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/39": {
+        "zabbixIf": "gi1/0/39",
+        "alias": "BGP-REV-TERM04",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/41": {
+        "zabbixIf": "gi1/0/41",
+        "alias": "BGP-REV-TERM02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/42": {
+        "zabbixIf": "gi1/0/42",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/44": {
+        "zabbixIf": "gi1/0/44",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/45": {
+        "zabbixIf": "gi1/0/45",
+        "alias": "BGP-ACA-CLP02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/46": {
+        "zabbixIf": "gi1/0/46",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/47": {
+        "zabbixIf": "gi1/0/47",
+        "alias": "BGP-ACA-CLP01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi1/0/48": {
+        "zabbixIf": "gi1/0/48",
+        "alias": "BGP-REV-TERM02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "chassis"
+      },
+      "te1/0/1": {
+        "zabbixIf": "te1/0/1",
+        "alias": "Uplink BGP-CPD-SW01 - te2/0/6",
+        "peer": "BGP-CPD-SW01",
+        "peerIf": "te2/0/6",
+        "kind": "uplink",
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "duplex"
+        ],
+        "usableInTip": [
+          "alias",
+          "peer",
+          "peerIf",
+          "kind",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "duplex"
+        ],
+        "scope": "chassis"
+      },
+      "gi2/0/1": {
+        "zabbixIf": "gi2/0/1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/2": {
+        "zabbixIf": "gi2/0/2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/3": {
+        "zabbixIf": "gi2/0/3",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/4": {
+        "zabbixIf": "gi2/0/4",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/5": {
+        "zabbixIf": "gi2/0/5",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/9": {
+        "zabbixIf": "gi2/0/9",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/11": {
+        "zabbixIf": "gi2/0/11",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/12": {
+        "zabbixIf": "gi2/0/12",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/13": {
+        "zabbixIf": "gi2/0/13",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/14": {
+        "zabbixIf": "gi2/0/14",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/15": {
+        "zabbixIf": "gi2/0/15",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/16": {
+        "zabbixIf": "gi2/0/16",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/17": {
+        "zabbixIf": "gi2/0/17",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/18": {
+        "zabbixIf": "gi2/0/18",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/19": {
+        "zabbixIf": "gi2/0/19",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/20": {
+        "zabbixIf": "gi2/0/20",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "gi2/0/21": {
+        "zabbixIf": "gi2/0/21",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "duplex"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo"
+        ],
+        "usableInTable": [
+          "duplex"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "loopback1": {
+        "zabbixIf": "loopback1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "stack-port": {
+        "zabbixIf": "stack-port",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "bitsIn",
+          "bitsOut"
+        ],
+        "scope": "zabbix-logical"
+      }
+    },
+    "BGP-CPD-FW01": {
+      "port1": {
+        "zabbixIf": "port1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "port2": {
+        "zabbixIf": "port2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "portA": {
+        "zabbixIf": "a",
+        "alias": "HA-01",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "portB": {
+        "zabbixIf": "b",
+        "alias": "HA-02",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "x1": {
+        "zabbixIf": "x1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "AGGR_LAN": {
+        "zabbixIf": "AGGR_LAN",
+        "alias": "LAG-LAN",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "AGGR_WAN": {
+        "zabbixIf": "AGGR_WAN",
+        "alias": "LAG-WAN",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGP_AZ_W1_W1": {
+        "zabbixIf": "BGP_AZ_W1_W1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGP_AZ_W2_W1": {
+        "zabbixIf": "BGP_AZ_W2_W1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGP_SCL_FIACAO1": {
+        "zabbixIf": "BGP_SCL_FIACAO1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGP_SCL_FIACAO2": {
+        "zabbixIf": "BGP_SCL_FIACAO2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP1_BRAS-01": {
+        "zabbixIf": "BGPISP1_BRAS-01",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP1_MTZISP1": {
+        "zabbixIf": "BGPISP1_MTZISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP1_MTZISP2": {
+        "zabbixIf": "BGPISP1_MTZISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP1_SCLISP1": {
+        "zabbixIf": "BGPISP1_SCLISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP1_SCLISP2": {
+        "zabbixIf": "BGPISP1_SCLISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP2_BRAS-02": {
+        "zabbixIf": "BGPISP2_BRAS-02",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP2_MTZISP1": {
+        "zabbixIf": "BGPISP2_MTZISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP2_MTZISP2": {
+        "zabbixIf": "BGPISP2_MTZISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP2_SCLISP1": {
+        "zabbixIf": "BGPISP2_SCLISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "BGPISP2_SCLISP2": {
+        "zabbixIf": "BGPISP2_SCLISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-physical-extra"
+      },
+      "ISP1_CROSSCNT": {
+        "zabbixIf": "ISP1_CROSSCNT",
+        "alias": "ISP1-CROSSCONNECTION",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "ISP2_VIVO": {
+        "zabbixIf": "ISP2_VIVO",
+        "alias": "ISP2-VIVO",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "l2t.root": {
+        "zabbixIf": "l2t.root",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Loopback": {
+        "zabbixIf": "Loopback",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "LOOPBACK-MSS": {
+        "zabbixIf": "LOOPBACK-MSS",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "LUNA": {
+        "zabbixIf": "LUNA",
+        "alias": "VLAN_111",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "naf.root": {
+        "zabbixIf": "naf.root",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "REDE_HM": {
+        "zabbixIf": "REDE_HM",
+        "alias": "REDE_HM_120",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "ssl.root": {
+        "zabbixIf": "ssl.root",
+        "alias": "SSL VPN interface",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "SYSTEXTIL1ISP1": {
+        "zabbixIf": "SYSTEXTIL1ISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "SYSTEXTIL1ISP2": {
+        "zabbixIf": "SYSTEXTIL1ISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "SYSTEXTIL2ISP1": {
+        "zabbixIf": "SYSTEXTIL2ISP1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "SYSTEXTIL2ISP2": {
+        "zabbixIf": "SYSTEXTIL2ISP2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_2": {
+        "zabbixIf": "Vlan_2",
+        "alias": "SERVIDORES",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_4": {
+        "zabbixIf": "Vlan_4",
+        "alias": "IMPRESSORAS",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_6": {
+        "zabbixIf": "Vlan_6",
+        "alias": "COLETORES",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_8": {
+        "zabbixIf": "Vlan_8",
+        "alias": "REPOSITORIO_VEEAM",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_14": {
+        "zabbixIf": "Vlan_14",
+        "alias": "WLANCORP",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_23": {
+        "zabbixIf": "Vlan_23",
+        "alias": "GERENCIA",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_30": {
+        "zabbixIf": "Vlan_30",
+        "alias": "VLAN_30",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_52": {
+        "zabbixIf": "Vlan_52",
+        "alias": "L2L_HOSTFIBER",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_100": {
+        "zabbixIf": "Vlan_100",
+        "alias": "IOT",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_112": {
+        "zabbixIf": "Vlan_112",
+        "alias": "WLANGUEST",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_114": {
+        "zabbixIf": "Vlan_114",
+        "alias": "CFTV",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_115": {
+        "zabbixIf": "Vlan_115",
+        "alias": "TEARES",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_200": {
+        "zabbixIf": "Vlan_200",
+        "alias": "DMZ",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_310": {
+        "zabbixIf": "Vlan_310",
+        "alias": "TELEFONES",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan10": {
+        "zabbixIf": "Vlan10",
+        "alias": "VLANCORP",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN_CLIENT_W1": {
+        "zabbixIf": "VPN_CLIENT_W1",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN_CLIENT_W2": {
+        "zabbixIf": "VPN_CLIENT_W2",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN_DENIM-01": {
+        "zabbixIf": "VPN_DENIM-01",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN_DENIM-02": {
+        "zabbixIf": "VPN_DENIM-02",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      }
+    },
+    "DEN-CPD-FW01": {
+      "port1": {
+        "zabbixIf": "lan1",
+        "alias": "LAN-CORP",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "port2": {
+        "zabbixIf": "lan2",
+        "alias": "WLAN-CORP",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "port3": {
+        "zabbixIf": "lan3",
+        "alias": "ISP2-ALGAR_300MBPS",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "portA": {
+        "zabbixIf": "a",
+        "alias": "GERENCIA_LOCAL",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "wan": {
+        "zabbixIf": "wan",
+        "alias": "ISP1-FLEXUS_200MBPS",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp",
+          "tipoCatalogo",
+          "mediaCatalogo",
+          "velocidadeCatalogo",
+          "poeCatalogo",
+          "operStatusHint"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "chassis"
+      },
+      "l2t.root": {
+        "zabbixIf": "l2t.root",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Loopback": {
+        "zabbixIf": "Loopback",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "LOOPBACK-MSS": {
+        "zabbixIf": "LOOPBACK-MSS",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "naf.root": {
+        "zabbixIf": "naf.root",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "ssl.root": {
+        "zabbixIf": "ssl.root",
+        "alias": "SSL VPN interface",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "Vlan_23": {
+        "zabbixIf": "Vlan_23",
+        "alias": "GERENCIA",
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-BGP-01": {
+        "zabbixIf": "VPN-BGP-01",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-BGP-02": {
+        "zabbixIf": "VPN-BGP-02",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-MTZ-01": {
+        "zabbixIf": "VPN-MTZ-01",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-MTZ-02": {
+        "zabbixIf": "VPN-MTZ-02",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-SCL-01": {
+        "zabbixIf": "VPN-SCL-01",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      },
+      "VPN-SCL-02": {
+        "zabbixIf": "VPN-SCL-02",
+        "alias": null,
+        "peer": null,
+        "peerIf": null,
+        "kind": null,
+        "metrics": [
+          "operStatus",
+          "bitsIn",
+          "bitsOut",
+          "speed",
+          "errIn",
+          "errOut"
+        ],
+        "usableInTip": [
+          "aliasFromSnmp"
+        ],
+        "usableInTable": [
+          "operStatus",
+          "speed",
+          "bitsIn",
+          "bitsOut",
+          "errors"
+        ],
+        "scope": "zabbix-logical"
+      }
+    }
+  }
+}

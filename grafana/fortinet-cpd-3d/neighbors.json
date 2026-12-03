@@ -1,0 +1,1044 @@
+{
+    "SCL-CPD-SW02":  {
+                         "gi1/0/14":  {
+                                          "alias":  "Entrega de EPI (Seguranca",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Entrega de EPI (Seguranca"
+                                      },
+                         "gi2/0/36":  {
+                                          "alias":  "TV - Monitoramento",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "TV - Monitoramento"
+                                      }
+                     },
+    "SCL-TEC1-SW02":  {
+                          "gi1/0/1":  {
+                                          "alias":  "T810-057",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-057"
+                                      },
+                          "gi1/0/10":  {
+                                           "alias":  "T810-077",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-077"
+                                       },
+                          "gi1/0/11":  {
+                                           "alias":  "T910-121",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T910-121"
+                                       },
+                          "gi1/0/13":  {
+                                           "alias":  "T810-059",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-059"
+                                       },
+                          "gi1/0/14":  {
+                                           "alias":  "T810-058",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-058"
+                                       },
+                          "gi1/0/15":  {
+                                           "alias":  "T810-065",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-065"
+                                       },
+                          "gi1/0/16":  {
+                                           "alias":  "T810-066",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-066"
+                                       },
+                          "gi1/0/19":  {
+                                           "alias":  "T810-083",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-083"
+                                       },
+                          "gi1/0/2":  {
+                                          "alias":  "T810-088",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-088"
+                                      },
+                          "gi1/0/20":  {
+                                           "alias":  "T810-070",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-070"
+                                       },
+                          "gi1/0/21":  {
+                                           "alias":  "T810-074",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-074"
+                                       },
+                          "gi1/0/23":  {
+                                           "alias":  "T810-082",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-082"
+                                       },
+                          "gi1/0/24":  {
+                                           "alias":  "T810-080",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-080"
+                                       },
+                          "gi1/0/26":  {
+                                           "alias":  "T810-090",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-090"
+                                       },
+                          "gi1/0/28":  {
+                                           "alias":  "T810-052",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-052"
+                                       },
+                          "gi1/0/29":  {
+                                           "alias":  "T810-056",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-056"
+                                       },
+                          "gi1/0/31":  {
+                                           "alias":  "T810-071",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-071"
+                                       },
+                          "gi1/0/33":  {
+                                           "alias":  "T810-067",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-067"
+                                       },
+                          "gi1/0/34":  {
+                                           "alias":  "T810-086",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-086"
+                                       },
+                          "gi1/0/35":  {
+                                           "alias":  "T810-068",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-068"
+                                       },
+                          "gi1/0/36":  {
+                                           "alias":  "T810-087",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-087"
+                                       },
+                          "gi1/0/37":  {
+                                           "alias":  "T810-076",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-076"
+                                       },
+                          "gi1/0/38":  {
+                                           "alias":  "T810-085",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-085"
+                                       },
+                          "gi1/0/39":  {
+                                           "alias":  "T810-061",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-061"
+                                       },
+                          "gi1/0/4":  {
+                                          "alias":  "T810-073",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-073"
+                                      },
+                          "gi1/0/40":  {
+                                           "alias":  "T810-095",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-095"
+                                       },
+                          "gi1/0/41":  {
+                                           "alias":  "T810-078",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-078"
+                                       },
+                          "gi1/0/42":  {
+                                           "alias":  "T810-093",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-093"
+                                       },
+                          "gi1/0/44":  {
+                                           "alias":  "T810-072",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-072"
+                                       },
+                          "gi1/0/45":  {
+                                           "alias":  "T810-063",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-063"
+                                       },
+                          "gi1/0/5":  {
+                                          "alias":  "T810-060",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-060"
+                                      },
+                          "gi1/0/6":  {
+                                          "alias":  "T810-089",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-089"
+                                      },
+                          "gi1/0/8":  {
+                                          "alias":  "T810-075",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-075"
+                                      },
+                          "gi2/0/1":  {
+                                          "alias":  "T810-109",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-109"
+                                      },
+                          "gi2/0/10":  {
+                                           "alias":  "T810-096",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-096"
+                                       },
+                          "gi2/0/12":  {
+                                           "alias":  "T810-105",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-105"
+                                       },
+                          "gi2/0/15":  {
+                                           "alias":  "T810-099",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-099"
+                                       },
+                          "gi2/0/16":  {
+                                           "alias":  "T810-102",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-102"
+                                       },
+                          "gi2/0/18":  {
+                                           "alias":  "T810-091",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-091"
+                                       },
+                          "gi2/0/20":  {
+                                           "alias":  "T810-101",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-101"
+                                       },
+                          "gi2/0/22":  {
+                                           "alias":  "T810-114",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-114"
+                                       },
+                          "gi2/0/24":  {
+                                           "alias":  "SCL-TEC1-AP03",
+                                           "kind":  "ap",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-AP03"
+                                       },
+                          "gi2/0/25":  {
+                                           "alias":  "T810-107",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-107"
+                                       },
+                          "gi2/0/26":  {
+                                           "alias":  "T810-106",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-106"
+                                       },
+                          "gi2/0/27":  {
+                                           "alias":  "T810-110",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-110"
+                                       },
+                          "gi2/0/28":  {
+                                           "alias":  "T810-104",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-104"
+                                       },
+                          "gi2/0/29":  {
+                                           "alias":  "T810-118",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-118"
+                                       },
+                          "gi2/0/3":  {
+                                          "alias":  "T810-108",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-108"
+                                      },
+                          "gi2/0/37":  {
+                                           "alias":  "T810-100",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-100"
+                                       },
+                          "gi2/0/4":  {
+                                          "alias":  "T810-103",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-103"
+                                      },
+                          "gi2/0/45":  {
+                                           "alias":  "SCL-TEC1-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS02"
+                                       },
+                          "gi2/0/46":  {
+                                           "alias":  "T910-120",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T910-120"
+                                       },
+                          "gi2/0/47":  {
+                                           "alias":  "SCL-TEC1-SW04 - gi1/0/24",
+                                           "kind":  "switch",
+                                           "peerIf":  "gi1/0/24",
+                                           "peer":  "SCL-TEC1-SW04"
+                                       },
+                          "gi2/0/5":  {
+                                          "alias":  "T810-117",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-117"
+                                      },
+                          "gi2/0/6":  {
+                                          "alias":  "T810-111",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-111"
+                                      },
+                          "gi2/0/8":  {
+                                          "alias":  "T910-115",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T910-115"
+                                      },
+                          "gi2/0/9":  {
+                                          "alias":  "T810-079",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-079"
+                                      },
+                          "te1/0/3":  {
+                                          "alias":  "Uplink SCL-CPD-SW01 - gi1/0/10",
+                                          "kind":  "uplink",
+                                          "peerIf":  "gi1/0/10",
+                                          "peer":  "SCL-CPD-SW01"
+                                      }
+                      },
+    "SCL-TEC1-SW03":  {
+                          "gi1/0/1":  {
+                                          "alias":  "T810-025",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-025"
+                                      },
+                          "gi1/0/10":  {
+                                           "alias":  "Tecelagem 1 - lado de fora",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tecelagem 1 - lado de fora"
+                                       },
+                          "gi1/0/13":  {
+                                           "alias":  "T810-047",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-047"
+                                       },
+                          "gi1/0/14":  {
+                                           "alias":  "SCL-TEC1-UPS01",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS01"
+                                       },
+                          "gi1/0/16":  {
+                                           "alias":  "SCL-TEC-D05",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC-D05"
+                                       },
+                          "gi1/0/18":  {
+                                           "alias":  "T810-051",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-051"
+                                       },
+                          "gi1/0/2":  {
+                                          "alias":  "T810-023",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-023"
+                                      },
+                          "gi1/0/20":  {
+                                           "alias":  "T810-069",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-069"
+                                       },
+                          "gi1/0/21":  {
+                                           "alias":  "T810-031",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-031"
+                                       },
+                          "gi1/0/22":  {
+                                           "alias":  "T810-048",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-048"
+                                       },
+                          "gi1/0/5":  {
+                                          "alias":  "T810-015",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-015"
+                                      },
+                          "gi1/0/7":  {
+                                          "alias":  "T810-026",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-026"
+                                      },
+                          "gi1/0/8":  {
+                                          "alias":  "T810-050",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-050"
+                                      },
+                          "gi2/0/11":  {
+                                           "alias":  "T810-009",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-009"
+                                       },
+                          "gi2/0/12":  {
+                                           "alias":  "T810-012",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-012"
+                                       },
+                          "gi2/0/13":  {
+                                           "alias":  "T810-008",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-008"
+                                       },
+                          "gi2/0/14":  {
+                                           "alias":  "T810-035",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-035"
+                                       },
+                          "gi2/0/16":  {
+                                           "alias":  "T810-053",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-053"
+                                       },
+                          "gi2/0/17":  {
+                                           "alias":  "T810-017",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-017"
+                                       },
+                          "gi2/0/18":  {
+                                           "alias":  "T810-038",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-038"
+                                       },
+                          "gi2/0/22":  {
+                                           "alias":  "T810-018",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-018"
+                                       },
+                          "gi2/0/23":  {
+                                           "alias":  "T810-016",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-016"
+                                       },
+                          "gi2/0/24":  {
+                                           "alias":  "T810-006",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-006"
+                                       },
+                          "gi2/0/28":  {
+                                           "alias":  "T810-030",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-030"
+                                       },
+                          "gi2/0/29":  {
+                                           "alias":  "T810-020",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-020"
+                                       },
+                          "gi2/0/3":  {
+                                          "alias":  "T810-004",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-004"
+                                      },
+                          "gi2/0/30":  {
+                                           "alias":  "T810-019",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-019"
+                                       },
+                          "gi2/0/31":  {
+                                           "alias":  "T810-027",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-027"
+                                       },
+                          "gi2/0/32":  {
+                                           "alias":  "T810-062",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-062"
+                                       },
+                          "gi2/0/33":  {
+                                           "alias":  "T810-028",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-028"
+                                       },
+                          "gi2/0/34":  {
+                                           "alias":  "T810-055",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-055"
+                                       },
+                          "gi2/0/37":  {
+                                           "alias":  "T810-036",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-036"
+                                       },
+                          "gi2/0/38":  {
+                                           "alias":  "T810-037",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-037"
+                                       },
+                          "gi2/0/39":  {
+                                           "alias":  "T810-040",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-040"
+                                       },
+                          "gi2/0/4":  {
+                                          "alias":  "T810-005",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-005"
+                                      },
+                          "gi2/0/41":  {
+                                           "alias":  "T810-032",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-032"
+                                       },
+                          "gi2/0/42":  {
+                                           "alias":  "T810-039",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-039"
+                                       },
+                          "gi2/0/43":  {
+                                           "alias":  "T810-022",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-022"
+                                       },
+                          "gi2/0/44":  {
+                                           "alias":  "T810-041",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-041"
+                                       },
+                          "gi2/0/45":  {
+                                           "alias":  "T810-046",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-046"
+                                       },
+                          "gi2/0/46":  {
+                                           "alias":  "T810-024",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-024"
+                                       },
+                          "gi2/0/47":  {
+                                           "alias":  "T810-042",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "T810-042"
+                                       },
+                          "gi2/0/5":  {
+                                          "alias":  "T810-002",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-002"
+                                      },
+                          "gi2/0/6":  {
+                                          "alias":  "T810-003",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-003"
+                                      },
+                          "gi2/0/9":  {
+                                          "alias":  "T810-013",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "T810-013"
+                                      }
+                      },
+    "SCL-TEC1-SW04":  {
+                          "gi1/0/48":  {
+                                           "alias":  "Uplink SCL-CPD-SW01 - gi2/0/15",
+                                           "kind":  "uplink",
+                                           "peerIf":  "gi2/0/15",
+                                           "peer":  "SCL-CPD-SW01"
+                                       }
+                      },
+    "SCL-TEC2-SW01":  {
+                          "gi1/0/1":  {
+                                          "alias":  "Tear 201 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 201 (Picanol"
+                                      },
+                          "gi1/0/10":  {
+                                           "alias":  "Tear 210 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 210 (Picanol"
+                                       },
+                          "gi1/0/11":  {
+                                           "alias":  "Tear 211 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 211 (Picanol"
+                                       },
+                          "gi1/0/12":  {
+                                           "alias":  "Tear 212 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 212 (Picanol"
+                                       },
+                          "gi1/0/13":  {
+                                           "alias":  "Tear 213 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 213 (Picanol"
+                                       },
+                          "gi1/0/14":  {
+                                           "alias":  "Tear 243 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 243 (Picanol"
+                                       },
+                          "gi1/0/15":  {
+                                           "alias":  "Tear 247 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 247 (Picanol"
+                                       },
+                          "gi1/0/16":  {
+                                           "alias":  "Tear 216 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 216 (Picanol"
+                                       },
+                          "gi1/0/17":  {
+                                           "alias":  "Tear 217 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 217 (Picanol"
+                                       },
+                          "gi1/0/18":  {
+                                           "alias":  "Tear 218 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 218 (Picanol"
+                                       },
+                          "gi1/0/19":  {
+                                           "alias":  "Tear 219 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 219 (Picanol"
+                                       },
+                          "gi1/0/2":  {
+                                          "alias":  "Tear 202 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 202 (Picanol"
+                                      },
+                          "gi1/0/20":  {
+                                           "alias":  "Tear 220 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 220 (Picanol"
+                                       },
+                          "gi1/0/21":  {
+                                           "alias":  "Tear 221 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 221 (Picanol"
+                                       },
+                          "gi1/0/22":  {
+                                           "alias":  "Tear 222 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 222 (Picanol"
+                                       },
+                          "gi1/0/23":  {
+                                           "alias":  "Tear 223 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 223 (Picanol"
+                                       },
+                          "gi1/0/25":  {
+                                           "alias":  "Tear 225 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 225 (Picanol"
+                                       },
+                          "gi1/0/26":  {
+                                           "alias":  "Tear 226 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 226 (Picanol"
+                                       },
+                          "gi1/0/27":  {
+                                           "alias":  "Tear 227 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 227 (Picanol"
+                                       },
+                          "gi1/0/29":  {
+                                           "alias":  "Tear 229 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 229 (Picanol"
+                                       },
+                          "gi1/0/3":  {
+                                          "alias":  "Tear 203 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 203 (Picanol"
+                                      },
+                          "gi1/0/30":  {
+                                           "alias":  "Tear 230 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 230 (Picanol"
+                                       },
+                          "gi1/0/31":  {
+                                           "alias":  "Tear 231 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 231 (Picanol"
+                                       },
+                          "gi1/0/32":  {
+                                           "alias":  "Tear 232 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 232 (Picanol"
+                                       },
+                          "gi1/0/33":  {
+                                           "alias":  "Tear 233 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 233 (Picanol"
+                                       },
+                          "gi1/0/34":  {
+                                           "alias":  "Tear 234 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 234 (Picanol"
+                                       },
+                          "gi1/0/35":  {
+                                           "alias":  "Tear 235 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 235 (Picanol"
+                                       },
+                          "gi1/0/37":  {
+                                           "alias":  "Tear 236 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 236 (Picanol"
+                                       },
+                          "gi1/0/38":  {
+                                           "alias":  "Tear 238 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 238 (Picanol"
+                                       },
+                          "gi1/0/39":  {
+                                           "alias":  "Tear 239 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 239 (Picanol"
+                                       },
+                          "gi1/0/40":  {
+                                           "alias":  "Tear 240 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 240 (Picanol"
+                                       },
+                          "gi1/0/42":  {
+                                           "alias":  "Tear 242 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 242 (Picanol"
+                                       },
+                          "gi1/0/44":  {
+                                           "alias":  "Tear 244 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 244 (Picanol"
+                                       },
+                          "gi1/0/45":  {
+                                           "alias":  "Tear 245 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 245 (Picanol"
+                                       },
+                          "gi1/0/46":  {
+                                           "alias":  "Tear 246 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 246 (Picanol"
+                                       },
+                          "gi1/0/5":  {
+                                          "alias":  "Tear 205 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 205 (Picanol"
+                                      },
+                          "gi1/0/6":  {
+                                          "alias":  "Tear 206 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 206 (Picanol"
+                                      },
+                          "gi1/0/7":  {
+                                          "alias":  "Tear 207 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 207 (Picanol"
+                                      },
+                          "gi2/0/10":  {
+                                           "alias":  "Tear 251 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 251 (Picanol"
+                                       },
+                          "gi2/0/11":  {
+                                           "alias":  "Tear 255 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 255 (Picanol"
+                                       },
+                          "gi2/0/12":  {
+                                           "alias":  "Tear 263 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 263 (Picanol"
+                                       },
+                          "gi2/0/13":  {
+                                           "alias":  "Tear 254 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 254 (Picanol"
+                                       },
+                          "gi2/0/14":  {
+                                           "alias":  "Tear 267 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 267 (Picanol"
+                                       },
+                          "gi2/0/15":  {
+                                           "alias":  "Tear 256 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 256 (Picanol"
+                                       },
+                          "gi2/0/17":  {
+                                           "alias":  "Tear 271 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 271 (Picanol"
+                                       },
+                          "gi2/0/18":  {
+                                           "alias":  "Tear 266 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 266 (Picanol"
+                                       },
+                          "gi2/0/20":  {
+                                           "alias":  "Tear 257 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 257 (Picanol"
+                                       },
+                          "gi2/0/21":  {
+                                           "alias":  "Tear 260 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 260 (Picanol"
+                                       },
+                          "gi2/0/23":  {
+                                           "alias":  "Tear 258 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 258 (Picanol"
+                                       },
+                          "gi2/0/24":  {
+                                           "alias":  "Tear 264 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 264 (Picanol"
+                                       },
+                          "gi2/0/25":  {
+                                           "alias":  "Tear 272 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 272 (Picanol"
+                                       },
+                          "gi2/0/26":  {
+                                           "alias":  "Tear 265 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 265 (Picanol"
+                                       },
+                          "gi2/0/27":  {
+                                           "alias":  "Tear 214 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 214 (Picanol"
+                                       },
+                          "gi2/0/28":  {
+                                           "alias":  "Tear 237 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 237 (Picanol"
+                                       },
+                          "gi2/0/3":  {
+                                          "alias":  "Tear 250 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 250 (Picanol"
+                                      },
+                          "gi2/0/32":  {
+                                           "alias":  "Tear 204 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 204 (Picanol"
+                                       },
+                          "gi2/0/38":  {
+                                           "alias":  "Tear 248 (TOYOTA",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 248 (TOYOTA"
+                                       },
+                          "gi2/0/4":  {
+                                          "alias":  "Tear 262 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 262 (Picanol"
+                                      },
+                          "gi2/0/40":  {
+                                           "alias":  "Tear 228 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 228 (Picanol"
+                                       },
+                          "gi2/0/44":  {
+                                           "alias":  "Tear 215 (Picanol",
+                                           "kind":  "label",
+                                           "peerIf":  null,
+                                           "peer":  "Tear 215 (Picanol"
+                                       },
+                          "gi2/0/46":  {
+                                           "alias":  "SCL-TEC2-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC2-UPS02"
+                                       },
+                          "gi2/0/6":  {
+                                          "alias":  "Tear 261 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 261 (Picanol"
+                                      },
+                          "gi2/0/8":  {
+                                          "alias":  "Tear 249 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 249 (Picanol"
+                                      },
+                          "gi2/0/9":  {
+                                          "alias":  "Tear 253 (Picanol",
+                                          "kind":  "label",
+                                          "peerIf":  null,
+                                          "peer":  "Tear 253 (Picanol"
+                                      },
+                          "te1/0/3":  {
+                                          "alias":  "Uplink SCL-TEC2-SW02 - te1/0/1",
+                                          "kind":  "uplink",
+                                          "peerIf":  "te1/0/1",
+                                          "peer":  "SCL-TEC2-SW02"
+                                      },
+                          "te1/0/4":  {
+                                          "alias":  "Uplink SCL-CPD-SW01 - gi1/0/11",
+                                          "kind":  "uplink",
+                                          "peerIf":  "gi1/0/11",
+                                          "peer":  "SCL-CPD-SW01"
+                                      }
+                      }
+}

@@ -1,0 +1,148 @@
+<style>
+.noc{--bg:#00102A;--panel:#001B51;--line:rgba(255,255,255,.10);--text:#F4F6FA;--muted:#8B97AD;--mag:#CC3366;
+  box-sizing:border-box;width:100%;height:100%;margin:0;padding:12px 14px 10px;color:var(--text);
+  font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:var(--bg);
+  display:grid;grid-template-rows:auto 1fr;gap:10px;overflow:hidden}
+.noc *{box-sizing:border-box}
+.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:8px}
+.head-left{display:flex;align-items:baseline;gap:14px}
+.brand{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mag);font-weight:600}
+.title{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0}
+.meta{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.meta strong{color:var(--text);font-weight:600}
+.stage{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;min-height:0;height:100%}
+.panel{border:1px solid var(--line);background:var(--panel);min-height:0;height:100%;overflow:hidden}
+.panel-map{position:relative}
+.panel-map svg{width:100%;height:100%;display:block}
+.axis{stroke:var(--line);stroke-width:1}
+.link{stroke:rgba(204,51,102,.35);stroke-width:1;stroke-dasharray:3 5}
+.ring{fill:none;stroke-width:1;opacity:.55}
+.leader{stroke:rgba(255,255,255,.2);stroke-width:1}
+.code{font-family:Consolas,"Courier New",monospace;font-size:11px;font-weight:700}
+.name{fill:#F4F6FA;font-size:12px;font-weight:600}
+.addr{fill:#8B97AD;font-size:10px}
+.caption{fill:#8B97AD;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.list{display:flex;flex-direction:column;height:100%}
+.list-h{padding:8px 12px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.list table{width:100%;border-collapse:collapse;font-size:12px}
+.list td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.list tr:last-child td{border-bottom:none}
+.list .c{width:56px;font-family:Consolas,"Courier New",monospace;font-weight:700;font-size:11px;white-space:nowrap}
+.list .c .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:middle}
+.list .n{font-weight:600;color:var(--text)}
+.list .a{font-size:10px;color:var(--muted);margin-top:2px}
+.list .fw{font-family:Consolas,"Courier New",monospace;font-size:11px;color:var(--muted);white-space:nowrap}
+.list .ln{font-size:11px;white-space:nowrap}
+.list .ln a{color:var(--text);text-decoration:none;border-bottom:1px solid transparent}
+.list .ln a:hover{color:#fff;border-bottom-color:var(--mag)}
+.list .sep{color:var(--muted);margin:0 5px}
+</style>
+<div class="noc">
+  <header class="head">
+    <div class="head-left">
+      <div class="brand">Capricórnio</div>
+      <h1 class="title">NOC · Mapa de filiais</h1>
+    </div>
+    <div class="meta"><span id="noc-clock">--:--:--</span> · <strong>5</strong> sites · Sudeste · Sao Paulo</div>
+  </header>
+  <div class="stage">
+    <div class="panel panel-map">
+      <svg viewBox="0 0 960 480" preserveAspectRatio="xMidYMid meet">
+        <text class="caption" x="24" y="28">São Paulo · posições geográficas</text>
+        <line class="axis" x1="24" y1="456" x2="936" y2="456"/>
+        <line class="axis" x1="24" y1="40" x2="24" y2="456"/>
+        <line class="link" x1="766.6" y1="272.4" x2="199.8" y2="94.6"/><line class="link" x1="766.6" y1="272.4" x2="717.4" y2="388.7"/><line class="link" x1="199.8" y1="94.6" x2="193.4" y2="91.3"/><line class="link" x1="717.4" y1="388.7" x2="735" y2="388.6"/><line class="link" x1="199.8" y1="94.6" x2="717.4" y2="388.7"/>
+        <g class="site">
+        <line class="leader" x1="766.6" y1="272.4" x2="776.5" y2="264.4"/>
+        <circle class="dot" cx="766.6" cy="272.4" r="5.5" fill="#4FC3F7"/>
+        <circle class="ring" cx="766.6" cy="272.4" r="9" stroke="#4FC3F7"/>
+        <text class="code" x="784.6" y="260.4" text-anchor="start" fill="#4FC3F7">BGP</text>
+        <text class="name" x="784.6" y="274.4" text-anchor="start">Braganca Paulista</text>
+        <text class="addr" x="784.6" y="286.4" text-anchor="start">Braganca Paulista</text>
+      </g><g class="site">
+        <line class="leader" x1="199.8" y1="94.6" x2="191" y2="66.6"/>
+        <circle class="dot" cx="199.8" cy="94.6" r="5.5" fill="#81C784"/>
+        <circle class="ring" cx="199.8" cy="94.6" r="9" stroke="#81C784"/>
+        <text class="code" x="183.8" y="62.599999999999994" text-anchor="end" fill="#81C784">SCL</text>
+        <text class="name" x="183.8" y="76.6" text-anchor="end">Sao Carlos · Av. Faber</text>
+        <text class="addr" x="183.8" y="88.6" text-anchor="end">Av. Faber / Faber-Castell</text>
+      </g><g class="site">
+        <line class="leader" x1="193.4" y1="91.3" x2="184.6" y2="113.3"/>
+        <circle class="dot" cx="193.4" cy="91.3" r="5.5" fill="#CE93D8"/>
+        <circle class="ring" cx="193.4" cy="91.3" r="9" stroke="#CE93D8"/>
+        <text class="code" x="177.4" y="109.3" text-anchor="end" fill="#CE93D8">FIA</text>
+        <text class="name" x="177.4" y="123.3" text-anchor="end">Sao Carlos · FIA</text>
+        <text class="addr" x="177.4" y="135.3" text-anchor="end">Fiacao / Sao Carlos</text>
+      </g><g class="site">
+        <line class="leader" x1="717.4" y1="388.7" x2="727.3" y2="366.7"/>
+        <circle class="dot" cx="717.4" cy="388.7" r="5.5" fill="#CC3366"/>
+        <circle class="ring" cx="717.4" cy="388.7" r="9" stroke="#CC3366"/>
+        <text class="code" x="735.4" y="362.7" text-anchor="start" fill="#CC3366">SPO</text>
+        <text class="name" x="735.4" y="376.7" text-anchor="start">Sao Paulo · Av. Angelica</text>
+        <text class="addr" x="735.4" y="388.7" text-anchor="start">Av. Angelica</text>
+      </g><g class="site">
+        <line class="leader" x1="735" y1="388.6" x2="744.9" y2="406.6"/>
+        <circle class="dot" cx="735" cy="388.6" r="5.5" fill="#FFB74D"/>
+        <circle class="ring" cx="735" cy="388.6" r="9" stroke="#FFB74D"/>
+        <text class="code" x="753" y="402.6" text-anchor="start" fill="#FFB74D">DEN</text>
+        <text class="name" x="753" y="416.6" text-anchor="start">Denim City · Bras</text>
+        <text class="addr" x="753" y="428.6" text-anchor="start">Bras</text>
+      </g>
+      </svg>
+    </div>
+    <div class="panel list">
+      <div class="list-h">Localidades</div>
+      <table><tbody><tr>
+        <td class="c"><span class="dot" style="background:#4FC3F7"></span>BGP</td>
+        <td>
+          <div class="n">Braganca Paulista</div>
+          <div class="a">Braganca Paulista, SP</div>
+        </td>
+        <td class="fw">BGP-CPD-FW01</td>
+        <td class="ln"><a href="/d/capri-topo-logica?var-site=BGP">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=BGP-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=BGP-CPD-SW01">Switch</a><span class="sep">·</span><a href="/d/bgp-cpd-racks">Racks</a></td>
+      </tr><tr>
+        <td class="c"><span class="dot" style="background:#81C784"></span>SCL</td>
+        <td>
+          <div class="n">Sao Carlos · Av. Faber</div>
+          <div class="a">Av. Faber / Faber-Castell, Sao Carlos, SP</div>
+        </td>
+        <td class="fw">SCL-CPD-FW01</td>
+        <td class="ln"><a href="/d/capri-topo-logica?var-site=SCL">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=SCL-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=SCL-CPD-SW01">Switch</a></td>
+      </tr><tr>
+        <td class="c"><span class="dot" style="background:#CE93D8"></span>FIA</td>
+        <td>
+          <div class="n">Sao Carlos · FIA</div>
+          <div class="a">Fiacao / Sao Carlos, SP</div>
+        </td>
+        <td class="fw">FIA-CPD-FW01</td>
+        <td class="ln"><a href="/d/fortinet-cpd-fw-3d?var-host=FIA-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=FIA-CPD-SW01">Switch</a></td>
+      </tr><tr>
+        <td class="c"><span class="dot" style="background:#CC3366"></span>SPO</td>
+        <td>
+          <div class="n">Sao Paulo · Av. Angelica</div>
+          <div class="a">Av. Angelica, Higienopolis, Sao Paulo, SP</div>
+        </td>
+        <td class="fw">SPO-CPD-FW01</td>
+        <td class="ln"><a href="/d/capri-topo-logica?var-site=SPO">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=SPO-CPD-FW01">Firewall</a><span class="sep">·</span><a href="/d/cisco-sw-frontal?var-host=SPO-CPD-SW01">Switch</a></td>
+      </tr><tr>
+        <td class="c"><span class="dot" style="background:#FFB74D"></span>DEN</td>
+        <td>
+          <div class="n">Denim City · Bras</div>
+          <div class="a">Bras, Sao Paulo, SP</div>
+        </td>
+        <td class="fw">DEN-CPD-FW01</td>
+        <td class="ln"><a href="/d/capri-topo-logica?var-site=DCT">Topologia</a><span class="sep">·</span><a href="/d/fortinet-cpd-fw-3d?var-host=DEN-CPD-FW01">Firewall</a></td>
+      </tr></tbody></table>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  function tick(){
+    var el=document.getElementById('noc-clock');
+    if(!el) return;
+    el.textContent=new Date().toLocaleTimeString('pt-BR',{hour12:false});
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>

@@ -1,0 +1,26 @@
+{
+  "BGP": {
+    "nodes": 14,
+    "fw": 1,
+    "sw": 13,
+    "edges": 34
+  },
+  "SCL": {
+    "nodes": 18,
+    "fw": 1,
+    "sw": 17,
+    "edges": 29
+  },
+  "SPO": {
+    "nodes": 2,
+    "fw": 1,
+    "sw": 1,
+    "edges": 5
+  },
+  "DCT": {
+    "nodes": 1,
+    "fw": 1,
+    "sw": 0,
+    "edges": 0
+  }
+}

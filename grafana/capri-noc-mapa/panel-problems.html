@@ -1,0 +1,269 @@
+<style id="capri-noc-theme">
+html,body,.grafana-app,.main-view,.page-dashboard,.dashboard-container,
+.dashboard-scroll,.react-grid-layout,[class*="page-content"],
+[class*="DashboardPage"],[class*="scrollbar-view"]{background:#000!important}
+.react-grid-item>div,.panel-container,[class*="panel-container"],[data-viz-panel-key],section[data-panelid]{
+  border-radius:14px!important;overflow:hidden!important}
+.panel-container,[class*="PanelContainer"],.react-grid-item .panel,div[data-panelid]{
+  background:#0A0A0A!important;border:1px solid #1A1A1A!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)!important}
+[class*="panel-title"],[class*="PanelHeader"],.panel-title{background:transparent!important;border:none!important}
+[class*="panel-content"],.panel-content{background:#0A0A0A!important}
+footer,[class*="sidemenu"],[class*="submenu"],.sidemenu{background:#000!important;border-color:#1A1A1A!important}
+.panel-loading,[class*="LoadingIndicator"],[class*="panel-loading"]{display:none!important;opacity:0!important}
+.react-grid-item,.panel-content,[class*="panel-content"]{transition:none!important;animation:none!important}
+</style><style>
+#capri-pr{box-sizing:border-box;width:100%;height:100%;margin:0;padding:0;background:#0A0A0A;color:#F2F2F2;font-family:"Segoe UI",Arial,Helvetica,sans-serif;display:flex;flex-direction:column;overflow:hidden;border-radius:12px;border:1px solid #1A1A1A}
+#capri-pr *{box-sizing:border-box}
+#capri-pr .pr-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #1A1A1A;font-size:18px;color:#8A8A8A;flex:0 0 auto}
+#capri-pr .pr-bar b{color:#F2F2F2;font-weight:700}
+#capri-pr .pr-bar a{color:#CC3366;text-decoration:none;white-space:nowrap}
+#capri-pr .pr-bar .live{color:#22C55E;font-weight:700;letter-spacing:.08em;font-size:16px}
+#capri-pr .pr-scroll{flex:1 1 auto;overflow:auto;width:100%}
+#capri-pr .pr-head,#capri-pr .pr-row{display:grid;grid-template-columns:minmax(168px,16%) minmax(240px,26%) minmax(220px,1fr) minmax(110px,12%) minmax(130px,14%);width:100%;align-items:center;column-gap:10px;padding:0 16px}
+#capri-pr .pr-head{padding-top:12px;padding-bottom:12px;border-bottom:1px solid #1A1A1A;position:sticky;top:0;background:#0A0A0A;z-index:1}
+#capri-pr .pr-head > div{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#8A8A8A;font-weight:700}
+#capri-pr .pr-row{padding-top:14px;padding-bottom:14px;border-bottom:1px solid #141414;font-size:20px;min-height:64px}
+#capri-pr .pr-row.is-high{animation:capriRowFlash 2.8s ease-in-out infinite}
+@keyframes capriRowFlash{0%,100%{background:transparent}50%{background:rgba(239,68,68,.08)}}
+#capri-pr .c-time{color:#8A8A8A;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:18px}
+#capri-pr .c-host{font-family:Consolas,"Courier New",monospace;font-size:22px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#capri-pr .c-prob{min-width:0}
+#capri-pr .pill{display:block;padding:8px 12px;border-radius:8px;border:1px solid;font-weight:600;font-size:20px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff}
+#capri-pr .c-sev{min-width:0}
+#capri-pr .sev{display:inline-block;padding:5px 10px;border-radius:999px;font-size:15px;font-weight:700;text-transform:uppercase;color:#000}
+#capri-pr .c-dur{color:#C8C8C8;font-family:Consolas,"Courier New",monospace;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+#capri-pr .pr-empty{text-align:center;color:#8A8A8A;padding:28px;font-size:20px}
+</style>
+<div id="capri-pr">
+  <div class="pr-bar">
+    <div><b>Problemas Warning / High / Disaster</b> · <span id="capri-pr-n">2</span> abertos · <span class="live" id="capri-pr-live">LISTA LIVE</span></div>
+    <div><a href="https://zabbix.capricornio.corp.br/zabbix.php?action=problem.view" target="_blank" rel="noopener">abrir no Zabbix ↗</a></div>
+  </div>
+  <div class="pr-scroll">
+    <div class="pr-head">
+      <div>Time</div>
+      <div>Host</div>
+      <div>Problem</div>
+      <div>Severity</div>
+      <div>Duration</div>
+    </div>
+    <div id="capri-pr-body"><div class="pr-row is-high">
+        <div class="c-time">01/12/2026, 17:21:15</div>
+        <div class="c-host" title="BGP-TRN-AP03">BGP-TRN-AP03</div>
+        <div class="c-prob"><span class="pill" style="border-color:#EF4444;background:#EF444422">Unavailable by ICMP ping</span></div>
+        <div class="c-sev"><span class="sev" style="background:#EF4444">High</span></div>
+        <div class="c-dur" data-clock="1796156475">1d 14h 52m</div>
+      </div><div class="pr-row">
+        <div class="c-time">02/12/2026, 11:20:28</div>
+        <div class="c-host" title="SCL-EXP-PB01">SCL-EXP-PB01</div>
+        <div class="c-prob"><span class="pill" style="border-color:#EAB308;background:#EAB30822">Toner vazio: Toner em SCL-EXP-PB01</span></div>
+        <div class="c-sev"><span class="sev" style="background:#EAB308">Warning</span></div>
+        <div class="c-dur" data-clock="1796221228">20h 52m 47s</div>
+      </div></div>
+  </div>
+</div>
+<script>
+(function(){
+  var DS = "/api/datasources/uid/PA67C5EADE9207728/resources/zabbix-api";
+  var SEV = {
+    0:{label:"Not classified",bg:"#6B7280"},
+    1:{label:"Information",bg:"#3B82F6"},
+    2:{label:"Warning",bg:"#EAB308"},
+    3:{label:"Average",bg:"#F97316"},
+    4:{label:"High",bg:"#EF4444"},
+    5:{label:"Disaster",bg:"#991B1B"}
+  };
+  var sig = "";
+  var inflight = false;
+  if(window.__capriPrScroll){
+    clearInterval(window.__capriPrScroll);
+    window.__capriPrScroll = 0;
+  }
+  var phase = "pause-top";
+  var pauseUntil = 0;
+
+  function fmt(sec){
+    sec=Math.max(0,Math.floor(sec));
+    var d=Math.floor(sec/86400), h=Math.floor((sec%86400)/3600), m=Math.floor((sec%3600)/60), s=sec%60;
+    if(d>0) return d+'d '+h+'h '+m+'m';
+    if(h>0) return h+'h '+m+'m '+s+'s';
+    return m+'m '+s+'s';
+  }
+  function esc(s){
+    return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function timeLabel(clock){
+    try { return new Date(Number(clock)*1000).toLocaleString("pt-BR",{hour12:false}); }
+    catch(e){ return String(clock); }
+  }
+  function tick(){
+    document.querySelectorAll('#capri-pr .c-dur[data-clock]').forEach(function(el){
+      var c=Number(el.getAttribute('data-clock'));
+      if(!c) return;
+      el.textContent=fmt(Date.now()/1000 - c);
+    });
+  }
+  function scrollTick(){
+    var el = document.querySelector("#capri-pr .pr-scroll");
+    if(!el) return;
+    if(el.scrollHeight <= el.clientHeight + 4){
+      el.scrollTop = 0;
+      phase = "pause-top";
+      pauseUntil = 0;
+      return;
+    }
+    var now = Date.now();
+    if(phase === "pause-top" || phase === "pause-end"){
+      if(pauseUntil === 0) pauseUntil = now + 2500;
+      if(now < pauseUntil) return;
+      if(phase === "pause-end"){
+        el.scrollTop = 0;
+        phase = "pause-top";
+        pauseUntil = now + 2500;
+        return;
+      }
+      phase = "down";
+    }
+    if(phase === "down"){
+      var max = el.scrollHeight - el.clientHeight;
+      if(el.scrollTop + 1 >= max){
+        el.scrollTop = max;
+        phase = "pause-end";
+        pauseUntil = now + 2500;
+      } else {
+        el.scrollTop += 1;
+      }
+    }
+  }
+  function paint(list){
+    var body = document.getElementById("capri-pr-body");
+    if(!body) return;
+    var key = list.map(function(p){ return p.eventid+"|"+p.severity+"|"+p.name+"|"+p.host; }).join("~");
+    if(key === sig) return;
+    sig = key;
+    if(!list.length){
+      body.innerHTML = '<div class="pr-empty">Nenhum problema Warning+</div>';
+    } else {
+      body.innerHTML = list.map(function(p){
+        var sev = SEV[Number(p.severity)] || SEV[0];
+        var pulse = Number(p.severity) >= 4 ? " is-high" : "";
+        return '<div class="pr-row'+pulse+'">'
+          + '<div class="c-time">'+esc(timeLabel(p.clock))+'</div>'
+          + '<div class="c-host" title="'+esc(p.host)+'">'+esc(p.host)+'</div>'
+          + '<div class="c-prob"><span class="pill" style="border-color:'+sev.bg+';background:'+sev.bg+'22">'+esc(p.name)+'</span></div>'
+          + '<div class="c-sev"><span class="sev" style="background:'+sev.bg+'">'+esc(sev.label)+'</span></div>'
+          + '<div class="c-dur" data-clock="'+esc(String(p.clock))+'">'+esc(fmt(Date.now()/1000 - Number(p.clock)))+'</div>'
+          + '</div>';
+      }).join("");
+    }
+    var sc = document.querySelector("#capri-pr .pr-scroll");
+    if(sc) sc.scrollTop = 0;
+    phase = "pause-top";
+    pauseUntil = Date.now() + 2500;
+    var n = document.getElementById("capri-pr-n");
+    if(n) n.textContent = String(list.length);
+    var hn = document.getElementById("noc-prob-n");
+    if(hn) hn.textContent = String(list.length);
+    tick();
+  }
+  async function zbx(method, params, id){
+    var res = await fetch(DS, {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ jsonrpc: "2.0", method: method, params: params, id: id })
+    });
+    if(!res.ok) throw new Error("http "+res.status);
+    var json = await res.json();
+    if(json.error) throw new Error(json.error.message || "zabbix");
+    return json.result || [];
+  }
+  async function refresh(){
+    if(inflight || !document.getElementById("capri-pr-body")) return;
+    inflight = true;
+    var live = document.getElementById("capri-pr-live");
+    try {
+      var baseParams = {
+        output: ["triggerid","description","priority","lastchange","status","value"],
+        selectHosts: ["name","status"],
+        min_severity: 2,
+        expandDescription: true,
+        sortfield: "lastchange",
+        sortorder: "DESC",
+        limit: 200
+      };
+      var triggers;
+      try {
+        triggers = await zbx("trigger.get", Object.assign({}, baseParams, { monitored: true, only_true: true }), 1);
+      } catch (err) {
+        triggers = await zbx("trigger.get", baseParams, 4);
+      }
+      if (!triggers || !triggers.length) {
+        triggers = await zbx("trigger.get", baseParams, 5);
+      }
+      var allowed = {};
+      triggers.forEach(function(t){
+        var host = (t.hosts && t.hosts[0]) || null;
+        var sev = Number(t.priority);
+        if(!host || String(host.status) !== "0") return;
+        if(String(t.status) !== "0" || String(t.value) !== "1") return;
+        if(sev !== 2 && sev !== 4 && sev !== 5) return;
+        allowed[String(t.triggerid)] = {
+          host: host.name,
+          name: t.description || "",
+          severity: sev,
+          clock: Number(t.lastchange) || 0
+        };
+      });
+      var ids = Object.keys(allowed);
+      var nameByTrigger = {};
+      if(ids.length){
+        var problems = await zbx("problem.get", {
+          output: ["eventid","name","severity","clock","objectid"],
+          objectids: ids,
+          severities: [2,4,5],
+          recent: false,
+          suppressed: false,
+          sortfield: ["eventid"],
+          sortorder: "DESC",
+          limit: 100
+        }, 2);
+        problems.forEach(function(p){
+          var id = String(p.objectid);
+          if(!allowed[id] || nameByTrigger[id]) return;
+          nameByTrigger[id] = { eventid: p.eventid, name: p.name, clock: Number(p.clock) || allowed[id].clock, severity: Number(p.severity) };
+        });
+      }
+      var list = ids.map(function(id){
+        var base = allowed[id];
+        var ev = nameByTrigger[id] || {};
+        return {
+          eventid: ev.eventid || id,
+          host: base.host,
+          name: ev.name || base.name,
+          severity: ev.severity || base.severity,
+          clock: ev.clock || base.clock
+        };
+      }).sort(function(a,b){
+        return b.severity - a.severity || b.clock - a.clock;
+      });
+      paint(list);
+      if(live){ live.textContent = "LISTA LIVE"; live.style.color = "#22C55E"; }
+    } catch (e) {
+      if(live){ live.textContent = "LISTA STALE"; live.style.color = "#EAB308"; }
+    } finally {
+      inflight = false;
+    }
+  }
+  if(window.__capriPrScroll){
+    clearInterval(window.__capriPrScroll);
+    window.__capriPrScroll = 0;
+  }
+  window.__capriPrScroll = setInterval(scrollTick, 30);
+  tick();
+  setInterval(tick, 1000);
+  refresh();
+  setInterval(refresh, 60000);
+})();
+</script>

@@ -1,0 +1,52 @@
+<style id="capri-noc-theme">
+html,body,.grafana-app,.main-view,.page-dashboard,.dashboard-container,
+.dashboard-scroll,.react-grid-layout,[class*="page-content"],
+[class*="DashboardPage"],[class*="scrollbar-view"]{background:#000!important}
+.react-grid-item>div,.panel-container,[class*="panel-container"],[data-viz-panel-key],section[data-panelid]{
+  border-radius:14px!important;overflow:hidden!important}
+.panel-container,[class*="PanelContainer"],.react-grid-item .panel,div[data-panelid]{
+  background:#0A0A0A!important;border:1px solid #1A1A1A!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)!important}
+[class*="panel-title"],[class*="PanelHeader"],.panel-title{background:transparent!important;border:none!important}
+[class*="panel-content"],.panel-content{background:#0A0A0A!important}
+footer,[class*="sidemenu"],[class*="submenu"],.sidemenu{background:#000!important;border-color:#1A1A1A!important}
+.panel-loading,[class*="LoadingIndicator"],[class*="panel-loading"]{display:none!important;opacity:0!important}
+.react-grid-item,.panel-content,[class*="panel-content"]{transition:none!important;animation:none!important}
+</style><style>
+.hdr{box-sizing:border-box;width:100%;height:100%;margin:0;padding:0 18px;display:flex;align-items:center;justify-content:space-between;
+  background:linear-gradient(90deg,#000 0%,#0A0A0A 50%,#000 100%);color:#F5F5F5;font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+  border-radius:14px;border:1px solid #1A1A1A}
+.hdr *{box-sizing:border-box}
+.left{display:flex;align-items:center;gap:14px}
+.brand{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#CC3366;font-weight:700}
+.title{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.live{display:inline-flex;align-items:center;gap:7px;padding:4px 10px;border-radius:999px;border:1px solid #1F1F1F;background:#111;font-size:10px;letter-spacing:.14em;font-weight:700}
+.live i{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.right{display:flex;align-items:center;gap:18px;font-variant-numeric:tabular-nums;color:#9A9A9A;font-size:12px}
+.right strong{color:#F5F5F5;font-weight:600}
+.clock{font-family:Consolas,"Courier New",monospace;font-size:20px;color:#F5F5F5;font-weight:700;letter-spacing:.04em}
+</style>
+<div class="hdr">
+  <div class="left">
+    <span class="brand">Capricórnio</span>
+    <span class="title">NOC · Problemas</span>
+    <span class="live"><i></i>AO VIVO</span>
+  </div>
+  <div class="right">
+    <span><strong>5</strong> sites</span>
+    <span><strong id="noc-prob-n">2</strong> problemas</span>
+    <span>Sudeste · Sao Paulo</span>
+    <span class="clock" id="noc-clock">--:--:--</span>
+  </div>
+</div>
+<script>
+(function(){
+  function tick(){
+    var el=document.getElementById('noc-clock');
+    if(!el) return;
+    el.textContent=new Date().toLocaleTimeString('pt-BR',{hour12:false});
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>

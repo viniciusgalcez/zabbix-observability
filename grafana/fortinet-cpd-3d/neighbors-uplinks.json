@@ -1,0 +1,146 @@
+{
+    "SCL-TEC2-SW01":  {
+                          "gi1/0/14":  {
+                                           "alias":  "SCL-TEC1-UPS01",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS01"
+                                       },
+                          "gi2/0/47":  {
+                                           "alias":  "SCL-TEC1-SW04 - gi1/0/24",
+                                           "kind":  "peer",
+                                           "peerIf":  "gi1/0/24",
+                                           "peer":  "SCL-TEC1-SW04"
+                                       },
+                          "te1/0/3":  {
+                                          "alias":  "Uplink SCL-TEC2-SW02 - te1/0/1",
+                                          "kind":  "uplink",
+                                          "peerIf":  "te1/0/1",
+                                          "peer":  "SCL-TEC2-SW02"
+                                      },
+                          "gi2/0/24":  {
+                                           "alias":  "SCL-TEC1-AP03",
+                                           "kind":  "ap",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-AP03"
+                                       },
+                          "gi1/0/48":  {
+                                           "alias":  "Uplink SCL-CPD-SW01 - gi2/0/15",
+                                           "kind":  "uplink",
+                                           "peerIf":  "gi2/0/15",
+                                           "peer":  "SCL-CPD-SW01"
+                                       },
+                          "gi2/0/45":  {
+                                           "alias":  "SCL-TEC1-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS02"
+                                       },
+                          "te1/0/4":  {
+                                          "alias":  "Uplink SCL-CPD-SW01 - gi1/0/11",
+                                          "kind":  "uplink",
+                                          "peerIf":  "gi1/0/11",
+                                          "peer":  "SCL-CPD-SW01"
+                                      },
+                          "gi2/0/46":  {
+                                           "alias":  "SCL-TEC2-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC2-UPS02"
+                                       }
+                      },
+    "SCL-TEC1-SW02":  {
+                          "gi2/0/24":  {
+                                           "alias":  "SCL-TEC1-AP03",
+                                           "kind":  "ap",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-AP03"
+                                       },
+                          "gi2/0/46":  {
+                                           "alias":  "SCL-TEC2-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC2-UPS02"
+                                       },
+                          "gi2/0/45":  {
+                                           "alias":  "SCL-TEC1-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS02"
+                                       },
+                          "te1/0/3":  {
+                                          "alias":  "Uplink SCL-CPD-SW01 - gi1/0/10",
+                                          "kind":  "uplink",
+                                          "peerIf":  "gi1/0/10",
+                                          "peer":  "SCL-CPD-SW01"
+                                      },
+                          "gi1/0/14":  {
+                                           "alias":  "SCL-TEC1-UPS01",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS01"
+                                       },
+                          "gi2/0/47":  {
+                                           "alias":  "SCL-TEC1-SW04 - gi1/0/24",
+                                           "kind":  "peer",
+                                           "peerIf":  "gi1/0/24",
+                                           "peer":  "SCL-TEC1-SW04"
+                                       }
+                      },
+    "SCL-TEC1-SW03":  {
+                          "te1/0/4":  {
+                                          "alias":  "Uplink SCL-CPD-SW01 - gi1/0/11",
+                                          "kind":  "uplink",
+                                          "peerIf":  "gi1/0/11",
+                                          "peer":  "SCL-CPD-SW01"
+                                      },
+                          "gi2/0/46":  {
+                                           "alias":  "SCL-TEC2-UPS02",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC2-UPS02"
+                                       },
+                          "gi1/0/24":  {
+                                           "alias":  "SCL-TEC1-SW02 - ge2/0/47",
+                                           "kind":  "peer",
+                                           "peerIf":  "ge2/0/47",
+                                           "peer":  "SCL-TEC1-SW02"
+                                       },
+                          "gi1/0/14":  {
+                                           "alias":  "SCL-TEC1-UPS01",
+                                           "kind":  "ups",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-UPS01"
+                                       }
+                      },
+    "SCL-CPD-SW01":  {
+                         "te1/0/4":  {
+                                         "alias":  "Uplink SCL-CPD-SW01 - gi1/0/11",
+                                         "kind":  "uplink",
+                                         "peerIf":  "gi1/0/11",
+                                         "peer":  "SCL-CPD-SW01"
+                                     },
+                         "gi2/0/45":  {
+                                          "alias":  "SCL-TEC1-UPS02",
+                                          "kind":  "ups",
+                                          "peerIf":  null,
+                                          "peer":  "SCL-TEC1-UPS02"
+                                      }
+                     },
+    "SCL-TEC1-SW04":  {
+                          "gi1/0/47":  {
+                                           "alias":  "SCL-TEC1-AP02",
+                                           "kind":  "ap",
+                                           "peerIf":  null,
+                                           "peer":  "SCL-TEC1-AP02"
+                                       }
+                      },
+    "SCL-ALM-SW01":  {
+                         "gi2/0/46":  {
+                                          "alias":  "SCL-TEC2-UPS02",
+                                          "kind":  "ups",
+                                          "peerIf":  null,
+                                          "peer":  "SCL-TEC2-UPS02"
+                                      }
+                     }
+}

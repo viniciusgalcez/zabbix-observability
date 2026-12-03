@@ -1,0 +1,255 @@
+<style id="capri-noc-theme">
+html,body,.grafana-app,.main-view,.page-dashboard,.dashboard-container,
+.dashboard-scroll,.react-grid-layout,[class*="page-content"],
+[class*="DashboardPage"],[class*="scrollbar-view"]{background:#000!important}
+.react-grid-item>div,.panel-container,[class*="panel-container"],[data-viz-panel-key],section[data-panelid]{
+  border-radius:14px!important;overflow:hidden!important}
+.panel-container,[class*="PanelContainer"],.react-grid-item .panel,div[data-panelid]{
+  background:#0A0A0A!important;border:1px solid #1A1A1A!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)!important}
+[class*="panel-title"],[class*="PanelHeader"],.panel-title{background:transparent!important;border:none!important}
+[class*="panel-content"],.panel-content{background:#0A0A0A!important}
+footer,[class*="sidemenu"],[class*="submenu"],.sidemenu{background:#000!important;border-color:#1A1A1A!important}
+.panel-loading,[class*="LoadingIndicator"],[class*="panel-loading"]{display:none!important;opacity:0!important}
+.react-grid-item,.panel-content,[class*="panel-content"]{transition:none!important;animation:none!important}
+</style><style>
+#capri-app{box-sizing:border-box;width:100%;height:100%;margin:0;padding:14px;background:#0A0A0A;color:#F2F2F2;font-family:"Segoe UI",Arial,Helvetica,sans-serif;display:flex;flex-direction:column;border-radius:12px;border:1px solid #1A1A1A;overflow:hidden}
+#capri-app *{box-sizing:border-box}
+#capri-app .ch-h{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8A8A8A;margin-bottom:4px}
+#capri-app .ch-t{font-size:16px;font-weight:700;margin:0 0 2px}
+#capri-app .ch-s{font-size:11px;color:#666;margin-bottom:12px}
+#capri-app .ch-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:0}
+#capri-app .donut-wrap{position:relative;width:min(100%,220px);aspect-ratio:1}
+#capri-app svg{width:100%;height:100%;display:block}
+#capri-app .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+#capri-app .center .pct{font-size:28px;font-weight:800;letter-spacing:-.02em}
+#capri-app .center .lbl{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#8A8A8A;margin-top:2px}
+#capri-app .legend{width:100%;display:flex;flex-direction:column;gap:8px;padding:0 4px}
+#capri-app .leg{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+#capri-app .leg .l{display:flex;align-items:center;gap:8px;color:#C8C8C8}
+#capri-app .leg i{width:9px;height:9px;border-radius:50%;display:inline-block}
+#capri-app .leg .v{font-family:Consolas,"Courier New",monospace;font-weight:700;font-variant-numeric:tabular-nums}
+#capri-app .live{font-size:9px;letter-spacing:.12em;color:#22C55E;text-align:center;margin-top:auto}
+</style>
+<div id="capri-app">
+  <div class="ch-h">Indisponibilidade</div>
+  <div class="ch-t">Aplicações e servidores</div>
+  <div class="ch-s">Web scenarios · agent · ERP · AD · Hyper-V</div>
+  <div class="ch-body">
+    <div class="donut-wrap">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="46" fill="none" stroke="#1A1A1A" stroke-width="12"/>
+        <circle id="capri-app-arc-up" cx="60" cy="60" r="46" fill="none" stroke="#22C55E" stroke-width="12"
+          stroke-linecap="round" stroke-dasharray="289.03 289.03" stroke-dashoffset="0" transform="rotate(-90 60 60)"/>
+        <circle id="capri-app-arc-down" cx="60" cy="60" r="46" fill="none" stroke="#F59E0B" stroke-width="12"
+          stroke-linecap="butt" stroke-dasharray="0.00 289.03" stroke-dashoffset="-289.03" transform="rotate(-90 60 60)"/>
+      </svg>
+      <div class="center">
+        <div class="pct" id="capri-app-pct">100%</div>
+        <div class="lbl">disponível</div>
+      </div>
+    </div>
+    <div class="legend">
+      <div class="leg"><span class="l"><i style="background:#22C55E"></i>Disponíveis</span><span class="v" id="capri-app-up">86</span></div>
+      <div class="leg"><span class="l"><i style="background:#F59E0B"></i>Indisponíveis</span><span class="v" id="capri-app-down">0</span></div>
+      <div class="leg"><span class="l"><i style="background:#4B5563"></i>Total checks</span><span class="v" id="capri-app-tot">86</span></div>
+    </div>
+  </div>
+  <div class="live">● AO VIVO · WEB + AGENT</div>
+</div>
+<script>
+(function(){
+  try {
+    var u = new URL(location.href);
+    if (u.searchParams.has("refresh")) {
+      u.searchParams.delete("refresh");
+      location.replace(u.toString());
+      return;
+    }
+  } catch (e) {}
+
+  var DS = { type: "alexanderzobnin-zabbix-datasource", uid: "PA67C5EADE9207728" };
+  var QUERIES = [{"group":"/Monitoramento Web|Systêxtil ERP|GLPI|Arquivei|Portal de OS|Paytrack|Plusoft|Projuris|SinergyRH|Fact|Make|Deps|NodeRed|Grafana|Microsoft 365|Dimep|EAS|Picanol|NDD Print|Lansweeper/","item":"/^Failed step of scenario/","mode":"failed"},{"group":"/Servidores Linux/|Servidores Windows/|Hyper-V/|Active Directory/","item":"/^Zabbix agent ping$/","mode":"icmp"}];
+  var SEED = {"up":86,"down":0,"tot":86};
+  var C = 2 * Math.PI * 46;
+  var id = "capri-app";
+  var CACHE_KEY = "capri-noc-av-" + id;
+  var REFRESH_MS = 180000;
+  var gkey = "__capriAv_" + id;
+  if (window[gkey]) {
+    try { window[gkey].stop(); } catch (e) {}
+  }
+
+  function lastOfFrame(frame){
+    try {
+      var fields = frame.schema.fields || [];
+      var values = frame.data.values || [];
+      var idx = -1;
+      for (var i = 0; i < fields.length; i++) {
+        if (fields[i].type === "number" && fields[i].name !== "Time") { idx = i; break; }
+      }
+      if (idx < 0) return null;
+      var arr = values[idx] || [];
+      for (var k = arr.length - 1; k >= 0; k--) {
+        if (arr[k] !== null && arr[k] !== undefined && !isNaN(arr[k])) return Number(arr[k]);
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function classify(mode, v){
+    if (v === null || v === undefined || isNaN(v)) return null;
+    if (mode === "failed") {
+      if (v === 0) return "up";
+      if (v > 0) return "down";
+      return null;
+    }
+    if (v === 1) return "up";
+    if (v === 0) return "down";
+    return null;
+  }
+
+  function setArc(el, len, offset){
+    if (!el) return;
+    el.setAttribute("stroke-dasharray", len.toFixed(2) + " " + C.toFixed(2));
+    el.setAttribute("stroke-dashoffset", (-offset).toFixed(2));
+  }
+
+  var state = { up: SEED.up, down: SEED.down, tot: SEED.tot, key: SEED.up + "|" + SEED.down + "|" + SEED.tot, inflight: false, timer: null, alive: true };
+
+  function paint(up, down, tot, persist){
+    if (!(tot > 0)) return;
+    if (state.tot > 0 && !(tot > 0)) return;
+    var key = up + "|" + down + "|" + tot;
+    if (key === state.key) return;
+    var pctEl = document.getElementById(id + "-pct");
+    var upEl = document.getElementById(id + "-up");
+    var downEl = document.getElementById(id + "-down");
+    var totEl = document.getElementById(id + "-tot");
+    var arcUp = document.getElementById(id + "-arc-up");
+    var arcDown = document.getElementById(id + "-arc-down");
+    if (!pctEl || !upEl || !downEl || !totEl) return;
+    state.key = key;
+    state.up = up; state.down = down; state.tot = tot;
+    var pctText = "—";
+    if (tot > 0 && !(down > 0)) pctText = "100%";
+    else if (tot > 0) {
+      var raw = Math.round((up / tot) * 1000) / 10;
+      if (raw >= 100) raw = 99.9;
+      pctText = (raw % 1 === 0 ? String(raw) : raw.toFixed(1).replace(".", ",")) + "%";
+    }
+    var upLen = (up / tot) * C;
+    var downLen = (down / tot) * C;
+    pctEl.textContent = pctText;
+    upEl.textContent = String(up);
+    downEl.textContent = String(down);
+    totEl.textContent = String(tot);
+    setArc(arcUp, upLen, 0);
+    setArc(arcDown, downLen, upLen);
+    if (persist && tot > 0) {
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify({ up: up, down: down, tot: tot, ts: Date.now() })); } catch (e) {}
+    }
+  }
+
+  function readCache(){
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      var c = JSON.parse(raw);
+      if (c && c.tot > 0) return c;
+    } catch (e) {}
+    return null;
+  }
+
+  function mkQuery(q, refId){
+    return {
+      refId: refId,
+      datasource: DS,
+      schema: 12,
+      queryType: "0",
+      group: { filter: q.group },
+      host: { filter: "/.*/" },
+      application: { filter: "" },
+      item: { filter: q.item },
+      itemTag: { filter: "" },
+      proxy: { filter: "" },
+      trigger: { filter: "" },
+      tags: { filter: "" },
+      macro: { filter: "" },
+      textFilter: "",
+      mode: 0,
+      functions: [],
+      maxDataPoints: 2,
+      intervalMs: 60000,
+      options: {
+        showDisabledItems: false,
+        skipEmptyValues: false,
+        disableDataAlignment: false,
+        useTrends: "false",
+        useZabbixValueMapping: false,
+        count: false,
+        legendFormat: "{{host}}"
+      },
+      resultFormat: "time_series"
+    };
+  }
+
+  async function refresh(){
+    if (!state.alive || state.inflight) return;
+    if (!document.getElementById(id + "-pct")) return;
+    state.inflight = true;
+    try {
+      var body = {
+        queries: QUERIES.map(function(q, i){ return mkQuery(q, String.fromCharCode(65 + i)); }),
+        from: "now-5m",
+        to: "now"
+      };
+      var res = await fetch("/api/ds/query", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+      if (!res.ok) return;
+      var json = await res.json();
+      var up = 0, down = 0, ok = true;
+      QUERIES.forEach(function(q, i){
+        var ref = String.fromCharCode(65 + i);
+        var block = json.results && json.results[ref];
+        if (!block || block.error) { ok = false; return; }
+        (block.frames || []).forEach(function(f){
+          var cls = classify(q.mode, lastOfFrame(f));
+          if (cls === "up") up++;
+          else if (cls === "down") down++;
+        });
+      });
+      var tot = up + down;
+      // Nunca zera a tela: só pinta se veio dado válido
+      if (ok && tot > 0) paint(up, down, tot, true);
+    } catch (e) {
+    } finally {
+      state.inflight = false;
+    }
+  }
+
+  if (!(SEED.tot > 0)) {
+    var cached = readCache();
+    if (cached && cached.tot > 0) paint(cached.up, cached.down, cached.tot, false);
+  }
+
+  // Atualiza em silêncio; sem remount do Grafana (refresh do dashboard fica desligado)
+  state.timer = setInterval(refresh, REFRESH_MS);
+
+  window[gkey] = {
+    alive: true,
+    timer: state.timer,
+    stop: function(){
+      state.alive = false;
+      if (state.timer) clearInterval(state.timer);
+      if (this.timer) clearInterval(this.timer);
+      state.timer = null;
+      this.timer = null;
+    }
+  };
+})();
+</script>
