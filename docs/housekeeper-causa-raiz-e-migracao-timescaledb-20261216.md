@@ -143,7 +143,22 @@ psql -h 172.17.2.52 -U zabbix -d zabbix -c \
 
 - As tabelas `*_old` (history_old, history_uint_old, etc.) permanecem no banco
   ocupando ~60 GB. Podem ser descartadas (`DROP TABLE ... CASCADE`) após um
-  período de validação de dados/gráficos — a confirmar com o usuário.
+  período de validação de dados/gráficos. **Agendado: segunda-feira 21/12/2026**,
+  após o usuário validar gráficos no fim de semana. Passo a passo completo
+  (pré-checagens, DROPs, pós-drop) na sessão de 17/12 e resumo abaixo:
+
+```sql
+-- executar conectado ao banco (psql -h 172.17.2.52 -U zabbix -d zabbix)
+DROP TABLE IF EXISTS history_old CASCADE;
+DROP TABLE IF EXISTS history_uint_old CASCADE;
+DROP TABLE IF EXISTS history_log_old CASCADE;
+DROP TABLE IF EXISTS history_str_old CASCADE;
+DROP TABLE IF EXISTS history_text_old CASCADE;
+DROP TABLE IF EXISTS trends_old CASCADE;
+```
+
+- Após o DROP, conferir `pg_database_size` e, se o espaço não retornar ao SO,
+  rodar `VACUUM` (chunks comprimidos podem deixar espaço pendente).
 
 ## Observações de operação
 
