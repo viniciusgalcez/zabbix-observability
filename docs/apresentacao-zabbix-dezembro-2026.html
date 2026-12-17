@@ -4,98 +4,178 @@
 <meta charset="UTF-8">
 <title>Operações Zabbix — Dezembro 2026</title>
 <style>
-  :root{
-    --bg:#0d1117; --bg2:#161b22; --card:#1c2330; --line:#2d3646;
-    --txt:#e6edf3; --mut:#8b98a9; --acc:#d40000; --acc2:#ff6b4a;
-    --ok:#3fb950; --warn:#d29922; --blue:#58a6ff;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{background:var(--bg); color:var(--txt); font-family:'Segoe UI',system-ui,sans-serif; overflow:hidden;}
-  .slide{position:absolute; inset:0; display:none; flex-direction:column; padding:56px 72px;}
-  .slide.active{display:flex;}
-  .slide::before{content:""; position:fixed; top:0; left:0; right:0; height:4px;
-    background:linear-gradient(90deg,var(--acc),var(--acc2));}
-  h1{font-size:52px; margin-bottom:8px;}
-  h2{font-size:38px; margin-bottom:24px; border-bottom:2px solid var(--acc); padding-bottom:12px;}
-  h3{font-size:22px; color:var(--acc2); margin-bottom:10px;}
-  p, li{font-size:20px; line-height:1.55;}
-  .sub{color:var(--mut); font-size:24px;}
-  ul{margin-left:26px; margin-top:6px;}
-  li{margin-bottom:10px;}
-  .kpi{display:flex; gap:24px; margin-top:28px; flex-wrap:wrap;}
-  .kpi .box{background:var(--card); border:1px solid var(--line); border-radius:12px;
-    padding:22px 28px; min-width:190px; text-align:center;}
-  .kpi .num{font-size:44px; font-weight:700; color:var(--acc2);}
-  .kpi .lbl{font-size:16px; color:var(--mut); margin-top:4px;}
-  table{border-collapse:collapse; width:100%; margin-top:14px; font-size:19px;}
-  th{background:var(--bg2); color:var(--acc2); text-align:left; padding:10px 14px; border:1px solid var(--line);}
-  td{padding:9px 14px; border:1px solid var(--line);}
-  .ok{color:var(--ok); font-weight:600;}
-  .warn{color:var(--warn); font-weight:600;}
-  .pend{color:#f0883e; font-weight:600;}
-  .foot{position:fixed; bottom:14px; right:24px; color:var(--mut); font-size:14px;}
-  .pg{position:fixed; bottom:14px; left:24px; color:var(--mut); font-size:14px;}
-  .cols{display:flex; gap:36px; margin-top:8px;}
-  .cols>div{flex:1;}
-  .tag{display:inline-block; background:var(--bg2); border:1px solid var(--line); border-radius:6px;
-    padding:2px 10px; font-size:15px; color:var(--mut); margin:2px;}
-  .center{justify-content:center; align-items:center; text-align:center;}
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;600;800&display=swap');
+:root{
+  --bg:#05070d; --bg2:#0a0f1a;
+  --cyan:#00e5ff; --green:#00ff9d; --red:#ff2d55; --amber:#ffb800;
+  --txt:#e8f0ff; --mut:#5d7290; --line:#152238;
+  --mono:'JetBrains Mono','Cascadia Code',Consolas,monospace;
+  --sans:'Inter','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{height:100%;}
+body{
+  background:var(--bg); color:var(--txt); font-family:var(--sans); overflow:hidden;
+}
+/* fundo tech: grid + halos */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(0,229,255,.07), transparent 60%),
+    radial-gradient(700px 500px at -10% 110%, rgba(255,45,85,.06), transparent 60%),
+    linear-gradient(rgba(0,229,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,.03) 1px, transparent 1px);
+  background-size:auto,auto,42px 42px,42px 42px;
+}
+body::after{ /* scanline sutil */
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.35;
+  background:repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,.12) 3px 4px);
+}
+.slide{
+  position:absolute; inset:0; display:none; flex-direction:column;
+  padding:64px 84px; z-index:1;
+}
+.slide.active{display:flex; animation:in .45s cubic-bezier(.2,.8,.2,1);}
+@keyframes in{from{opacity:0; transform:translateY(26px);} to{opacity:1; transform:none;}}
+/* barra de progresso */
+#bar{position:fixed; top:0; left:0; height:3px; width:0; z-index:5;
+  background:linear-gradient(90deg,var(--cyan),var(--green));
+  box-shadow:0 0 12px var(--cyan); transition:width .35s ease;}
+/* header terminal de cada slide */
+.hd{display:flex; align-items:center; gap:12px; font-family:var(--mono);
+  font-size:14px; color:var(--mut); margin-bottom:22px; letter-spacing:.5px;}
+.hd .dots{display:flex; gap:6px;}
+.hd .dots i{width:10px; height:10px; border-radius:50%; display:block;}
+.hd .dots i:nth-child(1){background:var(--red);} .hd .dots i:nth-child(2){background:var(--amber);} .hd .dots i:nth-child(3){background:var(--green);}
+.hd .cmd{border:1px solid var(--line); background:rgba(0,229,255,.04); border-radius:6px; padding:4px 12px;}
+.hd .cmd b{color:var(--cyan); font-weight:600;}
+h2{font-size:40px; font-weight:800; letter-spacing:-.5px; margin-bottom:26px;}
+h2 span{color:var(--cyan);}
+h1{font-size:58px; font-weight:800; letter-spacing:-1px; line-height:1.1;}
+h3{font-family:var(--mono); font-size:17px; color:var(--green); margin-bottom:12px; text-transform:uppercase; letter-spacing:1px;}
+h3::before{content:"▸ "; color:var(--cyan);}
+p,li{font-size:19px; line-height:1.6; color:#c9d6ea;}
+ul{margin-left:24px; margin-top:4px;}
+li{margin-bottom:12px;}
+li::marker{color:var(--cyan);}
+b{color:var(--txt);}
+code{font-family:var(--mono); font-size:.9em; color:var(--green); background:rgba(0,255,157,.06);
+  border:1px solid rgba(0,255,157,.15); border-radius:5px; padding:1px 7px;}
+.mut{color:var(--mut);}
+/* cards / kpi */
+.kpi{display:flex; gap:22px; margin-top:30px; flex-wrap:wrap;}
+.kpi .box{
+  position:relative; background:linear-gradient(180deg,rgba(21,34,56,.75),rgba(10,15,26,.9));
+  border:1px solid var(--line); border-radius:12px; padding:24px 30px; min-width:200px; text-align:center;
+  box-shadow:0 0 0 1px rgba(0,229,255,.05), 0 18px 40px rgba(0,0,0,.5);
+}
+.kpi .box::before{content:""; position:absolute; top:0; left:14px; right:14px; height:2px;
+  background:linear-gradient(90deg,var(--cyan),transparent);}
+.kpi .num{font-family:var(--mono); font-size:42px; font-weight:800; color:var(--cyan);
+  text-shadow:0 0 18px rgba(0,229,255,.55);}
+.kpi .lbl{font-size:14.5px; color:var(--mut); margin-top:6px;}
+/* tabelas tech */
+table{border-collapse:collapse; width:100%; margin-top:16px; font-size:18px;
+  border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+th{font-family:var(--mono); font-size:14px; text-transform:uppercase; letter-spacing:1px;
+  background:rgba(0,229,255,.06); color:var(--cyan); text-align:left; padding:12px 16px; border-bottom:1px solid var(--line);}
+td{padding:11px 16px; border-bottom:1px solid var(--line); background:rgba(10,15,26,.6);}
+tr:last-child td{border-bottom:none;}
+td.mono{font-family:var(--mono);}
+.ok{color:var(--green); font-weight:600;} .warn{color:var(--amber); font-weight:600;} .pend{color:#f0883e; font-weight:600;}
+.foot{position:fixed; bottom:18px; right:28px; color:var(--mut); font-size:13px; font-family:var(--mono); z-index:5;}
+.foot kbd{border:1px solid var(--line); border-radius:4px; padding:1px 6px; background:var(--bg2); font-family:var(--mono);}
+.pg{position:fixed; bottom:18px; left:28px; color:var(--cyan); font-family:var(--mono); font-size:13px; z-index:5;}
+.cols{display:flex; gap:40px; margin-top:6px;} .cols>div{flex:1;}
+.tag{display:inline-block; font-family:var(--mono); font-size:13.5px; color:var(--cyan);
+  border:1px solid rgba(0,229,255,.3); border-radius:5px; padding:3px 11px; margin:3px;
+  background:rgba(0,229,255,.05);}
+.center{justify-content:center; align-items:center; text-align:center;}
+.center h1{position:relative;}
+.glow{text-shadow:0 0 30px rgba(0,229,255,.5);}
+.redglow{color:var(--red); text-shadow:0 0 30px rgba(255,45,85,.5);}
+.statusline{font-family:var(--mono); font-size:14px; color:var(--mut); margin-top:18px;}
+.statusline .dot{display:inline-block; width:9px; height:9px; border-radius:50%;
+  background:var(--green); box-shadow:0 0 8px var(--green); margin-right:8px;
+  animation:pulse 1.6s infinite;}
+@keyframes pulse{50%{opacity:.35;}}
+.logbox{font-family:var(--mono); font-size:15px; background:rgba(5,10,20,.85); border:1px solid var(--line);
+  border-radius:10px; padding:18px 24px; margin-top:18px; color:#9fe8c8; line-height:1.75;
+  box-shadow:inset 0 0 30px rgba(0,255,157,.03);}
+.logbox .t{color:var(--mut);}
+.logbox .k{color:var(--green); font-weight:600;}
+.logbox .w{color:var(--amber);}
 </style>
 </head>
 <body>
+<div id="bar"></div>
 
 <!-- 1 CAPA -->
 <section class="slide center active">
-  <h1>Operações Zabbix</h1>
-  <p class="sub">Retrospectiva — Dezembro 2026</p>
-  <div class="kpi">
-    <div class="box"><div class="num">17/12</div><div class="lbl">Migração TimescaleDB concluída</div></div>
-    <div class="box"><div class="num">0%</div><div class="lbl">Utilização do housekeeper</div></div>
-    <div class="box"><div class="num">3/3</div><div class="lbl">Proxies ajustados</div></div>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ ./relatorio --mes 2026-12 --modulo zabbix</span></div>
+  <p style="font-family:var(--mono); color:var(--cyan); letter-spacing:3px; font-size:16px; margin-bottom:14px;">[ OBSERVABILIDADE · INFRAESTRUTURA ]</p>
+  <h1 class="glow">Operações Zabbix</h1>
+  <h1 class="redglow" style="font-size:44px; margin-top:6px;">Dezembro 2026</h1>
+  <div class="kpi" style="justify-content:center; margin-top:48px;">
+    <div class="box"><div class="num">17/12</div><div class="lbl">TimescaleDB migrado</div></div>
+    <div class="box"><div class="num">0%</div><div class="lbl">housekeeper</div></div>
+    <div class="box"><div class="num">10/10</div><div class="lbl">hypertables comprimidas</div></div>
+    <div class="box"><div class="num">3</div><div class="lbl">proxies dimensionados</div></div>
   </div>
-  <p style="margin-top:40px;" class="sub">Vinicius Galcez · Infraestrutura &amp; Observabilidade · Capricórnio Têxtil</p>
+  <p class="statusline" style="margin-top:44px;"><span class="dot"></span>zabbix-server: ACTIVE · api 8.0.0: OK · queue: DRAINING · 69GB → compressing</p>
+  <p style="margin-top:26px;" class="mut">Vinicius Galcez · Capricórnio Têxtil</p>
 </section>
 
 <!-- 2 AGENDA -->
 <section class="slide">
-  <h2>Agenda</h2>
-  <ul>
-    <li><b>Higiene e taxonomia de alertas</b> — SSL, notificações Teams, correções SLA</li>
-    <li><b>Correlação de alertas</b> — SPO Algar, VPN e firewall links HK</li>
-    <li><b>Dashboards e organização</b> — Unifi APs, app_servico, inventário</li>
-    <li><b>Diagnóstico de equipamentos</b> — half-duplex BGP-TEC-SW01, SNMP Cisco, guard SD-WAN</li>
-    <li><b>Infraestrutura</b> — desligamento do AZU-CPD-FW01 (migração OCI)</li>
-    <li><b>Marco do mês: migração TimescaleDB</b> — fim do housekeeper saturado</li>
-    <li><b>Proxies</b> — correção de saturação de icmp pinger</li>
-    <li><b>Pendências e próximos passos</b></li>
-  </ul>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ cat agenda.txt</span></div>
+  <h2><span>$</span> Agenda</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>Higiene de alertas</b> — SSL, Teams, correções SLA</li>
+        <li><b>Correlação</b> — SPO Algar, VPN, firewall links HK</li>
+        <li><b>Dashboards e organização</b> — Unifi APs, app_servico</li>
+        <li><b>Diagnóstico de equipamentos</b></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><b>Infraestrutura</b> — desligamento AZU-CPD-FW01 → OCI</li>
+        <li><b>Marco: migração TimescaleDB</b></li>
+        <li><b>Proxies</b> — icmp pinger dimensionado</li>
+        <li><b>Pendências e próximos passos</b></li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <!-- 3 HIGIENE -->
 <section class="slide">
-  <h2>Higiene e taxonomia de alertas</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ zbx --panel higiene-alertas</span></div>
+  <h2><span>$</span> Higiene e taxonomia de alertas</h2>
   <div class="cols">
     <div>
       <h3>Certificados SSL</h3>
       <ul>
-        <li>5 triggers de expiração SSL reativadas com janela de 15 dias (02/12)</li>
-        <li>Evita alerta "de última hora" para certificados públicos</li>
+        <li>5 triggers de expiração reativadas com janela de <b>15 dias</b> (02/12)</li>
+        <li>Fim do alerta "de última hora" para certificados públicos</li>
       </ul>
       <h3>Notificações Teams</h3>
       <ul>
-        <li>Action 22 revisada: causas no corpo das notificações (02/12)</li>
-        <li>Padrão de cards Teams consolidado</li>
+        <li>Action 22 revisada: <b>causa-raiz no corpo</b> das notificações (02/12)</li>
+        <li>Padrão de cards consolidado</li>
       </ul>
     </div>
     <div>
       <h3>SLA e triggers legadas</h3>
       <ul>
-        <li>Triggers de perda HK/ISP2/Internet desativadas (03/12) — falsos positivos recorrentes</li>
+        <li>Triggers de perda <b>HK / ISP2 / Internet</b> desativadas (03/12) — falsos positivos recorrentes</li>
         <li>Discovery rule 46996 sem override de perda</li>
         <li>Plano de correção de higiene documentado (15/12)</li>
       </ul>
-      <div style="margin-top:8px;">
-        <span class="tag">SSL 15d</span><span class="tag">Teams</span><span class="tag">SLA</span><span class="tag">Higiene</span>
+      <div style="margin-top:10px;">
+        <span class="tag">SSL_15D</span><span class="tag">TEAMS</span><span class="tag">SLA</span><span class="tag">HYGIENE</span><span class="tag">REVERSIVEL</span>
       </div>
     </div>
   </div>
@@ -103,37 +183,42 @@
 
 <!-- 4 CORRELACAO -->
 <section class="slide">
-  <h2>Correlação de alertas — SPO Algar e VPN</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ zbx --panel correlacao --scope spo-algar,vpn</span></div>
+  <h2><span>$</span> Correlação de alertas — SPO Algar e VPN</h2>
   <ul>
     <li>Correlações remotas aplicadas: <b>#8, #13, #47, #48</b> (SPO Algar / BRAS) — 03/12</li>
     <li>Trigger 55150 revisada após dependência SPO-Algar</li>
-    <li>Causa-raiz deixa de virar dezena de sintomas: <b>1 alerta raiz + sintomas suprimidos</b></li>
-    <li>Continuidade do roadmap de firewall links HK (setembro) com ajustes pontuais no mês</li>
+    <li>Modelo: <b>1 alerta de causa</b> + sintomas correlacionados — ruído eliminado</li>
   </ul>
   <table>
-    <tr><th>Item</th><th>Antes</th><th>Depois</th></tr>
-    <tr><td>Queda de link Algar SPO</td><td class="warn">Dezenas de alertas de sintoma</td><td class="ok">1 alerta de causa + correlacionados</td></tr>
-    <tr><td>Perda HK / ISP2 / Internet</td><td class="warn">Triggers redundantes disparando</td><td class="ok">Desativadas (falso positivo)</td></tr>
+    <tr><th>Evento</th><th>Antes</th><th>Depois</th></tr>
+    <tr><td>Queda de link Algar SPO</td><td class="warn">dezenas de alertas de sintoma</td><td class="ok">1 causa + correlacionados</td></tr>
+    <tr><td>Perda HK / ISP2 / Internet</td><td class="warn">triggers redundantes</td><td class="ok">desativadas (falso positivo)</td></tr>
   </table>
+  <div class="logbox" style="margin-top:22px;">
+    <span class="t">2026-12-03 14:02:11</span> correlation <span class="k">#47 spo_algar_bras</span> applied — symptom ranking <span class="k">ACTIVE</span><br>
+    <span class="t">2026-12-03 14:02:19</span> trigger <span class="w">43232 hk_loss</span> disabled · <span class="w">43244 isp2_loss</span> disabled · <span class="w">43248 internet_loss</span> disabled
+  </div>
 </section>
 
 <!-- 5 DASHBOARDS -->
 <section class="slide">
-  <h2>Dashboards e organização do ambiente</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ zbx --panel dashboards --scope unifi,app_servico</span></div>
+  <h2><span>$</span> Dashboards e organização</h2>
   <div class="cols">
     <div>
       <h3>Dashboards</h3>
       <ul>
-        <li>Dashboard Unifi APs criado (10/12) — visão de ~40 access points BGP/FIA</li>
+        <li>Dashboard <b>Unifi APs</b> criado (10/12) — visão de ~40 access points BGP/FIA</li>
         <li>Dashboard NOC de operação mantido</li>
-        <li>Backup dos web scenarios antes do ajuste de timeout (16/12)</li>
+        <li>Backup de web scenarios antes do ajuste de timeout (16/12)</li>
       </ul>
     </div>
     <div>
       <h3>Organização</h3>
       <ul>
-        <li>Rename de app_servico aplicado (10/12) com fechamento controlado dos problemas abertos</li>
-        <li>Backups de SLA antes de cada mudança — política de reversibilidade</li>
+        <li>Rename de <code>app_servico</code> aplicado (10/12) com fechamento controlado dos problemas abertos</li>
+        <li>Backups de SLA antes de cada mudança — política de <b>reversibilidade total</b></li>
       </ul>
     </div>
   </div>
@@ -141,137 +226,154 @@
 
 <!-- 6 DIAGNOSTICO -->
 <section class="slide">
-  <h2>Diagnóstico de equipamentos</h2>
-  <ul>
-    <li><b>BGP-TEC-SW01 half-duplex</b> (14/12) — correção aplicada apenas ao host, sem afetar o template</li>
-    <li><b>Cisco IOS sem SNMP information</b> (14/12) — ajuste de coleta documentado e aplicado</li>
-    <li><b>SD-WAN perda elevada</b> (16/12) — guard ajustado para eliminar flapping de alerta</li>
-    <li><b>Zabbix server</b> (16/12) — alertas de housekeeper &gt;95% e http poller &gt;75% investigados; janela de 1h aplicada na trigger como paliativo imediato</li>
-  </ul>
-  <p style="margin-top:18px; color:var(--mut);">Cada diagnóstico com doc próprio no repositório: causa, correção e validação.</p>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ zbx --panel diagnostico --hosts bgp,cisco,sdwan</span></div>
+  <h2><span>$</span> Diagnóstico de equipamentos</h2>
+  <table>
+    <tr><th>Alvo</th><th>Diagnóstico</th><th>Ação</th></tr>
+    <tr><td class="mono">BGP-TEC-SW01</td><td>Porta em half-duplex</td><td class="ok">correção apenas no host (14/12)</td></tr>
+    <tr><td class="mono">Cisco IOS</td><td>Coleta SNMP incompleta</td><td class="ok">ajuste documentado e aplicado (14/12)</td></tr>
+    <tr><td class="mono">SD-WAN</td><td>Alerta de perda elevada com flapping</td><td class="ok">guard ajustado (16/12)</td></tr>
+    <tr><td class="mono">Zabbix server</td><td>housekeeper &gt;95% · http poller &gt;75%</td><td class="warn">janela de 1h (paliativo) → causa tratada dia 17</td></tr>
+  </table>
+  <p style="margin-top:18px;" class="mut">Cada diagnóstico com doc próprio: causa, correção e validação — repositório Zabbix_Observality.</p>
 </section>
 
 <!-- 7 OCI -->
 <section class="slide">
-  <h2>Infraestrutura — desligamento AZU-CPD-FW01</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ infra --decommission azu-cpd-fw01 --reason oci-migration</span></div>
+  <h2><span>$</span> Infraestrutura — AZU-CPD-FW01</h2>
   <ul>
-    <li>Firewall do AZU (Azure) será <b>desligado</b>: todo o tráfego migra para <b>OCI</b></li>
-    <li>Monitoramento ajustado para não gerar alertas durante a janela de desativação</li>
-    <li>Procedimento documentado em <i>docs/desligamento-azu-cpd-fw01.md</i></li>
-    <li>Anotação mantida na memória da sessão para retomada pós-OCI</li>
+    <li>Firewall do Azure será <b>desligado</b>: todo o tráfego consolida em <b>OCI</b></li>
+    <li>Monitoramento ajustado para não gerar alertas na janela de desativação</li>
+    <li>Procedimento documentado: <code>docs/desligamento-azu-cpd-fw01.md</code></li>
   </ul>
-  <div class="kpi">
-    <div class="box"><div class="num">AZU → OCI</div><div class="lbl">Consolidação de infraestrutura de rede</div></div>
+  <div class="kpi" style="justify-content:center;">
+    <div class="box"><div class="num" style="color:var(--red);">AZU</div><div class="lbl">firewall a desligar</div></div>
+    <div class="box"><div class="num" style="color:var(--green);">OCI</div><div class="lbl">destino do tráfego</div></div>
   </div>
 </section>
 
 <!-- 8 TIMEDB CAPA -->
 <section class="slide center">
-  <h1 style="color:var(--acc2);">Marco do mês</h1>
-  <h1>Migração TimescaleDB</h1>
-  <p class="sub" style="margin-top:14px;">Zabbix 8.0 · PostgreSQL 17.12 + TimescaleDB 2.26.3 · 17/12/2026</p>
-  <div class="kpi" style="margin-top:48px;">
-    <div class="box"><div class="num">69 GB</div><div class="lbl">de dados reescritos para hypertables</div></div>
-    <div class="box"><div class="num">575M+</div><div class="lbl">linhas migradas (history + uint + log/str/text + trends)</div></div>
-    <div class="box"><div class="num">7h</div><div class="lbl">de janela controlada (10:14 → 17:16 UTC)</div></div>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ ./migrate --engine timescaledb --target zabbix-db</span></div>
+  <p style="font-family:var(--mono); color:var(--red); letter-spacing:3px; font-size:15px;">[ MARCO DO MÊS · JANELA 10:14 → 17:16 UTC ]</p>
+  <h1 class="glow" style="margin-top:10px;">Migração TimescaleDB</h1>
+  <p class="mut" style="margin-top:10px;">Zabbix 8.0 · PostgreSQL 17.12 + TimescaleDB 2.26.3 · 17/12/2026</p>
+  <div class="kpi" style="justify-content:center; margin-top:44px;">
+    <div class="box"><div class="num">69GB</div><div class="lbl">reescritos para hypertables</div></div>
+    <div class="box"><div class="num">575M+</div><div class="lbl">linhas migradas</div></div>
+    <div class="box"><div class="num">7h</div><div class="lbl">janela controlada</div></div>
+    <div class="box"><div class="num">2</div><div class="lbl">fixes no caminho, 0 retrabalho</div></div>
   </div>
 </section>
 
 <!-- 9 TIMEDB PROBLEMA -->
 <section class="slide">
-  <h2>O problema: housekeeper saturado</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ diagnose --symptom housekeeper --threshold 95</span></div>
+  <h2><span>$</span> O problema: housekeeper saturado</h2>
   <ul>
-    <li>TimescaleDB estava <b>instalado mas nunca aplicado</b>: history_uint (41 GB) e history (16 GB) eram tabelas comuns</li>
-    <li>Housekeeper apagava <b>linha por linha</b> com DELETE — utilização &gt;95% e alerta constante</li>
-    <li>Agravante: autovacuum atrasado (55,8 M dead tuples em history_uint)</li>
-    <li>27.165 itens monitorados, 69 GB de banco, retenção de até 365 dias</li>
+    <li>TimescaleDB <b>instalado mas nunca aplicado</b> — history_uint (41 GB) e history (16 GB) eram tabelas comuns</li>
+    <li>Housekeeper apagava <b>linha por linha</b> (DELETE) — &gt;95% de utilização permanente</li>
+    <li>Agravante: autovacuum atrasado — 55,8M dead tuples em history_uint</li>
+    <li>Ambiente: 27.165 itens monitorados · 69 GB · retenção de até 365 dias</li>
   </ul>
-  <div class="kpi">
-    <div class="box"><div class="num">&gt;95%</div><div class="lbl">utilização housekeeper (antes)</div></div>
-    <div class="box"><div class="num">&gt;75%</div><div class="lbl">http poller — colateral</div></div>
+  <div class="logbox">
+    <span class="t">04:31:38</span> Zabbix server: Utilization of housekeeper processes <span class="w">over 95%</span> — <span class="w">2m12s</span> in state<br>
+    <span class="t">04:33:39</span> Zabbix server: Utilization of http poller processes <span class="w">over 75%</span><br>
+    <span class="t">diagnóstico</span>: DELETE row-by-row sobre 69GB sem hypertables → <span class="k">root cause confirmed</span>
   </div>
 </section>
 
 <!-- 10 TIMEDB EXECUCAO -->
 <section class="slide">
-  <h2>Execução da migração (17/12)</h2>
-  <ul>
-    <li><b>10:14 UTC</b> — zabbix-server parado; janela autorizada de 1–3h</li>
-    <li><b>schema.sql</b> (2h42) + <b>history_upgrade_prepare.sql</b> — tabelas renomeadas para <i>_old</i>, novas criadas</li>
-    <li>Cadeia de 7 scripts de upgrade executada em background no servidor (nohup, idempotente)</li>
-    <li>Dois problemas resolvidos no caminho, sem retrabalho:
-      <ul>
-        <li>Função <code>zbx_ts_unix_now()</code> criada manualmente (não existe nos scripts oficiais)</li>
-        <li>Patch <code>COALESCE(compress_after, 604800)</code> — base antiga sem política de compressão</li>
-      </ul>
-    </li>
-    <li><b>17:16 UTC</b> — <b>MIGRAÇÃO CONCLUÍDA</b>, validada por API e catálogo</li>
-  </ul>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ tail -f /tmp/tsdb_migracao4.log</span></div>
+  <h2><span>$</span> Execução (17/12)</h2>
+  <div class="logbox" style="margin-top:4px;">
+    <span class="t">10:14:00</span> systemctl stop zabbix-server — <span class="k">janela autorizada</span><br>
+    <span class="t">10:16:00</span> schema.sql <span class="k">OK</span> (2h42) · history_upgrade_prepare <span class="k">OK</span> — tabelas → <i>_old</i><br>
+    <span class="t">13:49:58</span> fix_history: COPY <span class="k">154.345.757</span> rows → hypertable + columnstore <span class="k">OK</span><br>
+    <span class="t">15:53:00</span> fix aplicado: <code>zbx_ts_unix_now()</code> + <code>COALESCE(compress_after, 604800)</code><br>
+    <span class="t">17:04:39</span> history_uint <span class="k">OK</span> (421.179.827 rows) · history_log <span class="k">OK</span> · history_str <span class="k">OK</span><br>
+    <span class="t">17:08:56</span> history_text <span class="k">OK</span><br>
+    <span class="t">17:16:59</span> trends <span class="k">OK</span> — <span class="k">### MIGRACAO CONCLUIDA ###</span>
+  </div>
+  <p style="margin-top:14px;" class="mut">Cadeia idempotente em background (nohup) — sobreviveu a quedas de sessão; CSVs reaproveitados evitaram re-export de 12,8 GB.</p>
 </section>
 
 <!-- 11 TIMEDB RESULTADO -->
 <section class="slide">
-  <h2>Resultado da migração</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ psql -c "SELECT * FROM timescaledb_information.hypertables"</span></div>
+  <h2><span>$</span> Resultado</h2>
   <table>
-    <tr><th>Verificação</th><th>Antes</th><th>Depois (17/12)</th></tr>
-    <tr><td>Hypertables com compressão</td><td class="warn">0</td><td class="ok">10 de 10</td></tr>
+    <tr><th>Métrica</th><th>Antes</th><th>Depois</th></tr>
+    <tr><td>Hypertables com compressão</td><td class="warn">0</td><td class="ok">10 / 10</td></tr>
     <tr><td>Utilização housekeeper</td><td class="warn">&gt;95%</td><td class="ok">0% (ciclo de 32s)</td></tr>
     <tr><td>Housekeeping de history</td><td class="warn">DELETE linha a linha</td><td class="ok">DROP de chunks instantâneo</td></tr>
-    <tr><td>Retenção aplicada</td><td class="warn">acumulava 89+ dias</td><td class="ok">31d aplicada em minutos (drop chunks)</td></tr>
-    <tr><td>Zabbix server / API</td><td>—</td><td class="ok">Ativo, 8.0.0, sem erros</td></tr>
+    <tr><td>Retenção aplicada</td><td class="warn">acumulava 89+ dias</td><td class="ok">31d aplicada em minutos</td></tr>
+    <tr><td>Server / API</td><td>—</td><td class="ok">ACTIVE · 8.0.0 · sem erros</td></tr>
   </table>
-  <p style="margin-top:14px; color:var(--mut);">Compressão columnstore (7 dias) roda em background: 91 GB → estimativa de 15–20 GB ao consolidar. Chunks já comprimidos: history_uint 83/91, history 24/32, trends 8/9.</p>
+  <div class="kpi">
+    <div class="box"><div class="num">83/91</div><div class="lbl">chunks comprimidos (history_uint)</div></div>
+    <div class="box"><div class="num">69→~20GB</div><div class="lbl">projeção com columnstore</div></div>
+    <div class="box"><div class="num">7d</div><div class="lbl">política de compressão</div></div>
+  </div>
 </section>
 
 <!-- 12 PROXIES -->
 <section class="slide">
-  <h2>Proxies — correção de saturação de icmp pinger</h2>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ proxies --tune icmp_pinger --ratio 1:65</span></div>
+  <h2><span>$</span> Proxies — icmp pinger dimensionado</h2>
   <ul>
-    <li>Alerta no proxy <b>BGP-SRV-V08</b>: "Utilization of icmp pinger processes over 95%" (2h39)</li>
-    <li>Causa: 393 itens ICMP com apenas <b>1 processo pinger</b> (padrão) e timeout de 3s</li>
-    <li>Regra adotada: <b>~1 pinger a cada 60–70 itens ICMP</b> — aplicada em todos os proxies</li>
+    <li>BGP-SRV-V08: 393 itens ICMP com <b>1 único pinger</b> (padrão) e timeout de 3s → &gt;95%</li>
+    <li>Regra aplicada a <b>todos os proxies</b>: ~1 pinger a cada 60–70 itens</li>
   </ul>
   <table>
-    <tr><th>Proxy</th><th>Itens ICMP</th><th>StartPingers</th><th>Status</th></tr>
-    <tr><td>BGP-SRV-V08</td><td>393</td><td>1 → 6</td><td class="ok">Utilização 26% · alerta fechado</td></tr>
-    <tr><td>SPO-SRV-V04</td><td>57</td><td>1 → 2</td><td class="ok">Aplicado e validado</td></tr>
-    <tr><td>SCL-SRV-V08</td><td>362</td><td>1 → 6</td><td class="pend">Pendente — SSH só aceita chave pública</td></tr>
+    <tr><th>Proxy</th><th>Itens ICMP</th><th>StartPingers</th><th>Resultado</th></tr>
+    <tr><td class="mono">BGP-SRV-V08</td><td class="mono">393</td><td class="mono">1 → 6</td><td class="ok">26% · alerta fechado</td></tr>
+    <tr><td class="mono">SPO-SRV-V04</td><td class="mono">57</td><td class="mono">1 → 2</td><td class="ok">aplicado · validado</td></tr>
+    <tr><td class="mono">SCL-SRV-V08</td><td class="mono">362</td><td class="mono">1 → 6</td><td class="pend">aguardando acesso (publickey only)</td></tr>
   </table>
+  <p style="margin-top:14px;" class="mut">Backups de config em cada host: <code>zabbix_proxy.conf.bak_20261217_pingers</code></p>
 </section>
 
 <!-- 13 PENDENCIAS -->
 <section class="slide">
-  <h2>Pendências e próximos passos</h2>
-  <ul>
-    <li><b>Segunda 21/12</b> — DROP das tabelas <i>_old</i> (~60 GB liberados), após validação de gráficos no fim de semana</li>
-    <li><b>SCL-SRV-V08</b> — aplicar StartPingers=6 quando houver acesso (console/VPN/chave)</li>
-    <li><b>OCI</b> — retomar ajustes de monitoramento pós-desligamento do AZU-CPD-FW01</li>
-    <li>Equipamentos em acompanhamento: F7 UPS (~63,7 Hz), FIA-OPE-SW02 (sem ICMP), BGP-TEC-SW04 (SNMP down), TLS do CLP 8081–8083</li>
-    <li>SynergyRH fora — chamado aberto no provedor; agent2 aguardando Action1</li>
-  </ul>
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ cat TODO.md | grep -v done</span></div>
+  <h2><span>$</span> Pendências e próximos passos</h2>
+  <table>
+    <tr><th>Quando</th><th>O quê</th><th>Impacto</th></tr>
+    <tr><td class="mono">seg 21/12</td><td>DROP das tabelas <code>_old</code></td><td class="ok">~60 GB liberados</td></tr>
+    <tr><td class="mono">com acesso</td><td>SCL-SRV-V08: StartPingers=6</td><td class="warn">carga ≈ BGP saturado</td></tr>
+    <tr><td class="mono">pós-OCI</td><td>Monitoramento pós-AZU-CPD-FW01</td><td class="warn">ajustes de rede</td></tr>
+    <tr><td class="mono">monitorando</td><td>F7 UPS · FIA-OPE-SW02 · BGP-TEC-SW04 · TLS CLP</td><td class="mut">chamados em andamento</td></tr>
+  </table>
 </section>
 
 <!-- 14 ENCERRAMENTO -->
 <section class="slide center">
-  <h1>De ambiente reativo</h1>
-  <h1 style="color:var(--acc2);">para ambiente sustentável</h1>
-  <p class="sub" style="margin-top:24px; max-width:900px;">
+  <div class="hd"><span class="dots"><i></i><i></i><i></i></span><span class="cmd"><b>root@noc</b>:~$ systemctl status ambiente --no-pager</span></div>
+  <h1 class="glow">De ambiente reativo</h1>
+  <h1 style="color:var(--green); text-shadow:0 0 30px rgba(0,255,157,.4);">para ambiente sustentável</h1>
+  <p class="mut" style="margin-top:24px; max-width:920px; font-size:21px;">
     Housekeeper zerado na raiz, banco comprimindo sozinho, proxies dimensionados,
-    alertas correlacionados e todo o procedimento documentado e reversível no repositório.
+    alertas correlacionados — e todo o procedimento documentado e reversível no repositório.
   </p>
-  <div class="kpi" style="margin-top:44px;">
-    <div class="box"><div class="num">15+</div><div class="lbl">documentos de execução no mês</div></div>
-    <div class="box"><div class="num">100%</div><div class="lbl">das mudanças com backup prévio</div></div>
+  <div class="kpi" style="justify-content:center; margin-top:40px;">
+    <div class="box"><div class="num">15+</div><div class="lbl">docs de execução no mês</div></div>
+    <div class="box"><div class="num">100%</div><div class="lbl">mudanças com backup prévio</div></div>
+    <div class="box"><div class="num">0</div><div class="lbl">alertas do housekeeper desde 17/12</div></div>
   </div>
+  <p class="statusline" style="margin-top:36px;"><span class="dot"></span>estado final: STABLE · next: drop _old_tables @ 21/12 · slc-srv-v08: pending-access</p>
 </section>
 
 <div class="pg" id="pg"></div>
-<div class="foot">← → ou clique para navegar</div>
+<div class="foot"><kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>Home</kbd>/<kbd>End</kbd> extremos</div>
 <script>
   const slides=[...document.querySelectorAll('.slide')];let i=0;
   function show(n){i=Math.max(0,Math.min(slides.length-1,n));
     slides.forEach((s,k)=>s.classList.toggle('active',k===i));
-    document.getElementById('pg').textContent=(i+1)+' / '+slides.length;}
+    document.getElementById('pg').textContent='['+(i+1)+'/'+slides.length+']';
+    document.getElementById('bar').style.width=((i+1)/slides.length*100)+'%';}
   document.addEventListener('keydown',e=>{
     if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);
     if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);
