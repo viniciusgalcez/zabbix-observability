@@ -25,7 +25,13 @@ ativo por 2h39 no proxy BGP-SRV-V08 (172.18.2.51, Ubuntu 24.04, modo ativo).
 
 ## Observações
 
-- Os demais proxies (`SPO-SRV-V04`, `SCL-SRV-V08`) também têm itens ICMP —
-  se algum saturar, mesma correção (`StartPingers` proporcional à carga,
-  ~1 pinger a cada 60-70 itens).
-- Verificação rápida: item `process.icmp_pinger.avg.busy` do host do proxy.
+- **Correção estendida aos demais proxies em 17/12 à tarde:**
+  - `SPO-SRV-V04` (172.17.2.54, 57 itens ICMP): `StartPingers=2` — aplicado e
+    validado (2 processos em execução).
+  - `BGP-SRV-V08` (172.18.2.51, 393 itens): `StartPingers=6` — validado (6 processos).
+  - `SCL-SRV-V08` (172.16.2.51, 362 itens ICMP): **pendente** — o sshd só aceita
+    chave pública (senha recusada para administrator e root, direto e via .51/BGP).
+    Aplicar `StartPingers=6` quando houver acesso (usuário a informar o caminho).
+- Regra adotada: ~1 pinger para cada 60-70 itens ICMP.
+- Verificação rápida: item `process.icmp_pinger.avg.busy` do host do proxy,
+  ou `ps aux | grep "[i]cmp pinger" | wc -l` no servidor do proxy.
