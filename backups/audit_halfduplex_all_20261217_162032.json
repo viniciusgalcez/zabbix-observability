@@ -1,0 +1,298 @@
+[
+ {
+  "host": "BGP-ACA-SW01",
+  "hostid": "10732",
+  "rule_discover": "0",
+  "triggers": 41,
+  "enabled": 9,
+  "firing": 0
+ },
+ {
+  "host": "BGP-ADM-SW01",
+  "hostid": "10833",
+  "rule_discover": "0",
+  "triggers": 22,
+  "enabled": 2,
+  "firing": 0
+ },
+ {
+  "host": "BGP-CPD-SW01",
+  "hostid": "10790",
+  "rule_discover": "0",
+  "triggers": 39,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "BGP-CPD-SW02",
+  "hostid": "10807",
+  "rule_discover": "0",
+  "triggers": 40,
+  "enabled": 40,
+  "firing": 0
+ },
+ {
+  "host": "BGP-EXP-SW01",
+  "hostid": "10836",
+  "rule_discover": "0",
+  "triggers": 19,
+  "enabled": 18,
+  "firing": 0
+ },
+ {
+  "host": "BGP-EXP-SW02",
+  "hostid": "10783",
+  "rule_discover": "0",
+  "triggers": 12,
+  "enabled": 3,
+  "firing": 0
+ },
+ {
+  "host": "BGP-EXP-SW03",
+  "hostid": "10775",
+  "rule_discover": "0",
+  "triggers": 15,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "BGP-POR-SW01",
+  "hostid": "10805",
+  "rule_discover": "0",
+  "triggers": 8,
+  "enabled": 8,
+  "firing": 0
+ },
+ {
+  "host": "BGP-REV-SW01",
+  "hostid": "10810",
+  "rule_discover": "0",
+  "triggers": 4,
+  "enabled": 3,
+  "firing": 0
+ },
+ {
+  "host": "BGP-TEC-SW01",
+  "hostid": "10791",
+  "rule_discover": "0",
+  "triggers": 35,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "BGP-TEC-SW02",
+  "hostid": "10818",
+  "rule_discover": "0",
+  "triggers": 24,
+  "enabled": 21,
+  "firing": 0
+ },
+ {
+  "host": "BGP-TEC-SW03",
+  "hostid": "10838",
+  "rule_discover": "0",
+  "triggers": 46,
+  "enabled": 7,
+  "firing": 0
+ },
+ {
+  "host": "BGP-TEC-SW04",
+  "hostid": "10742",
+  "rule_discover": "0",
+  "triggers": 37,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "FIA-ANL-SW01",
+  "hostid": "11231",
+  "rule_discover": "0",
+  "triggers": 5,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "FIA-ANL-SW02",
+  "hostid": "11232",
+  "rule_discover": "0",
+  "triggers": 4,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "FIA-ARM-SW01",
+  "hostid": "11230",
+  "rule_discover": "0",
+  "triggers": 3,
+  "enabled": 1,
+  "firing": 0
+ },
+ {
+  "host": "FIA-CPD-SW01",
+  "hostid": "11228",
+  "rule_discover": "0",
+  "triggers": 7,
+  "enabled": 1,
+  "firing": 0
+ },
+ {
+  "host": "FIA-OPE-SW01",
+  "hostid": "11233",
+  "rule_discover": "0",
+  "triggers": 5,
+  "enabled": 5,
+  "firing": 0
+ },
+ {
+  "host": "FIA-OPE-SW02",
+  "hostid": "11229",
+  "rule_discover": "0",
+  "triggers": 7,
+  "enabled": 7,
+  "firing": 0
+ },
+ {
+  "host": "SCL-ACA-SW01",
+  "hostid": "10813",
+  "rule_discover": "0",
+  "triggers": 22,
+  "enabled": 20,
+  "firing": 0
+ },
+ {
+  "host": "SCL-ALM-SW01",
+  "hostid": "10767",
+  "rule_discover": "0",
+  "triggers": 17,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "SCL-CLD-SW01",
+  "hostid": "10859",
+  "rule_discover": "0",
+  "triggers": 4,
+  "enabled": 4,
+  "firing": 0
+ },
+ {
+  "host": "SCL-CPD-SW01",
+  "hostid": "10731",
+  "rule_discover": "0",
+  "triggers": 43,
+  "enabled": 43,
+  "firing": 0
+ },
+ {
+  "host": "SCL-CPD-SW02",
+  "hostid": "10744",
+  "rule_discover": "0",
+  "triggers": 17,
+  "enabled": 1,
+  "firing": 0
+ },
+ {
+  "host": "SCL-DRH-SW01",
+  "hostid": "10798",
+  "rule_discover": "0",
+  "triggers": 22,
+  "enabled": 21,
+  "firing": 0
+ },
+ {
+  "host": "SCL-EXP-SW01",
+  "hostid": "10844",
+  "rule_discover": "0",
+  "triggers": 27,
+  "enabled": 24,
+  "firing": 0
+ },
+ {
+  "host": "SCL-MAN-SW01",
+  "hostid": "10779",
+  "rule_discover": "0",
+  "triggers": 25,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC1-SW01",
+  "hostid": "10746",
+  "rule_discover": "0",
+  "triggers": 11,
+  "enabled": 1,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC1-SW02",
+  "hostid": "10847",
+  "rule_discover": "0",
+  "triggers": 71,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC1-SW03",
+  "hostid": "10801",
+  "rule_discover": "0",
+  "triggers": 59,
+  "enabled": 59,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC1-SW04",
+  "hostid": "10841",
+  "rule_discover": "0",
+  "triggers": 3,
+  "enabled": 3,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC2-SW01",
+  "hostid": "10735",
+  "rule_discover": "0",
+  "triggers": 75,
+  "enabled": 75,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TEC2-SW02",
+  "hostid": "10803",
+  "rule_discover": "0",
+  "triggers": 12,
+  "enabled": 1,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TIN-SW01",
+  "hostid": "10756",
+  "rule_discover": "0",
+  "triggers": 36,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "SCL-TIN-SW02",
+  "hostid": "10780",
+  "rule_discover": "0",
+  "triggers": 22,
+  "enabled": 0,
+  "firing": 0
+ },
+ {
+  "host": "SCL-URD-SW01",
+  "hostid": "10757",
+  "rule_discover": "0",
+  "triggers": 29,
+  "enabled": 19,
+  "firing": 0
+ },
+ {
+  "host": "SPO-CPD-SW01",
+  "hostid": "10834",
+  "rule_discover": "0",
+  "triggers": 55,
+  "enabled": 48,
+  "firing": 0
+ }
+]

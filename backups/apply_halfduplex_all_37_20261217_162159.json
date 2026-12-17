@@ -1,0 +1,132 @@
+{
+ "BGP-ACA-SW01": {
+  "desabilitadas": 9,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-ADM-SW01": {
+  "desabilitadas": 2,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-CPD-SW02": {
+  "desabilitadas": 40,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-EXP-SW01": {
+  "desabilitadas": 18,
+  "falha": 0,
+  "eventos_fechados": 7
+ },
+ "BGP-EXP-SW02": {
+  "desabilitadas": 3,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-POR-SW01": {
+  "desabilitadas": 8,
+  "falha": 0,
+  "eventos_fechados": 27
+ },
+ "BGP-REV-SW01": {
+  "desabilitadas": 3,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-TEC-SW02": {
+  "desabilitadas": 21,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "BGP-TEC-SW03": {
+  "desabilitadas": 7,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "FIA-ARM-SW01": {
+  "desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "FIA-CPD-SW01": {
+  "desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "FIA-OPE-SW01": {
+  "desabilitadas": 5,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "FIA-OPE-SW02": {
+  "desabilitadas": 7,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-ACA-SW01": {
+  "desabilitadas": 20,
+  "falha": 0,
+  "eventos_fechados": 18
+ },
+ "SCL-CLD-SW01": {
+  "desabilitadas": 4,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-CPD-SW01": {
+  "desabilitadas": 43,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-CPD-SW02": {
+  "desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-DRH-SW01": {
+  "desabilitadas": 21,
+  "falha": 0,
+  "eventos_fechados": 30
+ },
+ "SCL-EXP-SW01": {
+  "desabilitadas": 24,
+  "falha": 0,
+  "eventos_fechados": 26
+ },
+ "SCL-TEC1-SW01": {
+  "desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-TEC1-SW03": {
+  "desabilitadas": 59,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-TEC1-SW04": {
+  "desabilitadas": 3,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-TEC2-SW01": {
+  "desabilitadas": 75,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-TEC2-SW02": {
+  "desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0
+ },
+ "SCL-URD-SW01": {
+  "desabilitadas": 19,
+  "falha": 0,
+  "eventos_fechados": 59
+ },
+ "SPO-CPD-SW01": {
+  "desabilitadas": 48,
+  "falha": 0,
+  "eventos_fechados": 28
+ }
+}

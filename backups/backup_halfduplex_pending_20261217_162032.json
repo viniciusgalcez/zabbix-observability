@@ -1,0 +1,2534 @@
+[
+ {
+  "host": "BGP-ACA-SW01",
+  "hostid": "10732",
+  "rules": [
+   {
+    "itemid": "52379",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "42263",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44230",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44409",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44412",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44414",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44415",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44419",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44420",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44421",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-ADM-SW01",
+  "hostid": "10833",
+  "rules": [
+   {
+    "itemid": "53479",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "40479",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67472",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-CPD-SW02",
+  "hostid": "10807",
+  "rules": [
+   {
+    "itemid": "53279",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "31959",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31960",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31961",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31962",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31963",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31964",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31965",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31966",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31967",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31968",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31969",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31970",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31971",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31972",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31973",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31974",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31975",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31976",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31977",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31978",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31979",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31980",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31981",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31982",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31983",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31984",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31985",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31986",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31987",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31988",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31989",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31990",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31991",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31992",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31993",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31994",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31995",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31996",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31997",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31998",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-EXP-SW01",
+  "hostid": "10836",
+  "rules": [
+   {
+    "itemid": "53579",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "30826",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30828",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30830",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30832",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30833",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30834",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30835",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30836",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30839",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30841",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30843",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30844",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30845",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "37582",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "39868",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "40218",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "40471",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "40474",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-EXP-SW02",
+  "hostid": "10783",
+  "rules": [
+   {
+    "itemid": "52929",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "39079",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "39080",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "39163",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-POR-SW01",
+  "hostid": "10805",
+  "rules": [
+   {
+    "itemid": "53229",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "31951",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31952",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31953",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31954",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31955",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31956",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31957",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31958",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-REV-SW01",
+  "hostid": "10810",
+  "rules": [
+   {
+    "itemid": "53329",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28952",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28953",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28954",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-TEC-SW02",
+  "hostid": "10818",
+  "rules": [
+   {
+    "itemid": "53429",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28898",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28899",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28900",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28901",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28902",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28904",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28905",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28906",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28907",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28908",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28909",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28910",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28911",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28913",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28914",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28915",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28916",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28917",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28918",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28919",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28920",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "BGP-TEC-SW03",
+  "hostid": "10838",
+  "rules": [
+   {
+    "itemid": "53629",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "31140",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31143",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31147",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31149",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31150",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67906",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67907",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "FIA-ARM-SW01",
+  "hostid": "11230",
+  "rules": [
+   {
+    "itemid": "115613",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "64453",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "FIA-CPD-SW01",
+  "hostid": "11228",
+  "rules": [
+   {
+    "itemid": "115495",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "67483",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "FIA-OPE-SW01",
+  "hostid": "11233",
+  "rules": [
+   {
+    "itemid": "115790",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "64708",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "64709",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "64710",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "64711",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "64712",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "FIA-OPE-SW02",
+  "hostid": "11229",
+  "rules": [
+   {
+    "itemid": "115554",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "67506",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67507",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67508",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67509",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67510",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67511",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "67512",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-ACA-SW01",
+  "hostid": "10813",
+  "rules": [
+   {
+    "itemid": "53379",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28817",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28818",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28819",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28820",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28821",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28822",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28823",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28824",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28825",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28827",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28828",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28829",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28830",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28831",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28832",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28834",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28836",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28837",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28838",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "44624",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-CLD-SW01",
+  "hostid": "10859",
+  "rules": [
+   {
+    "itemid": "53829",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "34942",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34943",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34944",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34945",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-CPD-SW01",
+  "hostid": "10731",
+  "rules": [
+   {
+    "itemid": "52329",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "35001",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35002",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35003",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35004",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35005",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35006",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35007",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35008",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35009",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35010",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35011",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35012",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35013",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35014",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35015",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35016",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35017",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35018",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35019",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35020",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35021",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35022",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35023",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35024",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35025",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35026",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35027",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35028",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35029",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35030",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35031",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35032",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35033",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35034",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35035",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35036",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35037",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35039",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35040",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35041",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35042",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35043",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "35044",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-CPD-SW02",
+  "hostid": "10744",
+  "rules": [
+   {
+    "itemid": "52529",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "33553",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-DRH-SW01",
+  "hostid": "10798",
+  "rules": [
+   {
+    "itemid": "53079",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28795",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28796",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28797",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28798",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28799",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28800",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28801",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28802",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28803",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28804",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28805",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28806",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28807",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28808",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28809",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28810",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28811",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28812",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28813",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28814",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28815",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-EXP-SW01",
+  "hostid": "10844",
+  "rules": [
+   {
+    "itemid": "53729",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28922",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28923",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28924",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28926",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28927",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28928",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28929",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28930",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28932",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28933",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28934",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28935",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28936",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28937",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28939",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28940",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28941",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28942",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28943",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28944",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28945",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28946",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28947",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28948",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-TEC1-SW01",
+  "hostid": "10746",
+  "rules": [
+   {
+    "itemid": "52579",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "35189",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-TEC1-SW03",
+  "hostid": "10801",
+  "rules": [
+   {
+    "itemid": "53129",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "30766",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30767",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30768",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30769",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30770",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30771",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30772",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30773",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30774",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30775",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30776",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30777",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30778",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30779",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30780",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30781",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30782",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30783",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30784",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30786",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30787",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30788",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30789",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30790",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30791",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30792",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30793",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30794",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30795",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30796",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30797",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30798",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30799",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30800",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30801",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30802",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30803",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30804",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30805",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30806",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30807",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30808",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30809",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30810",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30811",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30812",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30813",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30814",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30815",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30816",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30817",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30818",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30819",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30820",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30821",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30822",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30823",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "30824",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "64869",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-TEC1-SW04",
+  "hostid": "10841",
+  "rules": [
+   {
+    "itemid": "53679",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "31155",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31156",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "31157",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-TEC2-SW01",
+  "hostid": "10735",
+  "rules": [
+   {
+    "itemid": "52429",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "34366",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34367",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34368",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34369",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34370",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34371",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34372",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34373",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34374",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34375",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34376",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34377",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34378",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34379",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34380",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34381",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34382",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34383",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34384",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34385",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34386",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34387",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34388",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34389",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34390",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34391",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34392",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34393",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34394",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34395",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34396",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34397",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34398",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34399",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34400",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34401",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34402",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34403",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34404",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34405",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34406",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34407",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34408",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34409",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34410",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34411",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34412",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34413",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34414",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34415",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34416",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34417",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34418",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34419",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34420",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34421",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34422",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34423",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34424",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34425",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34426",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34427",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34428",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34429",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34430",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34431",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34432",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34433",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34434",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34435",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34436",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34437",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34438",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34439",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34440",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-TEC2-SW02",
+  "hostid": "10803",
+  "rules": [
+   {
+    "itemid": "53179",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "64924",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SCL-URD-SW01",
+  "hostid": "10757",
+  "rules": [
+   {
+    "itemid": "52679",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "28873",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28875",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28876",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28877",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28878",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28880",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28881",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28882",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28884",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28885",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28886",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28887",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28888",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28890",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28891",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28892",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28893",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28894",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "28895",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "host": "SPO-CPD-SW01",
+  "hostid": "10834",
+  "rules": [
+   {
+    "itemid": "53529",
+    "discover": "0"
+   }
+  ],
+  "enabled": [
+   {
+    "triggerid": "34946",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34947",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34948",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34949",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34950",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34951",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34952",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34953",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34955",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34956",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34957",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34958",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34960",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34961",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34962",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34963",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34964",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34965",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34966",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34967",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34969",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34970",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34971",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34972",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34973",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34974",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34975",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34976",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34977",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34978",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34979",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34980",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34981",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34982",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34983",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34984",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34985",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34986",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34987",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34988",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34989",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34990",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34992",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34993",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34994",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34995",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34996",
+    "status": "0",
+    "value": "0"
+   },
+   {
+    "triggerid": "34997",
+    "status": "0",
+    "value": "0"
+   }
+  ]
+ }
+]
