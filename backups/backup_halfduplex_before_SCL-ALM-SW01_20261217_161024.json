@@ -1,0 +1,123 @@
+{
+ "hostid": "10767",
+ "rules": [
+  {
+   "itemid": "52729",
+   "name": "EtherLike-MIB Discovery",
+   "discover": "0",
+   "status": "0"
+  }
+ ],
+ "protos": [
+  {
+   "triggerid": "26381",
+   "description": "Cisco IOS: Interface {#IFNAME}({#IFALIAS}): In half-duplex mode",
+   "status": "0"
+  }
+ ],
+ "triggers": [
+  {
+   "triggerid": "29955",
+   "description": "Cisco IOS: Interface gi1/0/6(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29956",
+   "description": "Cisco IOS: Interface gi1/0/1(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29957",
+   "description": "Cisco IOS: Interface gi1/0/44(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29959",
+   "description": "Cisco IOS: Interface gi1/0/2(Mesa Pablo): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29960",
+   "description": "Cisco IOS: Interface gi1/0/11(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29961",
+   "description": "Cisco IOS: Interface gi1/0/7(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29962",
+   "description": "Cisco IOS: Interface gi1/0/10(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29963",
+   "description": "Cisco IOS: Interface gi1/0/8(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29964",
+   "description": "Cisco IOS: Interface gi1/0/47(SCL-ALM-UPS01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29965",
+   "description": "Cisco IOS: Interface gi1/0/12(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29966",
+   "description": "Cisco IOS: Interface gi1/0/14(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29967",
+   "description": "Cisco IOS: Interface gi1/0/46(SCL-ALMOXARIFADO-PB): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29968",
+   "description": "Cisco IOS: Interface te1/0/1(Uplink SCL-CPD-SW01 - te3/0/4): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29969",
+   "description": "Cisco IOS: Interface gi1/0/9(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29971",
+   "description": "Cisco IOS: Interface gi1/0/48(SCL-ALM-AP01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "29972",
+   "description": "Cisco IOS: Interface gi1/0/13(Camera-IP): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "45461",
+   "description": "Cisco IOS: Interface gi1/0/3(): In half-duplex mode",
+   "status": "1",
+   "value": "0"
+  }
+ ],
+ "active_events": []
+}

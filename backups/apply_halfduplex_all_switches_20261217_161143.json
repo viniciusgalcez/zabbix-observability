@@ -1,0 +1,32 @@
+{
+ "BGP-CPD-SW01": {
+  "triggers_desabilitadas": 0,
+  "falha": 0,
+  "eventos_fechados": 0,
+  "falha_ev": 0
+ },
+ "BGP-TEC-SW01": {
+  "triggers_desabilitadas": 30,
+  "falha": 0,
+  "eventos_fechados": 36,
+  "falha_ev": 0
+ },
+ "BGP-TEC-SW04": {
+  "triggers_desabilitadas": 15,
+  "falha": 0,
+  "eventos_fechados": 136,
+  "falha_ev": 0
+ },
+ "SCL-ALM-SW01": {
+  "triggers_desabilitadas": 16,
+  "falha": 0,
+  "eventos_fechados": 0,
+  "falha_ev": 0
+ },
+ "SCL-TEC1-SW02": {
+  "triggers_desabilitadas": 1,
+  "falha": 0,
+  "eventos_fechados": 0,
+  "falha_ev": 0
+ }
+}

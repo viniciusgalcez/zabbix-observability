@@ -1,0 +1,337 @@
+{
+ "hostid": "10791",
+ "rules": [
+  {
+   "itemid": "53029",
+   "name": "EtherLike-MIB Discovery",
+   "discover": "0",
+   "status": "0"
+  }
+ ],
+ "protos": [
+  {
+   "triggerid": "26519",
+   "description": "Cisco IOS: Interface {#IFNAME}({#IFALIAS}): In half-duplex mode",
+   "status": "0"
+  }
+ ],
+ "triggers": [
+  {
+   "triggerid": "28955",
+   "description": "Cisco IOS: Interface gi1/0/6(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28956",
+   "description": "Cisco IOS: Interface gi1/0/1(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28957",
+   "description": "Cisco IOS: Interface gi1/0/20(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28958",
+   "description": "Cisco IOS: Interface gi1/0/16(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28959",
+   "description": "Cisco IOS: Interface gi1/0/19(BGP-TEC-UPS01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28960",
+   "description": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28961",
+   "description": "Cisco IOS: Interface gi1/0/2(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28962",
+   "description": "Cisco IOS: Interface gi1/0/11(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28963",
+   "description": "Cisco IOS: Interface gi1/0/7(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28964",
+   "description": "Cisco IOS: Interface gi1/0/10(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28965",
+   "description": "Cisco IOS: Interface gi1/0/27(BGP-TEC-AP05): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28966",
+   "description": "Cisco IOS: Interface gi1/0/30(BGP-TEC-REP01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28967",
+   "description": "Cisco IOS: Interface gi1/0/26(BGP-TEC-AP06): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28968",
+   "description": "Cisco IOS: Interface gi1/0/5(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28969",
+   "description": "Cisco IOS: Interface gi1/0/8(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28970",
+   "description": "Cisco IOS: Interface gi1/0/12(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28971",
+   "description": "Cisco IOS: Interface gi1/0/25(T910-099): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28972",
+   "description": "Cisco IOS: Interface gi1/0/14(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28973",
+   "description": "Cisco IOS: Interface gi1/0/15(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28974",
+   "description": "Cisco IOS: Interface gi1/0/24(BGP-TEC-AP01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28975",
+   "description": "Cisco IOS: Interface gi1/0/34(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28976",
+   "description": "Cisco IOS: Interface gi1/0/23(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28977",
+   "description": "Cisco IOS: Interface gi1/0/18(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28978",
+   "description": "Cisco IOS: Interface te1/0/1(Uplink BGP-CPD-SW01 - te2/0/8): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28979",
+   "description": "Cisco IOS: Interface gi1/0/17(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28980",
+   "description": "Cisco IOS: Interface gi1/0/9(): In half-duplex mode",
+   "status": "0",
+   "value": "1"
+  },
+  {
+   "triggerid": "28981",
+   "description": "Cisco IOS: Interface gi1/0/3(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28982",
+   "description": "Cisco IOS: Interface gi1/0/21(BGP-TEC-UPS01): In half-duplex mode",
+   "status": "1",
+   "value": "0"
+  },
+  {
+   "triggerid": "28983",
+   "description": "Cisco IOS: Interface gi1/0/28(T910-101): In half-duplex mode",
+   "status": "1",
+   "value": "0"
+  },
+  {
+   "triggerid": "28984",
+   "description": "Cisco IOS: Interface gi1/0/13(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "28985",
+   "description": "Cisco IOS: Interface gi1/0/22(): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "58381",
+   "description": "Cisco IOS: Interface gi1/0/33(): In half-duplex mode",
+   "status": "1",
+   "value": "0"
+  },
+  {
+   "triggerid": "67436",
+   "description": "Cisco IOS: Interface gi1/0/36(BGP-TEC-REP01): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  },
+  {
+   "triggerid": "67437",
+   "description": "Cisco IOS: Interface gi1/0/29(BGP-TEC-TERM02): In half-duplex mode",
+   "status": "1",
+   "value": "0"
+  },
+  {
+   "triggerid": "67438",
+   "description": "Cisco IOS: Interface gi1/0/32(BGP-TEC-AP04): In half-duplex mode",
+   "status": "0",
+   "value": "0"
+  }
+ ],
+ "active_events": [
+  {
+   "eventid": "23610534",
+   "name": "Cisco IOS: Interface gi1/0/2(): In half-duplex mode",
+   "clock": "1797523107"
+  },
+  {
+   "eventid": "23552835",
+   "name": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "clock": "1797469287"
+  },
+  {
+   "eventid": "23548847",
+   "name": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "clock": "1797465387"
+  },
+  {
+   "eventid": "23494485",
+   "name": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "clock": "1797458127"
+  },
+  {
+   "eventid": "23492899",
+   "name": "Cisco IOS: Interface gi1/0/1(): In half-duplex mode",
+   "clock": "1797456987"
+  },
+  {
+   "eventid": "23395348",
+   "name": "Cisco IOS: Interface gi1/0/12(): In half-duplex mode",
+   "clock": "1797416067"
+  },
+  {
+   "eventid": "23355602",
+   "name": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "clock": "1797381807"
+  },
+  {
+   "eventid": "23301436",
+   "name": "Cisco IOS: Interface gi1/0/12(): In half-duplex mode",
+   "clock": "1797354807"
+  },
+  {
+   "eventid": "23299438",
+   "name": "Cisco IOS: Interface gi1/0/12(): In half-duplex mode",
+   "clock": "1797351687"
+  },
+  {
+   "eventid": "23286845",
+   "name": "Cisco IOS: Interface gi1/0/4(): In half-duplex mode",
+   "clock": "1797327267"
+  },
+  {
+   "eventid": "23270288",
+   "name": "Cisco IOS: Interface gi1/0/9(): In half-duplex mode",
+   "clock": "1797292287"
+  },
+  {
+   "eventid": "23251548",
+   "name": "Cisco IOS: Interface gi1/0/9(): In half-duplex mode",
+   "clock": "1797288266"
+  },
+  {
+   "eventid": "23228262",
+   "name": "Cisco IOS: Interface gi1/0/10(T910-050): In half-duplex mode",
+   "clock": "1797260547"
+  },
+  {
+   "eventid": "23228241",
+   "name": "Cisco IOS: Interface gi1/0/25(T910-099): In half-duplex mode",
+   "clock": "1797260488"
+  },
+  {
+   "eventid": "23228247",
+   "name": "Cisco IOS: Interface gi1/0/9(T810-007): In half-duplex mode",
+   "clock": "1797260488"
+  },
+  {
+   "eventid": "23228240",
+   "name": "Cisco IOS: Interface gi1/0/12(T710-002): In half-duplex mode",
+   "clock": "1797260488"
+  },
+  {
+   "eventid": "23228236",
+   "name": "Cisco IOS: Interface gi1/0/4(T810-087): In half-duplex mode",
+   "clock": "1797260488"
+  },
+  {
+   "eventid": "23227790",
+   "name": "Cisco IOS: Interface gi1/0/1(T710-003): In half-duplex mode",
+   "clock": "1797260244"
+  },
+  {
+   "eventid": "23227792",
+   "name": "Cisco IOS: Interface gi1/0/5(T910-049): In half-duplex mode",
+   "clock": "1797260244"
+  },
+  {
+   "eventid": "23227791",
+   "name": "Cisco IOS: Interface gi1/0/2(T710-004): In half-duplex mode",
+   "clock": "1797260244"
+  },
+  {
+   "eventid": "14064771",
+   "name": "Cisco IOS: Interface gi1/0/1(T710-003): In half-duplex mode",
+   "clock": "1779793647"
+  }
+ ]
+}
