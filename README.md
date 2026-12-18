@@ -6,6 +6,7 @@ Este repositório contém scripts, playbooks, dashboards e ferramentas de automa
 
 O repositório é organizado em diretórios específicos para cada funcionalidade:
 
+- **`docs/referencia-zabbix-8.0/`**: Referência do Zabbix 8.0 para configurar, adicionar funcionalidades e diagnosticar problemas (guias em português + espelho offline do manual oficial). Comece pelo [README da referência](docs/referencia-zabbix-8.0/README.md).
 - **`automacao/`**: Scripts de automação para gestão de agentes e triggers.
 - **`dashboards-grafana/`**: Configurações e importação de dashboards para visualização de dados no Grafana.
 - **`backups/`**: Scripts e procedimentos para backup de configurações e dados críticos.
