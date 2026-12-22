@@ -1,0 +1,38 @@
+{
+  "ok": 6,
+  "erros": [],
+  "prototypes_depois": [
+    {
+      "triggerid": "42280",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    },
+    {
+      "triggerid": "42304",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    },
+    {
+      "triggerid": "42328",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    },
+    {
+      "triggerid": "53740",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    },
+    {
+      "triggerid": "54214",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    },
+    {
+      "triggerid": "54349",
+      "priority": "3",
+      "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)"
+    }
+  ],
+  "gerados_alta": 2256,
+  "gerados_media": 3482
+}

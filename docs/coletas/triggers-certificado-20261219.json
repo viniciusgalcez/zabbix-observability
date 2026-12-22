@@ -1,0 +1,433 @@
+[
+ {
+  "triggerid": "45787",
+  "description": "Certificado depsapi.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98710"
+   }
+  ]
+ },
+ {
+  "triggerid": "67484",
+  "description": "Certificado SSL: expira em {$CERT.EXPIRY.WARN} dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11016",
+    "host": "NodeRed"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "134071"
+   }
+  ]
+ },
+ {
+  "triggerid": "45823",
+  "description": "Certificado lansweeper.capricornio.corp.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11026",
+    "host": "Lansweeper"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98849"
+   }
+  ]
+ },
+ {
+  "triggerid": "45786",
+  "description": "Certificado depsapi.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98710"
+   }
+  ]
+ },
+ {
+  "triggerid": "49628",
+  "description": "Autoridade Certificadora (CA) parada em {HOST.NAME}",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "10892",
+    "host": "BGP-SRV-VAD01"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "104005"
+   }
+  ]
+ },
+ {
+  "triggerid": "50123",
+  "description": "Certificado depsqaapi.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106657"
+   }
+  ]
+ },
+ {
+  "triggerid": "53886",
+  "description": "Certificate: SSL certificate is invalid",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11172",
+    "host": "SPO-SRV-V07"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "110878"
+   }
+  ]
+ },
+ {
+  "triggerid": "50121",
+  "description": "Certificado depsqa.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106658"
+   }
+  ]
+ },
+ {
+  "triggerid": "67486",
+  "description": "Certificate: SSL certificate is invalid",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11016",
+    "host": "NodeRed"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "134078"
+   }
+  ]
+ },
+ {
+  "triggerid": "45830",
+  "description": "Certificado servicedesk.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11030",
+    "host": "GLPI"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98875"
+   }
+  ]
+ },
+ {
+  "triggerid": "45820",
+  "description": "Certificado cisco.capricornio.corp.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11017",
+    "host": "Cisco"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98769"
+   }
+  ]
+ },
+ {
+  "triggerid": "45831",
+  "description": "Certificado servicedesk.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11030",
+    "host": "GLPI"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98875"
+   }
+  ]
+ },
+ {
+  "triggerid": "50122",
+  "description": "Certificado depsqa.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106658"
+   }
+  ]
+ },
+ {
+  "triggerid": "45819",
+  "description": "Certificado cisco.capricornio.corp.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11017",
+    "host": "Cisco"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98769"
+   }
+  ]
+ },
+ {
+  "triggerid": "45825",
+  "description": "Certificado www.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11027",
+    "host": "Capricornio"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98856"
+   }
+  ]
+ },
+ {
+  "triggerid": "45822",
+  "description": "Certificado lansweeper.capricornio.corp.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11026",
+    "host": "Lansweeper"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98849"
+   }
+  ]
+ },
+ {
+  "triggerid": "50124",
+  "description": "Certificado depsqaapi.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106657"
+   }
+  ]
+ },
+ {
+  "triggerid": "45785",
+  "description": "Certificado deps.capricornio.com.br - expira em 15 dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98709"
+   }
+  ]
+ },
+ {
+  "triggerid": "50133",
+  "description": "Certificado SSL: expira em {$CERT.EXPIRY.WARN} dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11135",
+    "host": "Dimep"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106683"
+   }
+  ]
+ },
+ {
+  "triggerid": "45826",
+  "description": "Certificado www.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11027",
+    "host": "Capricornio"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98856"
+   }
+  ]
+ },
+ {
+  "triggerid": "45784",
+  "description": "Certificado deps.capricornio.com.br - expira em 7 dias",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98709"
+   }
+  ]
+ },
+ {
+  "triggerid": "50135",
+  "description": "Certificate: SSL certificate is invalid",
+  "priority": "4",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11135",
+    "host": "Dimep"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106690"
+   }
+  ]
+ },
+ {
+  "triggerid": "53884",
+  "description": "Certificado SSL: expira em {$CERT.EXPIRY.WARN} dias",
+  "priority": "2",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11172",
+    "host": "SPO-SRV-V07"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "110871"
+   }
+  ]
+ },
+ {
+  "triggerid": "67485",
+  "description": "Certificate: Fingerprint has changed",
+  "priority": "1",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11016",
+    "host": "NodeRed"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "134075"
+   },
+   {
+    "itemid": "134075"
+   }
+  ]
+ },
+ {
+  "triggerid": "53885",
+  "description": "Certificate: Fingerprint has changed",
+  "priority": "1",
+  "status": "0",
+  "hosts": [
+   {
+    "hostid": "11172",
+    "host": "SPO-SRV-V07"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "110875"
+   },
+   {
+    "itemid": "110875"
+   }
+  ]
+ }
+]

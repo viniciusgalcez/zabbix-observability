@@ -1,0 +1,343 @@
+{
+  "executado_em": "20261222-1555",
+  "severidade": {
+    "antes": 4,
+    "depois": 3,
+    "ok": 6,
+    "erros": [
+      {
+        "triggerid": "42369",
+        "desc": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP1] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP1] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43269",
+        "desc": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42748",
+        "desc": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42752",
+        "desc": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42753",
+        "desc": "Internet {$SITE} HK_VIVO ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_VIVO ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "47634",
+        "desc": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56100",
+        "desc": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54317",
+        "desc": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42740",
+        "desc": "Internet {$SITE} HK_ALGAR ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ALGAR ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42754",
+        "desc": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42756",
+        "desc": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42757",
+        "desc": "Internet {$SITE} HK_Teams ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Teams ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54373",
+        "desc": "Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "53833",
+        "desc": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43258",
+        "desc": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43259",
+        "desc": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43266",
+        "desc": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "67750",
+        "desc": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54368",
+        "desc": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54369",
+        "desc": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54376",
+        "desc": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54325",
+        "desc": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56104",
+        "desc": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56056",
+        "desc": "SLA {$SITE} HK_ SynergyRH [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_ SynergyRH [ISP1_CROSSCNT] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42366",
+        "desc": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP1] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP1] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "47629",
+        "desc": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42745",
+        "desc": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43265",
+        "desc": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42743",
+        "desc": "Internet {$SITE} HK_Teams ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Teams ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "53830",
+        "desc": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42749",
+        "desc": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42370",
+        "desc": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP2] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP2] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43268",
+        "desc": "Internet {$SITE} HK_ISP2 ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP2 ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56103",
+        "desc": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "47635",
+        "desc": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP1 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP1 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56105",
+        "desc": "SLA {$SITE} HK_Systextil_Web [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_Systextil_Web [ISP1_CROSSCNT] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56088",
+        "desc": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42384",
+        "desc": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP1] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP1] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43255",
+        "desc": "Internet {$SITE} HK_TEAMS ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_TEAMS ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42376",
+        "desc": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP1] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP1] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43252",
+        "desc": "Internet {$SITE} HK_TEAMS ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_TEAMS ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42374",
+        "desc": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP2] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP2] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43256",
+        "desc": "Internet {$SITE} HK_ SynergyRH ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ SynergyRH ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43257",
+        "desc": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42375",
+        "desc": "SLA {$SITE} HK_ISP2 [ISP2_VIVO] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_ISP2 [ISP2_VIVO] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56055",
+        "desc": "SLA {$SITE} HK_ SynergyRH [ISP2_VIVO] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_ SynergyRH [ISP2_VIVO] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56107",
+        "desc": "SLA {$SITE} HK_Systextil_Web [ISP2_VIVO] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_Systextil_Web [ISP2_VIVO] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43260",
+        "desc": "Internet {$SITE} HK_ SynergyRH ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ SynergyRH ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56111",
+        "desc": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42755",
+        "desc": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP2 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP2 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43254",
+        "desc": "Internet {$SITE} HK_ISP1 ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP1 ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "43267",
+        "desc": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54322",
+        "desc": "Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42361",
+        "desc": "SLA {$SITE} HK_ISP1 [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_ISP1 [ISP1_CROSSCNT] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42377",
+        "desc": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP2] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP2] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "54318",
+        "desc": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "42371",
+        "desc": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP2] - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP2] - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56114",
+        "desc": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)\"."
+      },
+      {
+        "triggerid": "56115",
+        "desc": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)",
+        "erro": "trigger.update: Application error. — Cannot update \"priority\" for a discovered trigger \"Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)\"."
+      }
+    ]
+  },
+  "macros_site": [
+    {
+      "host": "BRA-CPD-FW01",
+      "acao": "atualizado",
+      "de": "BRAS",
+      "para": "BRA"
+    },
+    {
+      "host": "FIA-CPD-FW01",
+      "acao": "sem_alteracao",
+      "valor": "FIA"
+    },
+    {
+      "host": "DEN-CPD-FW01",
+      "acao": "atualizado",
+      "de": "DENIM",
+      "para": "DEN"
+    },
+    {
+      "host": "BGP-CPD-FW01",
+      "acao": "sem_alteracao",
+      "valor": "BGP"
+    },
+    {
+      "host": "SCL-CPD-FW01",
+      "acao": "sem_alteracao",
+      "valor": "SCL"
+    },
+    {
+      "host": "SPO-CPD-FW01",
+      "acao": "sem_alteracao",
+      "valor": "SPO"
+    }
+  ],
+  "verificacao": {
+    "ainda_alta": 59,
+    "agora_media": 6
+  }
+}

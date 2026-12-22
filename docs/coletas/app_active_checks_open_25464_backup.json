@@ -1,0 +1,44 @@
+{
+ "triggerid": "25464",
+ "expression": "{36490}=2",
+ "description": "App active checks - indisponíveis",
+ "url": "",
+ "status": "0",
+ "priority": "4",
+ "comments": "Active checks are considered unavailable. Agent has not sent a heartbeat for a prolonged time.",
+ "templateid": "0",
+ "type": "0",
+ "flags": "0",
+ "recovery_mode": "0",
+ "recovery_expression": "",
+ "correlation_mode": "0",
+ "correlation_tag": "",
+ "manual_close": "0",
+ "opdata": "Current state: {ITEM.LASTVALUE1}",
+ "event_name": "App active checks - indisponíveis",
+ "uuid": "",
+ "url_name": "",
+ "value": "1",
+ "state": "0",
+ "lastchange": "1797934880",
+ "error": "",
+ "hosts": [
+  {
+   "hostid": "10686",
+   "host": "SCL-SRV-VAPP14",
+   "name": "SCL-SRV-VAPP14 (Cozinha-EAS)"
+  }
+ ],
+ "tags": [
+  {
+   "tag": "scope",
+   "value": "availability",
+   "automatic": "0"
+  },
+  {
+   "tag": "notify",
+   "value": "teams",
+   "automatic": "0"
+  }
+ ]
+}

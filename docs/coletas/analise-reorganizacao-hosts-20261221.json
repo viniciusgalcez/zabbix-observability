@@ -1,0 +1,263 @@
+{
+  "sem_grupo": [],
+  "desalinhados": [
+    [
+      "OCI-SRV-V02-DB",
+      "OCI",
+      "Servidor",
+      [
+        "Bancos de Dados"
+      ]
+    ],
+    [
+      "IDRAC-SCL-SRV-FREP",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/SCL"
+      ]
+    ],
+    [
+      "Deps Qa",
+      "DEPS QA",
+      null,
+      [
+        "Monitoramento Web",
+        "Deps"
+      ]
+    ],
+    [
+      "CLICKHOUSE-172.16.2.145",
+      "CLICKHOUSE",
+      null,
+      [
+        "Databases"
+      ]
+    ],
+    [
+      "Systextil",
+      "SYSTEXTIL",
+      null,
+      [
+        "Monitoramento Web",
+        "Systêxtil ERP"
+      ]
+    ],
+    [
+      "SCL-SRV-V05",
+      "SCL",
+      "Servidor",
+      [
+        "Discovered hosts",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "SCL-TIN-TMXC01",
+      "SCL",
+      "IHM",
+      [
+        "EAS"
+      ]
+    ],
+    [
+      "Capricornio",
+      "CAPRICORNIO",
+      null,
+      [
+        "Monitoramento Web",
+        "Capricórnio"
+      ]
+    ],
+    [
+      "bgp-srv-v01",
+      "BGP",
+      "Servidor",
+      [
+        "Discovered hosts",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "scl-srv-v09",
+      "SCL",
+      "Servidor",
+      [
+        "Discovered hosts",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "spo-srv-v06",
+      "SPO",
+      "Servidor",
+      [
+        "Discovered hosts",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "OCI-SRV-V02",
+      "OCI",
+      "Servidor",
+      [
+        "Servidores Linux/SPO",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "SCL-SEG-AP01",
+      "SCL",
+      "Access Point",
+      [
+        "Access Points Aruba/BGP"
+      ]
+    ],
+    [
+      "IDRAC-BGP-SRV-FHV01",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/BGP"
+      ]
+    ],
+    [
+      "IDRAC-BGP-SRV-FHV02",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/BGP"
+      ]
+    ],
+    [
+      "IDRAC-BGP-SRV-FHV03",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/BGP"
+      ]
+    ],
+    [
+      "IDRAC-BGP-SRV-FREP",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/BGP"
+      ]
+    ],
+    [
+      "IDRAC-SCL-SRV-FHV02",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/SCL"
+      ]
+    ],
+    [
+      "IDRAC-SCL-SRV-FHV03",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/SCL"
+      ]
+    ],
+    [
+      "IDRAC-SPO-SRV-FAD01",
+      "IDRAC",
+      "Servidor",
+      [
+        "iDRAC Dell/SPO"
+      ]
+    ],
+    [
+      "SCL-ETE-TB01",
+      "SCL",
+      null,
+      [
+        "EAS"
+      ]
+    ],
+    [
+      "AZ-VM-APP-03",
+      "AZ",
+      "Access Point",
+      [
+        "Servidores Linux/SPO",
+        "Servidores Linux/FIA"
+      ]
+    ],
+    [
+      "Azure vault vault-mifzeg1o",
+      "AZURE VAULT VAULT",
+      null,
+      [
+        "Applications"
+      ]
+    ],
+    [
+      "AZ-VM-APP-03-DB",
+      "AZ",
+      "Access Point",
+      [
+        "Banco de Dados/SCL"
+      ]
+    ],
+    [
+      "Azure virtual machine AZ-VM-DC-01",
+      "AZURE VIRTUAL MACHINE AZ",
+      "Servidor",
+      [
+        "Virtual machines"
+      ]
+    ],
+    [
+      "Azure Microsoft SQL database master",
+      "AZURE MICROSOFT SQL DATABASE MASTER",
+      null,
+      [
+        "Databases"
+      ]
+    ],
+    [
+      "Azure vault az-rsv-prod-glpi-eastus",
+      "AZURE VAULT AZ",
+      null,
+      [
+        "Applications"
+      ]
+    ]
+  ],
+  "grupos_genericos": {
+    "Discovered hosts": 19,
+    "Bancos de Dados": 1,
+    "Monitoramento Web": 22,
+    "Deps": 2,
+    "Microsoft 365": 1,
+    "SinergyRH": 1,
+    "Grafana": 1,
+    "Databases": 2,
+    "Plusoft": 1,
+    "Active Directory": 4,
+    "NodeRed": 1,
+    "Dimep": 1,
+    "Arquivei": 1,
+    "Portal de OS": 1,
+    "Picanol": 1,
+    "Systêxtil ERP": 1,
+    "Cisco Dashboard": 1,
+    "Paytrack": 1,
+    "Make": 1,
+    "Fact": 1,
+    "NDD Print 360": 1,
+    "Lansweeper": 1,
+    "EAS": 2,
+    "Capricórnio": 1,
+    "Base-B": 1,
+    "Projuris": 1,
+    "GLPI": 1,
+    "Zabbix servers": 1,
+    "Applications": 2,
+    "CLP": 1,
+    "Virtual machines": 1
+  }
+}

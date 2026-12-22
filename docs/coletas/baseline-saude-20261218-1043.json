@@ -1,0 +1,254 @@
+{
+  "coletado_em": "2026-12-18T10:43:22",
+  "avisos": [],
+  "versao_api": "8.0.0",
+  "hosts": {
+    "total": 361,
+    "ativos": 354,
+    "desativados": 7,
+    "com_interface_indisponivel": [
+      "BGP-TEC-UPS03"
+    ],
+    "por_proxyid": {
+      "2": 143,
+      "0": 32,
+      "3": 152,
+      "1": 27
+    }
+  },
+  "proxies": [
+    {
+      "proxyid": "1",
+      "name": "SPO-SRV-V04",
+      "operating_mode": "0",
+      "lastaccess": "1797601401",
+      "version": "80000",
+      "compatibility": "1",
+      "state": "2"
+    },
+    {
+      "proxyid": "3",
+      "name": "BGP-SRV-V08",
+      "operating_mode": "0",
+      "lastaccess": "1797601402",
+      "version": "80000",
+      "compatibility": "1",
+      "state": "2"
+    },
+    {
+      "proxyid": "2",
+      "name": "SCL-SRV-V08",
+      "operating_mode": "0",
+      "lastaccess": "1797601401",
+      "version": "80000",
+      "compatibility": "1",
+      "state": "2"
+    }
+  ],
+  "itens_nao_suportados": {
+    "total_itens_ativos": 26953,
+    "nao_suportados": 376,
+    "top_erros": [
+      [
+        "only partial data received, cannot retrieve OID: '.1.3.6.1.2.1.31.1.1.1.6.230' from [[192.168.20.244]:161]: timed out",
+        280
+      ],
+      [
+        "unable to extract value for given OID: no data was found",
+        24
+      ],
+      [
+        "No Such Instance currently exists at this OID",
+        20
+      ],
+      [
+        "No Such Object available on this agent at this OID\n",
+        14
+      ],
+      [
+        "Exception occurred. (<nil>)",
+        6
+      ],
+      [
+        "No Such Instance currently exists at this OID\nNo Such Instance currently exists at this OID\n",
+        6
+      ],
+      [
+        "Unknown metric net.if.get",
+        4
+      ],
+      [
+        "Unknown metric vfs.dev.get",
+        4
+      ],
+      [
+        "No Such Object available on this agent at this OID\nNo Such Object available on this agent at this OID\n",
+        3
+      ],
+      [
+        "cannot get SNMP result: No Such Instance currently exists at this OID",
+        2
+      ],
+      [
+        "cannot extract value from json by path \"$[\"Total kBytes\"]\": no data matches the specified path",
+        2
+      ],
+      [
+        "cannot extract value from json by path \"$[\"Total Accesses\"]\": no data matches the specified path",
+        2
+      ],
+      [
+        "Unable to parse the counter path. Check the format and syntax of the  specified path.\r\n",
+        2
+      ],
+      [
+        "only partial data received, cannot retrieve OID: '.1.3.6.1.2.1.31.1.1.1.6.168' from [[172.16.23.29]:161]: timed out",
+        1
+      ],
+      [
+        "No Such Object available on this agent at this OID\nNo Such Object available on this agent at this OID\nNo Such Object available on this agent at this OID\nNo Such",
+        1
+      ]
+    ],
+    "top_hosts": [
+      [
+        "FIA-OPE-SW02",
+        288
+      ],
+      [
+        "OCI-SRV-V02",
+        9
+      ],
+      [
+        "SCL-SRV-VAPP13",
+        6
+      ],
+      [
+        "BGP-TEC-SW01",
+        6
+      ],
+      [
+        "IDRAC-BGP-SRV-FHV01",
+        6
+      ],
+      [
+        "IDRAC-BGP-SRV-FHV02",
+        6
+      ],
+      [
+        "BGP-TEC-SW03",
+        6
+      ],
+      [
+        "IDRAC-BGP-SRV-FHV03",
+        6
+      ],
+      [
+        "SPO-SRV-VAPP04",
+        2
+      ],
+      [
+        "BGP-SRV-FREP",
+        2
+      ],
+      [
+        "scl-srv-frep",
+        2
+      ],
+      [
+        "SCL-TEC2-SW01",
+        1
+      ],
+      [
+        "FIA-ANL-AP02",
+        1
+      ],
+      [
+        "FIA-ADM-AP01",
+        1
+      ],
+      [
+        "FIA-ANL-AP01",
+        1
+      ]
+    ]
+  },
+  "triggers_unknown": 294,
+  "problemas": {
+    "total": 322,
+    "por_severidade": {
+      "Não classificada": 0,
+      "Informação": 192,
+      "Atenção": 92,
+      "Média": 30,
+      "Alta": 7,
+      "Desastre": 1
+    },
+    "suprimidos": 18,
+    "reconhecidos": 264,
+    "mais_antigos": [
+      {
+        "name": "APC UPS: 1.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:06"
+      },
+      {
+        "name": "APC UPS: 3.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:06"
+      },
+      {
+        "name": "APC UPS: 1.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:07"
+      },
+      {
+        "name": "APC UPS: 1.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:07"
+      },
+      {
+        "name": "APC UPS: 3.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:07"
+      },
+      {
+        "name": "APC UPS: 4.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:07"
+      },
+      {
+        "name": "APC UPS: 4.2: Battery lifetime is not okay",
+        "severity": 1,
+        "desde": "2026-05-19T16:07"
+      },
+      {
+        "name": "Windows: \"iphlpsvc\" (IP Helper) is not running (startup type automatic)",
+        "severity": 1,
+        "desde": "2026-05-21T15:45"
+      },
+      {
+        "name": "MSSQL: DB 'supervisorio_utilidades': Total wait time to flush the log is high (over 1ms for 5m)",
+        "severity": 1,
+        "desde": "2026-06-20T00:18"
+      },
+      {
+        "name": "MSSQL: DB 'supervisorio_utilidades': Number of commits waiting for the log flush is high (over 1/sec for 5m)",
+        "severity": 1,
+        "desde": "2026-06-23T21:49"
+      }
+    ]
+  },
+  "fila_server": [
+    {
+      "host": "Zabbix server",
+      "key": "zabbix[queue,10m]",
+      "valor": "17"
+    },
+    {
+      "host": "Zabbix server",
+      "key": "zabbix[queue]",
+      "valor": "18"
+    }
+  ]
+}

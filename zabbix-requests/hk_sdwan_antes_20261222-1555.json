@@ -1,0 +1,912 @@
+[
+  {
+    "triggerid": "55126",
+    "description": "Internet SCL ALGAR HK-ALGAR-ISP2-55126 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL ALGAR HK-ALGAR-ISP2-55126 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42369",
+    "description": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP1] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_MATRIZ BGPISP2_MTZISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43269",
+    "description": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42748",
+    "description": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42752",
+    "description": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42753",
+    "description": "Internet {$SITE} HK_VIVO ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_VIVO ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "47634",
+    "description": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56100",
+    "description": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54317",
+    "description": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_8.8.8.8 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42740",
+    "description": "Internet {$SITE} HK_ALGAR ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ALGAR ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42754",
+    "description": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA SCLISP1_BGPISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42756",
+    "description": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42757",
+    "description": "Internet {$SITE} HK_Teams ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Teams ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54373",
+    "description": "Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP2 lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "53833",
+    "description": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_8.8.8.8 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11171",
+        "host": "BRA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43258",
+    "description": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43259",
+    "description": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SAOCARLOS MTZISP2_SCLISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43266",
+    "description": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SAOCARLOS MTZISP1_SCLISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "67750",
+    "description": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54368",
+    "description": "Internet {$SITE} HK_8.8.8.8 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_8.8.8.8 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54369",
+    "description": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP1 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54376",
+    "description": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54325",
+    "description": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_8.8.8.8 lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56104",
+    "description": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "55130",
+    "description": "Internet SCL VIVO HK-BRAGANCA-VIVO-SCLISP1-BGPISP2 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL VIVO HK-BRAGANCA-VIVO-SCLISP1-BGPISP2 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56056",
+    "description": "SLA {$SITE} HK_ SynergyRH [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_ SynergyRH ISP1_CROSSCNT - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42366",
+    "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP1] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_SAOCARLOS BGPISP2_SCLISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "55124",
+    "description": "Internet SCL VIVO HK-TEAMS-ISP1-55124 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL VIVO HK-TEAMS-ISP1-55124 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "47629",
+    "description": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42745",
+    "description": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43265",
+    "description": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA MTZISP2_BGPISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42743",
+    "description": "Internet {$SITE} HK_Teams ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Teams ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "53830",
+    "description": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP1 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11171",
+        "host": "BRA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42749",
+    "description": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_MATRIZ SCLISP2_MTZISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42370",
+    "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP2] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_SAOCARLOS BGPISP1_SCLISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43268",
+    "description": "Internet {$SITE} HK_ISP2 ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP2 ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56103",
+    "description": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SYSTEXTIL wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "47635",
+    "description": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP1 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_MATRIZ SCLISP1_MTZISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56105",
+    "description": "SLA {$SITE} HK_Systextil_Web [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_Systextil_Web ISP1_CROSSCNT - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56088",
+    "description": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SYSTEXTIL wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11171",
+        "host": "BRA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42384",
+    "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP1] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_SAOCARLOS BGPISP1_SCLISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43255",
+    "description": "Internet {$SITE} HK_TEAMS ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_TEAMS ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42376",
+    "description": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP1] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_MATRIZ BGPISP1_MTZISP1 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43252",
+    "description": "Internet {$SITE} HK_TEAMS ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_TEAMS ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42374",
+    "description": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP2] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_MATRIZ BGPISP1_MTZISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43256",
+    "description": "Internet {$SITE} HK_ SynergyRH ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ SynergyRH ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43257",
+    "description": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA MTZISP1_BGPISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42375",
+    "description": "SLA {$SITE} HK_ISP2 [ISP2_VIVO] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_ISP2 ISP2_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56055",
+    "description": "SLA {$SITE} HK_ SynergyRH [ISP2_VIVO] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_ SynergyRH ISP2_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56107",
+    "description": "SLA {$SITE} HK_Systextil_Web [ISP2_VIVO] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_Systextil_Web ISP2_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43260",
+    "description": "Internet {$SITE} HK_ SynergyRH ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ SynergyRH ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56111",
+    "description": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Systextil_Web ISP2_ALGAR - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42755",
+    "description": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP2 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_BRAGANCA SCLISP2_BGPISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43254",
+    "description": "Internet {$SITE} HK_ISP1 ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP1 ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "43267",
+    "description": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_Systextil_Web ISP1_VIVO - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54322",
+    "description": "Internet {$SITE} HK_ISP2 lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP2 lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42361",
+    "description": "SLA {$SITE} HK_ISP1 [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_ISP1 ISP1_CROSSCNT - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42377",
+    "description": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP2] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_MATRIZ BGPISP2_MTZISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54318",
+    "description": "Internet {$SITE} HK_ISP1 wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_ISP1 wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42371",
+    "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP2] - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet HK_SAOCARLOS BGPISP2_SCLISP2 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56114",
+    "description": "Internet {$SITE} HK_SYSTEXTIL wan - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SYSTEXTIL wan - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "56115",
+    "description": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check sem resposta (dead)",
+    "priority": "4",
+    "event_name": "Internet {$SITE} HK_SYSTEXTIL lan3 - health-check morto",
+    "flags": "4",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "55120",
+    "description": "Internet SCL VIVO HK-MATRIZ-VIVO-SCLISP1-MTZISP2 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL VIVO HK-MATRIZ-VIVO-SCLISP1-MTZISP2 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "55121",
+    "description": "Internet SCL VIVO HK-BRAGANCA-VIVO-SCLISP1-BGPISP1 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL VIVO HK-BRAGANCA-VIVO-SCLISP1-BGPISP1 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "55128",
+    "description": "Internet SCL VIVO HK-MATRIZ-VIVO-SCLISP1-MTZISP1 - health-check morto",
+    "priority": "4",
+    "event_name": "Internet SCL VIVO HK-MATRIZ-VIVO-SCLISP1-MTZISP1 - health-check morto",
+    "flags": "0",
+    "templateid": "0",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  }
+]

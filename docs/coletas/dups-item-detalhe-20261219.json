@@ -1,0 +1,524 @@
+[
+ {
+  "triggerid": "52905",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109840",
+  "item_name": "State of service \"nddPrint.Host\" (NDDigital nddPrint Host)",
+  "item_key": "service.info[\"nddPrint.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52906",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109836",
+  "item_name": "State of service \"nddPrint.Host.ApiService\" (NDDigital nddPrint Host API)",
+  "item_key": "service.info[\"nddPrint.Host.ApiService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52907",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109838",
+  "item_name": "State of service \"nddPrint.Host.Cache.Policies\" (NDDigital nddPrint Host Cache Policies)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Policies\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52908",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109837",
+  "item_name": "State of service \"nddPrint.Host.Cache.Polices.NancyService\" (NDDigital nddPrint Host Nancy)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Polices.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52909",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109839",
+  "item_name": "State of service \"nddPrint.Host.PrintersMonitor\" (NDDigital nddPrint Host Printers Monitor)",
+  "item_key": "service.info[\"nddPrint.Host.PrintersMonitor\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52910",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109841",
+  "item_name": "State of service \"nddPrint.LiveUpdate.Host\" (NDDigital nddPrint Live Update Host)",
+  "item_key": "service.info[\"nddPrint.LiveUpdate.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52911",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109844",
+  "item_name": "State of service \"nddPrint.Releaser\" (NDDigital nddPrint Releaser)",
+  "item_key": "service.info[\"nddPrint.Releaser\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52912",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109842",
+  "item_name": "State of service \"nddPrint.Releaser.NancyService\" (NDDigital nddPrint Releaser Nancy Service)",
+  "item_key": "service.info[\"nddPrint.Releaser.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52913",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109843",
+  "item_name": "State of service \"nddPrint.Releaser.NetReader\" (NDDigital nddPrint Releaser NetReader)",
+  "item_key": "service.info[\"nddPrint.Releaser.NetReader\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52914",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109831",
+  "item_name": "State of service \"nddPrint.Agent.Guardian\" (nddPrint Agent Guardian)",
+  "item_key": "service.info[\"nddPrint.Agent.Guardian\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52915",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109832",
+  "item_name": "State of service \"nddPrint.Agent.HttpServer\" (nddPrint Agent Http Server)",
+  "item_key": "service.info[\"nddPrint.Agent.HttpServer\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52916",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109833",
+  "item_name": "State of service \"nddPrint.Agent.Listener\" (nddPrint Agent Listener)",
+  "item_key": "service.info[\"nddPrint.Agent.Listener\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52917",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109834",
+  "item_name": "State of service \"nddPrint.Agent.Sender\" (nddPrint Agent Sender)",
+  "item_key": "service.info[\"nddPrint.Agent.Sender\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52918",
+  "host": "SCL-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109835",
+  "item_name": "State of service \"nddPrint.Agent.Watcher\" (nddPrint Agent Watcher)",
+  "item_key": "service.info[\"nddPrint.Agent.Watcher\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52921",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109855",
+  "item_name": "State of service \"nddPrint.Host\" (NDDigital nddPrint Host)",
+  "item_key": "service.info[\"nddPrint.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52922",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109851",
+  "item_name": "State of service \"nddPrint.Host.ApiService\" (NDDigital nddPrint Host API)",
+  "item_key": "service.info[\"nddPrint.Host.ApiService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52923",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109853",
+  "item_name": "State of service \"nddPrint.Host.Cache.Policies\" (NDDigital nddPrint Host Cache Policies)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Policies\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52924",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109852",
+  "item_name": "State of service \"nddPrint.Host.Cache.Polices.NancyService\" (NDDigital nddPrint Host Nancy)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Polices.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52925",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109854",
+  "item_name": "State of service \"nddPrint.Host.PrintersMonitor\" (NDDigital nddPrint Host Printers Monitor)",
+  "item_key": "service.info[\"nddPrint.Host.PrintersMonitor\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52926",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109856",
+  "item_name": "State of service \"nddPrint.LiveUpdate.Host\" (NDDigital nddPrint Live Update Host)",
+  "item_key": "service.info[\"nddPrint.LiveUpdate.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52927",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109859",
+  "item_name": "State of service \"nddPrint.Releaser\" (NDDigital nddPrint Releaser)",
+  "item_key": "service.info[\"nddPrint.Releaser\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52928",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109857",
+  "item_name": "State of service \"nddPrint.Releaser.NancyService\" (NDDigital nddPrint Releaser Nancy Service)",
+  "item_key": "service.info[\"nddPrint.Releaser.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52929",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109858",
+  "item_name": "State of service \"nddPrint.Releaser.NetReader\" (NDDigital nddPrint Releaser NetReader)",
+  "item_key": "service.info[\"nddPrint.Releaser.NetReader\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52930",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109846",
+  "item_name": "State of service \"nddPrint.Agent.Guardian\" (nddPrint Agent Guardian)",
+  "item_key": "service.info[\"nddPrint.Agent.Guardian\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52931",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109847",
+  "item_name": "State of service \"nddPrint.Agent.HttpServer\" (nddPrint Agent Http Server)",
+  "item_key": "service.info[\"nddPrint.Agent.HttpServer\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52932",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109848",
+  "item_name": "State of service \"nddPrint.Agent.Listener\" (nddPrint Agent Listener)",
+  "item_key": "service.info[\"nddPrint.Agent.Listener\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52933",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109849",
+  "item_name": "State of service \"nddPrint.Agent.Sender\" (nddPrint Agent Sender)",
+  "item_key": "service.info[\"nddPrint.Agent.Sender\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52934",
+  "host": "BGP-SRV-V02",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109850",
+  "item_name": "State of service \"nddPrint.Agent.Watcher\" (nddPrint Agent Watcher)",
+  "item_key": "service.info[\"nddPrint.Agent.Watcher\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52937",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109870",
+  "item_name": "State of service \"nddPrint.Host\" (NDDigital nddPrint Host)",
+  "item_key": "service.info[\"nddPrint.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52938",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109866",
+  "item_name": "State of service \"nddPrint.Host.ApiService\" (NDDigital nddPrint Host API)",
+  "item_key": "service.info[\"nddPrint.Host.ApiService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52939",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109868",
+  "item_name": "State of service \"nddPrint.Host.Cache.Policies\" (NDDigital nddPrint Host Cache Policies)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Policies\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52940",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109867",
+  "item_name": "State of service \"nddPrint.Host.Cache.Polices.NancyService\" (NDDigital nddPrint Host Nancy)",
+  "item_key": "service.info[\"nddPrint.Host.Cache.Polices.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52941",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109869",
+  "item_name": "State of service \"nddPrint.Host.PrintersMonitor\" (NDDigital nddPrint Host Printers Monitor)",
+  "item_key": "service.info[\"nddPrint.Host.PrintersMonitor\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52942",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109871",
+  "item_name": "State of service \"nddPrint.LiveUpdate.Host\" (NDDigital nddPrint Live Update Host)",
+  "item_key": "service.info[\"nddPrint.LiveUpdate.Host\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52943",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109874",
+  "item_name": "State of service \"nddPrint.Releaser\" (NDDigital nddPrint Releaser)",
+  "item_key": "service.info[\"nddPrint.Releaser\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52944",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109872",
+  "item_name": "State of service \"nddPrint.Releaser.NancyService\" (NDDigital nddPrint Releaser Nancy Service)",
+  "item_key": "service.info[\"nddPrint.Releaser.NancyService\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52945",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109873",
+  "item_name": "State of service \"nddPrint.Releaser.NetReader\" (NDDigital nddPrint Releaser NetReader)",
+  "item_key": "service.info[\"nddPrint.Releaser.NetReader\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52946",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109861",
+  "item_name": "State of service \"nddPrint.Agent.Guardian\" (nddPrint Agent Guardian)",
+  "item_key": "service.info[\"nddPrint.Agent.Guardian\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52947",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109862",
+  "item_name": "State of service \"nddPrint.Agent.HttpServer\" (nddPrint Agent Http Server)",
+  "item_key": "service.info[\"nddPrint.Agent.HttpServer\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52948",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109863",
+  "item_name": "State of service \"nddPrint.Agent.Listener\" (nddPrint Agent Listener)",
+  "item_key": "service.info[\"nddPrint.Agent.Listener\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52949",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109864",
+  "item_name": "State of service \"nddPrint.Agent.Sender\" (nddPrint Agent Sender)",
+  "item_key": "service.info[\"nddPrint.Agent.Sender\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "52950",
+  "host": "SPO-SRV-FAD01",
+  "desc": "impressora - Serviço NDD Print Parado",
+  "itemid": "109865",
+  "item_name": "State of service \"nddPrint.Agent.Watcher\" (nddPrint Agent Watcher)",
+  "item_key": "service.info[\"nddPrint.Agent.Watcher\",state]",
+  "item_type": "0"
+ },
+ {
+  "triggerid": "67661",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134451",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67661",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134451",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67661",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134451",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67671",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134461",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67671",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134461",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67671",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134461",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67685",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel instável",
+  "itemid": "134451",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67695",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel instável",
+  "itemid": "134461",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.1]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67706",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134472",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67706",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134472",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67706",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel down",
+  "itemid": "134472",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67707",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134473",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67707",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134473",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67707",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel down",
+  "itemid": "134473",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67708",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-02 - túnel instável",
+  "itemid": "134472",
+  "item_name": "VPN VPN-AYKO-MSS-02: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.20.2]",
+  "item_type": "18"
+ },
+ {
+  "triggerid": "67709",
+  "host": "SPO-CPD-FW01",
+  "desc": "VPN-AYKO-MSS-01 - túnel instável",
+  "itemid": "134473",
+  "item_name": "VPN VPN-AYKO-MSS-01: Tunnel Status",
+  "item_key": "vpn.tunnel.status[fgVpnTunEntStatus.19.2]",
+  "item_type": "18"
+ }
+]

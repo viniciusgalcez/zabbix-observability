@@ -1,0 +1,58 @@
+[
+  {
+    "host": "Deps",
+    "item": "SSL Cert expiry: DepsNet",
+    "expira": "27/12/2026 08:45",
+    "dias": 5.7,
+    "key": "web.certificate.get[deps.capricornio.com.br,443]"
+  },
+  {
+    "host": "Deps",
+    "item": "SSL Cert expiry: Deps API",
+    "expira": "27/12/2026 08:45",
+    "dias": 5.7,
+    "key": "web.certificate.get[depsapi.capricornio.com.br,443]"
+  },
+  {
+    "host": "Cisco",
+    "item": "SSL Cert expiry: Cisco Dashboard",
+    "expira": "21/05/2027 16:49",
+    "dias": 151.1,
+    "key": "web.certificate.get[cisco.capricornio.corp.br,443]"
+  },
+  {
+    "host": "Lansweeper",
+    "item": "SSL Cert expiry: Lansweeper",
+    "expira": "22/08/2027 14:25",
+    "dias": 244.0,
+    "key": "web.certificate.get[lansweeper.capricornio.corp.br,443]"
+  },
+  {
+    "host": "Capricornio",
+    "item": "SSL Cert expiry: Capricórnio Site",
+    "expira": "15/02/2027 19:36",
+    "dias": 56.2,
+    "key": "web.certificate.get[capricornio.com.br,443]"
+  },
+  {
+    "host": "GLPI",
+    "item": "SSL Cert expiry: GLPI ServiceDesk",
+    "expira": "27/12/2026 08:45",
+    "dias": 5.7,
+    "key": "web.certificate.get[servicedesk.capricornio.com.br,443]"
+  },
+  {
+    "host": "Deps Qa",
+    "item": "SSL Cert expiry: Deps API Qa",
+    "expira": "27/12/2026 08:45",
+    "dias": 5.7,
+    "key": "web.certificate.get[depsqaapi.capricornio.com.br,443]"
+  },
+  {
+    "host": "Deps Qa",
+    "item": "SSL Cert expiry: DepsNet Qa",
+    "expira": "27/12/2026 08:45",
+    "dias": 5.7,
+    "key": "web.certificate.get[depsqa.capricornio.com.br,443]"
+  }
+]

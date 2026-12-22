@@ -1,0 +1,1612 @@
+[
+ {
+  "triggerid": "47631",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_AZURE [BGP_AZ_W1_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_AZURE BGP_AZ_W1_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_AZURE\"}=1 and {107111}=1"
+ },
+ {
+  "triggerid": "55123",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL SLA_DENIM [VPN_DENIM-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 SLA BRAS - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106717}=1"
+ },
+ {
+  "triggerid": "55126",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_ALGAR [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 Vivo - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106720}=1"
+ },
+ {
+  "triggerid": "42369",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ BGPISP2_MTZISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {107098}=1"
+ },
+ {
+  "triggerid": "42385",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_INTERNET [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_INTERNET ISP1_CROSSCNT - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_INTERNET\"}=1 and {107110}=1"
+ },
+ {
+  "triggerid": "42748",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [SCLISP1_MTZISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ SCLISP1_MTZISP2 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {106910}=1"
+ },
+ {
+  "triggerid": "42752",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [SCLISP1_BGPISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA SCLISP1_BGPISP2 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106914}=1"
+ },
+ {
+  "triggerid": "42753",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_VIVO [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_VIVO ISP1_VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_VIVO\"}=1 and {106915}=1"
+ },
+ {
+  "triggerid": "42762",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_INTERNET [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_INTERNET ISP1_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_INTERNET\"}=1 and {106920}=1"
+ },
+ {
+  "triggerid": "47634",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [SCLISP2_BGPISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA SCLISP2_BGPISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106921}=1"
+ },
+ {
+  "triggerid": "51794",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-01 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {106923}=1"
+ },
+ {
+  "triggerid": "56100",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP2_ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {108488}=1"
+ },
+ {
+  "triggerid": "54317",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_8.8.8.8 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_8.8.8.8 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_8.8.8.8\"}=1 and {106930}=1"
+ },
+ {
+  "triggerid": "54324",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {106937}=1"
+ },
+ {
+  "triggerid": "42744",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_AZURE [SCL_AZ_W1_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_AZURE SCL_AZ_W1_W1 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_AZURE\"}=1 and {106907}=1"
+ },
+ {
+  "triggerid": "54373",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP2 [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP2 lan3 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP2\"}=1 and {107070}=1"
+ },
+ {
+  "triggerid": "53833",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} HK_8.8.8.8 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_8.8.8.8 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_8.8.8.8\"}=1 and {107471}=1"
+ },
+ {
+  "triggerid": "43258",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [MTZISP1_SCLISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS MTZISP1_SCLISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {106976}=1"
+ },
+ {
+  "triggerid": "43259",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [MTZISP2_SCLISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS MTZISP2_SCLISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {106977}=1"
+ },
+ {
+  "triggerid": "43262",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ_TO_AZURE [MTZ_AZ_W1_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ_TO_AZURE MTZ_AZ_W1_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ_TO_AZURE\"}=1 and {106980}=1"
+ },
+ {
+  "triggerid": "43266",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [MTZISP1_SCLISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS MTZISP1_SCLISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {106983}=1"
+ },
+ {
+  "triggerid": "43269",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [MTZISP2_SCLISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS MTZISP2_SCLISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {106986}=1"
+ },
+ {
+  "triggerid": "51776",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {106990}=1"
+ },
+ {
+  "triggerid": "54101",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [SPO_SCL_FIACAO1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO SPO_SCL_FIACAO1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {106993}=1"
+ },
+ {
+  "triggerid": "67750",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [MTZISP1_BGPISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA MTZISP1_BGPISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {141826}=1"
+ },
+ {
+  "triggerid": "67884",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [SPO-OCI-ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK SPO-OCI-ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142391}=1"
+ },
+ {
+  "triggerid": "67885",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [SPO-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK SPO-OCI-VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142392}=1"
+ },
+ {
+  "triggerid": "54368",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_8.8.8.8 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_8.8.8.8 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_8.8.8.8\"}=1 and {107065}=1"
+ },
+ {
+  "triggerid": "54369",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP1 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP1 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP1\"}=1 and {107066}=1"
+ },
+ {
+  "triggerid": "54370",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {107067}=1"
+ },
+ {
+  "triggerid": "54375",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {107072}=1"
+ },
+ {
+  "triggerid": "54376",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_8.8.8.8 [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_8.8.8.8 lan3 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_8.8.8.8\"}=1 and {107073}=1"
+ },
+ {
+  "triggerid": "54321",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {106934}=1"
+ },
+ {
+  "triggerid": "54325",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_8.8.8.8 [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_8.8.8.8 lan3 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_8.8.8.8\"}=1 and {106938}=1"
+ },
+ {
+  "triggerid": "56104",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_SYSTEXTIL [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SYSTEXTIL lan3 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SYSTEXTIL\"}=1 and {108492}=1"
+ },
+ {
+  "triggerid": "67901",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [FIA-OCI-CLARO-A] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK FIA-OCI-CLARO-A - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142410}=1"
+ },
+ {
+  "triggerid": "42740",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_ALGAR [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ALGAR ISP2_ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ALGAR\"}=1 and {106903}=1"
+ },
+ {
+  "triggerid": "42742",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [SCLISP2_BRAS-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS SCLISP2_BRAS-02 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {106905}=1"
+ },
+ {
+  "triggerid": "55130",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_BRAGANCA Vivo [SCLISP1_BGPISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 BRAGANCA - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106728}=1"
+ },
+ {
+  "triggerid": "56056",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_ SynergyRH [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ SynergyRH ISP1_CROSSCNT - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ SynergyRH\"}=1 and {108444}=1"
+ },
+ {
+  "triggerid": "42754",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [SCLISP1_BGPISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA SCLISP1_BGPISP1 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106916}=1"
+ },
+ {
+  "triggerid": "42757",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_Teams [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Teams ISP2_ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Teams\"}=1 and {106919}=1"
+ },
+ {
+  "triggerid": "42366",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS BGPISP2_SCLISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {107095}=1"
+ },
+ {
+  "triggerid": "42741",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_AZURE [SCL_AZ_W2_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_AZURE SCL_AZ_W2_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_AZURE\"}=1 and {106904}=1"
+ },
+ {
+  "triggerid": "42746",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_INTERNET [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_INTERNET ISP2_ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_INTERNET\"}=1 and {106909}=1"
+ },
+ {
+  "triggerid": "55124",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_Teams [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 Vivo - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106718}=1"
+ },
+ {
+  "triggerid": "51829",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [MTZISP2_BRAS-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS MTZISP2_BRAS-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {106992}=1"
+ },
+ {
+  "triggerid": "51816",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {106924}=1"
+ },
+ {
+  "triggerid": "47629",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [MTZISP2_BGPISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA MTZISP2_BGPISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106988}=1"
+ },
+ {
+  "triggerid": "42745",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [SCLISP2_MTZISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ SCLISP2_MTZISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {106908}=1"
+ },
+ {
+  "triggerid": "42751",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [SCLISP1_BRAS-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS SCLISP1_BRAS-01 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {106913}=1"
+ },
+ {
+  "triggerid": "42756",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP1_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {106918}=1"
+ },
+ {
+  "triggerid": "43265",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [MTZISP2_BGPISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA MTZISP2_BGPISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106982}=1"
+ },
+ {
+  "triggerid": "42743",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_Teams [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Teams ISP1_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Teams\"}=1 and {106906}=1"
+ },
+ {
+  "triggerid": "42380",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {107106}=1"
+ },
+ {
+  "triggerid": "53832",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {107470}=1"
+ },
+ {
+  "triggerid": "53830",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP1 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP1 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP1\"}=1 and {107468}=1"
+ },
+ {
+  "triggerid": "42749",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [SCLISP2_MTZISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ SCLISP2_MTZISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {106911}=1"
+ },
+ {
+  "triggerid": "53887",
+  "host": "SPO-SRV-V07",
+  "host_name": "SPO-SRV-V07",
+  "description": "App Vigil365 - health-check falhou",
+  "event_name": "App Vigil365 - health-check falhou",
+  "status": "1",
+  "value": "0",
+  "expression": "{104149}>0"
+ },
+ {
+  "triggerid": "53888",
+  "host": "SPO-SRV-V07",
+  "host_name": "SPO-SRV-V07",
+  "description": "App Vigil365 - health-check falhou",
+  "event_name": "App Vigil365 - health-check falhou",
+  "status": "1",
+  "value": "1",
+  "expression": "{104150}<>0"
+ },
+ {
+  "triggerid": "53891",
+  "host": "SPO-SRV-V07",
+  "host_name": "SPO-SRV-V07",
+  "description": "App Vigil365 - health-check falhou",
+  "event_name": "App Vigil365 - health-check falhou",
+  "status": "1",
+  "value": "0",
+  "expression": "{104153}<>200"
+ },
+ {
+  "triggerid": "56089",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SCL ISP1 Vivo - health-check morto",
+  "event_name": "Internet SCL ISP1 Vivo - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108477}=1"
+ },
+ {
+  "triggerid": "56090",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SCL ISP2 Algar - health-check morto",
+  "event_name": "Internet SCL ISP2 Algar - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108478}=1"
+ },
+ {
+  "triggerid": "42370",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS BGPISP1_SCLISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {107099}=1"
+ },
+ {
+  "triggerid": "56097",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "Internet SPO ISP1 Vivo - health-check morto",
+  "event_name": "Internet SPO ISP1 Vivo - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108485}=1"
+ },
+ {
+  "triggerid": "56099",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "Internet BRAS ISP1 SYSTEXTIL - health-check morto",
+  "event_name": "Internet BRAS ISP1 SYSTEXTIL - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108487}=1"
+ },
+ {
+  "triggerid": "42368",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [BGP_SCL_FIACAO2] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO BGP_SCL_FIACAO2 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {107097}=1"
+ },
+ {
+  "triggerid": "43268",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP2 [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP2 ISP2_ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP2\"}=1 and {106985}=1"
+ },
+ {
+  "triggerid": "54319",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-02 - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {106932}=1"
+ },
+ {
+  "triggerid": "43264",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} sla_internet [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet sla_internet ISP2_ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"sla_internet\"}=1 and {106981}=1"
+ },
+ {
+  "triggerid": "54323",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {106936}=1"
+ },
+ {
+  "triggerid": "56103",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_SYSTEXTIL [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SYSTEXTIL wan - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SYSTEXTIL\"}=1 and {108491}=1"
+ },
+ {
+  "triggerid": "54320",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {106933}=1"
+ },
+ {
+  "triggerid": "50824",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {106989}=1"
+ },
+ {
+  "triggerid": "47635",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [SCLISP1_MTZISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ SCLISP1_MTZISP1 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {106922}=1"
+ },
+ {
+  "triggerid": "51833",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [VPN_SCL_FIACAO1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO VPN_SCL_FIACAO1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {106925}=1"
+ },
+ {
+  "triggerid": "56105",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP1_CROSSCNT - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {108493}=1"
+ },
+ {
+  "triggerid": "56088",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} HK_SYSTEXTIL [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SYSTEXTIL wan - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SYSTEXTIL\"}=1 and {108476}=1"
+ },
+ {
+  "triggerid": "55122",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL SLA_INTERNET [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 Vivo - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106716}=1"
+ },
+ {
+  "triggerid": "42384",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP1_SCLISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS BGPISP1_SCLISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {107109}=1"
+ },
+ {
+  "triggerid": "42367",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_INTERNET [ISP2_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_INTERNET ISP2_VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_INTERNET\"}=1 and {107096}=1"
+ },
+ {
+  "triggerid": "43255",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_TEAMS [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_TEAMS ISP1_VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_TEAMS\"}=1 and {106973}=1"
+ },
+ {
+  "triggerid": "42376",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ BGPISP1_MTZISP1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {107104}=1"
+ },
+ {
+  "triggerid": "64662",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_BGP AZ_BGP_W1_W1 - health-check morto",
+  "event_name": "Internet AZ_BGP AZ_BGP_W1_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_BGP\"}=1 and {133843}=1"
+ },
+ {
+  "triggerid": "64663",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_SCL AZ_SCL_W1_W2 - health-check morto",
+  "event_name": "Internet AZ_SCL AZ_SCL_W1_W2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_SCL\"}=1 and {133844}=1"
+ },
+ {
+  "triggerid": "43251",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} sla_internet [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet sla_internet ISP1_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"sla_internet\"}=1 and {106969}=1"
+ },
+ {
+  "triggerid": "43252",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_TEAMS [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_TEAMS ISP2_ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_TEAMS\"}=1 and {106970}=1"
+ },
+ {
+  "triggerid": "42362",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_AZURE [BGP_AZ_W2_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_AZURE BGP_AZ_W2_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_AZURE\"}=1 and {107093}=1"
+ },
+ {
+  "triggerid": "43253",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ_TO_AZURE [MTZ_AZ_W2_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ_TO_AZURE MTZ_AZ_W2_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ_TO_AZURE\"}=1 and {106971}=1"
+ },
+ {
+  "triggerid": "42373",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [BGPISP1_BRAS-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS BGPISP1_BRAS-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {107101}=1"
+ },
+ {
+  "triggerid": "42374",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [BGPISP1_MTZISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ BGPISP1_MTZISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {107102}=1"
+ },
+ {
+  "triggerid": "43257",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [MTZISP1_BGPISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA MTZISP1_BGPISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106975}=1"
+ },
+ {
+  "triggerid": "43256",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_ SynergyRH [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ SynergyRH ISP1_VIVO - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ SynergyRH\"}=1 and {106974}=1"
+ },
+ {
+  "triggerid": "42375",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP2 [ISP2_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP2 ISP2_VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP2\"}=1 and {107103}=1"
+ },
+ {
+  "triggerid": "56055",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_ SynergyRH [ISP2_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ SynergyRH ISP2_VIVO - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ SynergyRH\"}=1 and {108443}=1"
+ },
+ {
+  "triggerid": "56107",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP2_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP2_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {108495}=1"
+ },
+ {
+  "triggerid": "43260",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_ SynergyRH [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ SynergyRH ISP2_ALGAR - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ SynergyRH\"}=1 and {106978}=1"
+ },
+ {
+  "triggerid": "51808",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [MTZISP1_BRAS-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS MTZISP1_BRAS-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {106991}=1"
+ },
+ {
+  "triggerid": "56111",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP2_ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP2_ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {108499}=1"
+ },
+ {
+  "triggerid": "53828",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {107466}=1"
+ },
+ {
+  "triggerid": "54371",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {107068}=1"
+ },
+ {
+  "triggerid": "51840",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [VPN_SCL_FIACAO2] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO VPN_SCL_FIACAO2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {106926}=1"
+ },
+ {
+  "triggerid": "42382",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_DENIM [VPN_DENIM-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_DENIM VPN_DENIM-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_DENIM\"}=1 and {107107}=1"
+ },
+ {
+  "triggerid": "54374",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {107071}=1"
+ },
+ {
+  "triggerid": "54372",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {107069}=1"
+ },
+ {
+  "triggerid": "42755",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} HK_BRAGANCA [SCLISP2_BGPISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_BRAGANCA SCLISP2_BGPISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_BRAGANCA\"}=1 and {106917}=1"
+ },
+ {
+  "triggerid": "43254",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP1 [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP1 ISP1_VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP1\"}=1 and {106972}=1"
+ },
+ {
+  "triggerid": "43267",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} HK_Systextil_Web [ISP1_VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_Systextil_Web ISP1_VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_Systextil_Web\"}=1 and {106984}=1"
+ },
+ {
+  "triggerid": "54322",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP2 [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP2 lan3 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP2\"}=1 and {106935}=1"
+ },
+ {
+  "triggerid": "42383",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [BGP_SCL_FIACAO1] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO BGP_SCL_FIACAO1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {107108}=1"
+ },
+ {
+  "triggerid": "42361",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP1 [ISP1_CROSSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP1 ISP1_CROSSCNT - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP1\"}=1 and {107092}=1"
+ },
+ {
+  "triggerid": "53831",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {107469}=1"
+ },
+ {
+  "triggerid": "67851",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [SCL-OCI-ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI SCL-OCI-ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142348}=1"
+ },
+ {
+  "triggerid": "67838",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "VPNs para OCI indisponiveis (5+ health-checks SD-WAN mortos)",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "({142236}=1)+({142237}=1)+({142238}=1)+({142239}=1)+({142240}=1)+({142241}=1)+({142242}=1)+({142243}=1)+({142244}=1)+({142245}=1)>=5"
+ },
+ {
+  "triggerid": "67839",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI BRA-OCI-CLARO - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142246}=1 and (({142246}=1)+({142247}=1)+({142248}=1)+({142249}=1)+({142250}=1)+({142251}=1)+({142252}=1)+({142253}=1)+({142254}=1)+({142255}=1))<5"
+ },
+ {
+  "triggerid": "67840",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI AZURE-OCI - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142256}=1 and (({142257}=1)+({142256}=1)+({142258}=1)+({142259}=1)+({142260}=1)+({142261}=1)+({142262}=1)+({142263}=1)+({142264}=1)+({142265}=1))<5"
+ },
+ {
+  "triggerid": "67841",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI SCL-OCI-ALGAR - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142266}=1 and (({142267}=1)+({142268}=1)+({142266}=1)+({142269}=1)+({142270}=1)+({142271}=1)+({142272}=1)+({142273}=1)+({142274}=1)+({142275}=1))<5"
+ },
+ {
+  "triggerid": "67842",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI SCL-OCI-VIVO - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142276}=1 and (({142277}=1)+({142278}=1)+({142279}=1)+({142276}=1)+({142280}=1)+({142281}=1)+({142282}=1)+({142283}=1)+({142284}=1)+({142285}=1))<5"
+ },
+ {
+  "triggerid": "67843",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI BGP-OCI-CROSCNT - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142286}=1 and (({142287}=1)+({142288}=1)+({142289}=1)+({142290}=1)+({142286}=1)+({142291}=1)+({142292}=1)+({142293}=1)+({142294}=1)+({142295}=1))<5"
+ },
+ {
+  "triggerid": "67844",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI BGP-OCI-VIVO - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142296}=1 and (({142297}=1)+({142298}=1)+({142299}=1)+({142300}=1)+({142301}=1)+({142296}=1)+({142302}=1)+({142303}=1)+({142304}=1)+({142305}=1))<5"
+ },
+ {
+  "triggerid": "67845",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI SPO-OCI-VIVO - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142306}=1 and (({142307}=1)+({142308}=1)+({142309}=1)+({142310}=1)+({142311}=1)+({142312}=1)+({142306}=1)+({142313}=1)+({142314}=1)+({142315}=1))<5"
+ },
+ {
+  "triggerid": "67846",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI SPO-OCI-ALGAR - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142316}=1 and (({142317}=1)+({142318}=1)+({142319}=1)+({142320}=1)+({142321}=1)+({142322}=1)+({142323}=1)+({142316}=1)+({142324}=1)+({142325}=1))<5"
+ },
+ {
+  "triggerid": "67847",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI FIA-OCI-CLARO-A - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142326}=1 and (({142327}=1)+({142328}=1)+({142329}=1)+({142330}=1)+({142331}=1)+({142332}=1)+({142333}=1)+({142334}=1)+({142326}=1)+({142335}=1))<5"
+ },
+ {
+  "triggerid": "67848",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "Internet SLA_OCI FIA-OCI-LINK-D - health-check morto",
+  "event_name": "",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142336}=1 and (({142337}=1)+({142338}=1)+({142339}=1)+({142340}=1)+({142341}=1)+({142342}=1)+({142343}=1)+({142344}=1)+({142345}=1)+({142336}=1))<5"
+ },
+ {
+  "triggerid": "67849",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [SPO-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI SPO-OCI-VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142346}=1"
+ },
+ {
+  "triggerid": "67850",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [SPO-OCI-ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI SPO-OCI-ALGAR - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142347}=1"
+ },
+ {
+  "triggerid": "67855",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [BRA-OCI-CLARO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI BRA-OCI-CLARO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142352}=1"
+ },
+ {
+  "triggerid": "67852",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [SCL-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI SCL-OCI-VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142349}=1"
+ },
+ {
+  "triggerid": "67853",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [BGP-OCI-CROSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI BGP-OCI-CROSCNT - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142350}=1"
+ },
+ {
+  "triggerid": "67854",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [BGP-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI BGP-OCI-VIVO - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142351}=1"
+ },
+ {
+  "triggerid": "67856",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet SLA_OCI AZURE-OCI - health-check morto",
+  "event_name": "Internet SLA_OCI AZURE-OCI - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142353}=1"
+ },
+ {
+  "triggerid": "67861",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [SCL-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK SCL-OCI-VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142360}=1"
+ },
+ {
+  "triggerid": "67857",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [FIA-OCI-CLARO-A] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI FIA-OCI-CLARO-A - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142354}=1"
+ },
+ {
+  "triggerid": "67858",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI [FIA-OCI-LINK-D] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI FIA-OCI-LINK-D - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI\"}=1 and {142355}=1"
+ },
+ {
+  "triggerid": "67862",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [SCL-OCI-ALGAR] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK SCL-OCI-ALGAR - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142361}=1"
+ },
+ {
+  "triggerid": "67900",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [FIA-OCI-LINK-D] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK FIA-OCI-LINK-D - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142409}=1"
+ },
+ {
+  "triggerid": "67904",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [BGP-OCI-VIVO] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK BGP-OCI-VIVO - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142421}=1"
+ },
+ {
+  "triggerid": "67905",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_OCI_LOOPBACK [BGP-OCI-CROSCNT] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_OCI_LOOPBACK BGP-OCI-CROSCNT - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_OCI_LOOPBACK\"}=1 and {142422}=1"
+ },
+ {
+  "triggerid": "42377",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_MATRIZ [BGPISP2_MTZISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_MATRIZ BGPISP2_MTZISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_MATRIZ\"}=1 and {107105}=1"
+ },
+ {
+  "triggerid": "64664",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_MTZ AZ_MTZ_W1_W1 - health-check morto",
+  "event_name": "Internet AZ_MTZ AZ_MTZ_W1_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_MTZ\"}=1 and {133845}=1"
+ },
+ {
+  "triggerid": "54316",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {106929}=1"
+ },
+ {
+  "triggerid": "42363",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAS [BGPISP2_BRAS-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAS BGPISP2_BRAS-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAS\"}=1 and {107094}=1"
+ },
+ {
+  "triggerid": "54115",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [SPO_SCL_FIACAO2] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS_FIACAO SPO_SCL_FIACAO2 - health-check morto",
+  "status": "0",
+  "value": "1",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS_FIACAO\"}=1 and {106994}=1"
+ },
+ {
+  "triggerid": "54367",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} SLA_SAOCARLOS [VPN-SCL-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_SAOCARLOS VPN-SCL-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_SAOCARLOS\"}=1 and {107064}=1"
+ },
+ {
+  "triggerid": "54318",
+  "host": "FIA-CPD-FW01",
+  "host_name": "FIA-CPD-FW01",
+  "description": "SLA {$SITE} HK_ISP1 [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_ISP1 wan - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_ISP1\"}=1 and {106931}=1"
+ },
+ {
+  "triggerid": "42371",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "SLA {$SITE} HK_SAOCARLOS [BGPISP2_SCLISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SAOCARLOS BGPISP2_SCLISP2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SAOCARLOS\"}=1 and {107100}=1"
+ },
+ {
+  "triggerid": "53825",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_BRAGANCA [VPN-BGP-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_BRAGANCA VPN-BGP-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_BRAGANCA\"}=1 and {107463}=1"
+ },
+ {
+  "triggerid": "53829",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-01] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-01 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {107467}=1"
+ },
+ {
+  "triggerid": "53827",
+  "host": "BRA-CPD-FW01",
+  "host_name": "BRA-CPD-FW01",
+  "description": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-02] - health-check sem resposta (dead)",
+  "event_name": "Internet SLA_MATRIZ VPN-MTZ-02 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"SLA_MATRIZ\"}=1 and {107465}=1"
+ },
+ {
+  "triggerid": "64659",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_MTZ AZ_MTZ_W1_W2 - health-check morto",
+  "event_name": "Internet AZ_MTZ AZ_MTZ_W1_W2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_MTZ\"}=1 and {133840}=1"
+ },
+ {
+  "triggerid": "64660",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_SCL AZ_SCL_W1_W1 - health-check morto",
+  "event_name": "Internet AZ_SCL AZ_SCL_W1_W1 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_SCL\"}=1 and {133841}=1"
+ },
+ {
+  "triggerid": "64661",
+  "host": "AZU-CPD-FW01",
+  "host_name": "AZU-CPD-FW01",
+  "description": "Internet AZ_BGP AZ_BGP_W1_W2 - health-check morto",
+  "event_name": "Internet AZ_BGP AZ_BGP_W1_W2 - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"AZ_BGP\"}=1 and {133842}=1"
+ },
+ {
+  "triggerid": "56114",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_SYSTEXTIL [wan] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SYSTEXTIL wan - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SYSTEXTIL\"}=1 and {108502}=1"
+ },
+ {
+  "triggerid": "56115",
+  "host": "DEN-CPD-FW01",
+  "host_name": "DEN-CPD-FW01",
+  "description": "SLA {$SITE} HK_SYSTEXTIL [lan3] - health-check sem resposta (dead)",
+  "event_name": "Internet HK_SYSTEXTIL lan3 - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{$SDWAN.HEALTH.IF.CONTROL:\"HK_SYSTEXTIL\"}=1 and {108503}=1"
+ },
+ {
+  "triggerid": "55119",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL SLA_AZURE [SCL_AZ_W1_W1] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL SLA AZURE - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106713}=1"
+ },
+ {
+  "triggerid": "55120",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_MATRIZ Vivo [SCLISP1_MTZISP2] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 MATRIZ - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106714}=1"
+ },
+ {
+  "triggerid": "55121",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_BRAGANCA Vivo [SCLISP1_BGPISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 BRAGANCA - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106715}=1"
+ },
+ {
+  "triggerid": "56091",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "Internet BGP ISP1 Crossconnection - health-check morto",
+  "event_name": "Internet BGP ISP1 Crossconnection - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108479}=1"
+ },
+ {
+  "triggerid": "56092",
+  "host": "BGP-CPD-FW01",
+  "host_name": "BGP-CPD-FW01",
+  "description": "Internet BGP ISP2 Vivo - health-check morto",
+  "event_name": "Internet BGP ISP2 Vivo - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108480}=1"
+ },
+ {
+  "triggerid": "56098",
+  "host": "SPO-CPD-FW01",
+  "host_name": "SPO-CPD-FW01",
+  "description": "Internet SPO ISP2 Algar - health-check morto",
+  "event_name": "Internet SPO ISP2 Algar - health-check morto",
+  "status": "1",
+  "value": "0",
+  "expression": "{108486}=1"
+ },
+ {
+  "triggerid": "55128",
+  "host": "SCL-CPD-FW01",
+  "host_name": "SCL-CPD-FW01",
+  "description": "SLA SCL HK_MATRIZ Vivo [SCLISP1_MTZISP1] - health-check sem resposta (dead)",
+  "event_name": "Internet SCL ISP1 MATRIZ - health-check morto",
+  "status": "0",
+  "value": "0",
+  "expression": "1=1 and {106724}=1"
+ }
+]

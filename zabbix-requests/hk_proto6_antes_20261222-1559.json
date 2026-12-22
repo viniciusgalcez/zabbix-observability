@@ -1,0 +1,32 @@
+[
+  {
+    "triggerid": "42280",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  },
+  {
+    "triggerid": "42304",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  },
+  {
+    "triggerid": "42328",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  },
+  {
+    "triggerid": "53740",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  },
+  {
+    "triggerid": "54214",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  },
+  {
+    "triggerid": "54349",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "4"
+  }
+]

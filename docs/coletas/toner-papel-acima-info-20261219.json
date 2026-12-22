@@ -1,0 +1,730 @@
+[
+ {
+  "triggerid": "53655",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10987",
+    "host": "SCL-TEC1-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53620",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10981",
+    "host": "SCL-EXP-PB02"
+   }
+  ]
+ },
+ {
+  "triggerid": "53569",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10993",
+    "host": "BGP-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53656",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10987",
+    "host": "SCL-TEC1-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53608",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10978",
+    "host": "SCL-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53617",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10979",
+    "host": "SCL-ENF-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53596",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10999",
+    "host": "BGP-TEC-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53578",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10995",
+    "host": "BGP-MAN-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53572",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10993",
+    "host": "BGP-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53631",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10984",
+    "host": "SCL-PJT-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53662",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10988",
+    "host": "SCL-TEC2-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53585",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10996",
+    "host": "BGP-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53599",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10998",
+    "host": "BGP-SEG-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53570",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10993",
+    "host": "BGP-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53609",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10978",
+    "host": "SCL-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53638",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10982",
+    "host": "SCL-MAN-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53555",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10983",
+    "host": "SCL-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "54047",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10975",
+    "host": "SCL-ACA-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53654",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10987",
+    "host": "SCL-TEC1-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53677",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11001",
+    "host": "SPO-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53632",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10984",
+    "host": "SCL-PJT-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53623",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10980",
+    "host": "SCL-EXP-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53630",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10984",
+    "host": "SCL-PJT-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53629",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10984",
+    "host": "SCL-PJT-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53644",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10985",
+    "host": "SCL-POR-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53556",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10983",
+    "host": "SCL-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53602",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10977",
+    "host": "SCL-ALM-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53679",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11001",
+    "host": "SPO-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53611",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10978",
+    "host": "SCL-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53675",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11001",
+    "host": "SPO-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53563",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10994",
+    "host": "BGP-LOG-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53665",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10989",
+    "host": "SCL-TIN-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "54049",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10975",
+    "host": "SCL-ACA-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53678",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11001",
+    "host": "SPO-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53553",
+  "description": "Toner usado vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10983",
+    "host": "SCL-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53610",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10978",
+    "host": "SCL-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "55358",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11180",
+    "host": "BGP-LOG-PB02"
+   }
+  ]
+ },
+ {
+  "triggerid": "54048",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10975",
+    "host": "SCL-ACA-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53533",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10992",
+    "host": "BGP-ALM-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53676",
+  "description": "Toner usado vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "11001",
+    "host": "SPO-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53587",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10996",
+    "host": "BGP-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53647",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10986",
+    "host": "SCL-QLD-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53586",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10996",
+    "host": "BGP-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53539",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10976",
+    "host": "SCL-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53541",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10976",
+    "host": "SCL-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53542",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10976",
+    "host": "SCL-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53593",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10997",
+    "host": "BGP-QLD-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53552",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10983",
+    "host": "SCL-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53540",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10976",
+    "host": "SCL-ADM-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "54050",
+  "description": "Toner amarelo vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10975",
+    "host": "SCL-ACA-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53571",
+  "description": "Toner magenta vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10993",
+    "host": "BGP-DRH-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53668",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10990",
+    "host": "SCL-TIN-PB02"
+   }
+  ]
+ },
+ {
+  "triggerid": "53530",
+  "description": "Toner vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10991",
+    "host": "BGP-ADM-PB01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53653",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10987",
+    "host": "SCL-TEC1-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53554",
+  "description": "Toner ciano vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10983",
+    "host": "SCL-PCP-COLOR01"
+   }
+  ]
+ },
+ {
+  "triggerid": "53584",
+  "description": "Toner preto vazio",
+  "priority": "2",
+  "status": "0",
+  "templateid": "0",
+  "hosts": [
+   {
+    "hostid": "10996",
+    "host": "BGP-PCP-COLOR01"
+   }
+  ]
+ }
+]

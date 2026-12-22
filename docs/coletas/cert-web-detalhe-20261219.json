@@ -1,0 +1,995 @@
+[
+ {
+  "triggerid": "45784",
+  "expression": "{91226} - now() < 604800",
+  "description": "Certificado deps.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado deps.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "1",
+  "state": "0",
+  "lastchange": "1797767134",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98709",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45785",
+  "expression": "{112675} - now() < 1296000 and {112675} - now() >= 604800",
+  "description": "Certificado deps.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado deps.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1797767135",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98709",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45786",
+  "expression": "{91228} - now() < 604800",
+  "description": "Certificado depsapi.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsapi.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "1",
+  "state": "0",
+  "lastchange": "1797767136",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98710",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45787",
+  "expression": "{112676} - now() < 1296000 and {112676} - now() >= 604800",
+  "description": "Certificado depsapi.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsapi.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1797767137",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11015",
+    "host": "Deps"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98710",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45819",
+  "expression": "{112677} - now() < 1296000 and {112677} - now() >= 604800",
+  "description": "Certificado cisco.capricornio.corp.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado cisco.capricornio.corp.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11017",
+    "host": "Cisco"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98769",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45820",
+  "expression": "{91262} - now() < 604800",
+  "description": "Certificado cisco.capricornio.corp.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado cisco.capricornio.corp.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11017",
+    "host": "Cisco"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98769",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45822",
+  "expression": "{112678} - now() < 1296000 and {112678} - now() >= 604800",
+  "description": "Certificado lansweeper.capricornio.corp.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado lansweeper.capricornio.corp.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11026",
+    "host": "Lansweeper"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98849",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45823",
+  "expression": "{91265} - now() < 604800",
+  "description": "Certificado lansweeper.capricornio.corp.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado lansweeper.capricornio.corp.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11026",
+    "host": "Lansweeper"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98849",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45825",
+  "expression": "{112236} - now() < 1296000 and {112236} - now() >= 604800",
+  "description": "Certificado www.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado www.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1794961656",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11027",
+    "host": "Capricornio"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98856",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45826",
+  "expression": "{91268} - now() < 604800",
+  "description": "Certificado www.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado www.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11027",
+    "host": "Capricornio"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98856",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45830",
+  "expression": "{91272} - now() < 604800",
+  "description": "Certificado servicedesk.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado servicedesk.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "1",
+  "state": "0",
+  "lastchange": "1797767120",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11030",
+    "host": "GLPI"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98875",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "45831",
+  "expression": "{112679} - now() < 1296000 and {112679} - now() >= 604800",
+  "description": "Certificado servicedesk.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado servicedesk.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1797767121",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11030",
+    "host": "GLPI"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "98875",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "49628",
+  "expression": "{97448}<>0",
+  "description": "Autoridade Certificadora (CA) parada em {HOST.NAME}",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "Componente indisponivel: {$ADCS.SERVICE}.",
+  "templateid": "49546",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "0",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "10892",
+    "host": "BGP-SRV-VAD01"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "104005",
+    "parameter": "$,#3"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "50121",
+  "expression": "{98046} - now() < 604800",
+  "description": "Certificado depsqa.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsqa.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "1",
+  "state": "0",
+  "lastchange": "1797767121",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106658",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "50122",
+  "expression": "{112680} - now() < 1296000 and {112680} - now() >= 604800",
+  "description": "Certificado depsqa.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsqa.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1797767122",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106658",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "50123",
+  "expression": "{98048} - now() < 604800",
+  "description": "Certificado depsqaapi.capricornio.com.br - expira em 7 dias",
+  "url": "",
+  "status": "0",
+  "priority": "4",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsqaapi.capricornio.com.br - expira em 7 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "1",
+  "state": "0",
+  "lastchange": "1797767123",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106657",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ },
+ {
+  "triggerid": "50124",
+  "expression": "{112681} - now() < 1296000 and {112681} - now() >= 604800",
+  "description": "Certificado depsqaapi.capricornio.com.br - expira em 15 dias",
+  "url": "",
+  "status": "0",
+  "priority": "2",
+  "comments": "",
+  "templateid": "0",
+  "type": "0",
+  "flags": "0",
+  "recovery_mode": "0",
+  "recovery_expression": "",
+  "correlation_mode": "0",
+  "correlation_tag": "",
+  "manual_close": "0",
+  "opdata": "",
+  "event_name": "Certificado depsqaapi.capricornio.com.br - expira em 15 dias",
+  "uuid": "",
+  "url_name": "",
+  "value": "0",
+  "state": "0",
+  "lastchange": "1797767124",
+  "error": "",
+  "hosts": [
+   {
+    "hostid": "11134",
+    "host": "Deps Qa"
+   }
+  ],
+  "functions": [
+   {
+    "itemid": "106657",
+    "parameter": "$"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "class",
+    "value": "certificate",
+    "automatic": "0"
+   },
+   {
+    "tag": "component",
+    "value": "ssl",
+    "automatic": "0"
+   },
+   {
+    "tag": "notify",
+    "value": "teams",
+    "automatic": "0"
+   },
+   {
+    "tag": "scope",
+    "value": "availability",
+    "automatic": "0"
+   }
+  ]
+ }
+]

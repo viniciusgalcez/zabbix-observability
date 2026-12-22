@@ -1,0 +1,114 @@
+[
+ {
+  "severidade": "4",
+  "host": "SCL-CPD-UPS01",
+  "nome_problema": "APC UPS: Unacceptable input frequency (out of range 59-61Hz for 5m)",
+  "trigger_hoje": "APC UPS: Unacceptable input frequency",
+  "abriu": "11/12 10:14",
+  "dias": 9
+ },
+ {
+  "severidade": "4",
+  "host": "BGP-CPD-UPS01",
+  "nome_problema": "APC UPS: Unacceptable input frequency (out of range 58.2-61.8Hz for 5m)",
+  "trigger_hoje": "APC UPS: Unacceptable input frequency",
+  "abriu": "13/12 12:31",
+  "dias": 7
+ },
+ {
+  "severidade": "5",
+  "host": "AZ-VM-DC-01",
+  "nome_problema": "Serviço Active Directory (NTDS) - Parado",
+  "trigger_hoje": "Serviço Active Directory (NTDS) - Parado",
+  "abriu": "16/12 16:10",
+  "dias": 4
+ },
+ {
+  "severidade": "4",
+  "host": "BGP-TEC-UPS03",
+  "nome_problema": "Unavailable by ICMP ping",
+  "trigger_hoje": "Unavailable by ICMP ping",
+  "abriu": "17/12 11:41",
+  "dias": 3
+ },
+ {
+  "severidade": "4",
+  "host": "SCL-CPD-FW01",
+  "nome_problema": "Vpn AZURE - site isolado",
+  "trigger_hoje": "Vpn AZURE - site isolado",
+  "abriu": "17/12 12:35",
+  "dias": 3
+ },
+ {
+  "severidade": "4",
+  "host": "SPO-CPD-FW01",
+  "nome_problema": "Internet HK_ SynergyRH ISP1_VIVO - health-check morto",
+  "trigger_hoje": "SLA {$SITE} HK_ SynergyRH [ISP1_VIVO] - health-check sem resposta (dead)",
+  "abriu": "19/12 23:59",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "GLPI",
+  "nome_problema": "Certificado servicedesk.capricornio.com.br - expira em 7 dias",
+  "trigger_hoje": "Certificado servicedesk.capricornio.com.br - expira em 7 dias",
+  "abriu": "20/12 08:45",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "Deps Qa",
+  "nome_problema": "Certificado depsqa.capricornio.com.br - expira em 7 dias",
+  "trigger_hoje": "Certificado depsqa.capricornio.com.br - expira em 7 dias",
+  "abriu": "20/12 08:45",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "Deps Qa",
+  "nome_problema": "Certificado depsqaapi.capricornio.com.br - expira em 7 dias",
+  "trigger_hoje": "Certificado depsqaapi.capricornio.com.br - expira em 7 dias",
+  "abriu": "20/12 08:45",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "Deps",
+  "nome_problema": "Certificado deps.capricornio.com.br - expira em 7 dias",
+  "trigger_hoje": "Certificado deps.capricornio.com.br - expira em 7 dias",
+  "abriu": "20/12 08:45",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "Deps",
+  "nome_problema": "Certificado depsapi.capricornio.com.br - expira em 7 dias",
+  "trigger_hoje": "Certificado depsapi.capricornio.com.br - expira em 7 dias",
+  "abriu": "20/12 08:45",
+  "dias": 1
+ },
+ {
+  "severidade": "4",
+  "host": "BGP-CPD-FW01",
+  "nome_problema": "Internet HK_ SynergyRH ISP2_VIVO - health-check morto",
+  "trigger_hoje": "SLA {$SITE} HK_ SynergyRH [ISP2_VIVO] - health-check sem resposta (dead)",
+  "abriu": "20/12 12:38",
+  "dias": 0
+ },
+ {
+  "severidade": "4",
+  "host": "SPO-CPD-FW01",
+  "nome_problema": "Internet SLA_SAOCARLOS_FIACAO SPO_SCL_FIACAO2 - health-check morto",
+  "trigger_hoje": "SLA {$SITE} SLA_SAOCARLOS_FIACAO [SPO_SCL_FIACAO2] - health-check sem resposta (dead)",
+  "abriu": "20/12 23:30",
+  "dias": 0
+ },
+ {
+  "severidade": "4",
+  "host": "FIA-CPD-FW01",
+  "nome_problema": "Internet SLA_MATRIZ VPN-MTZ-02 - health-check morto",
+  "trigger_hoje": "SLA {$SITE} SLA_MATRIZ [VPN-MTZ-02] - health-check sem resposta (dead)",
+  "abriu": "21/12 03:28",
+  "dias": 0
+ }
+]
