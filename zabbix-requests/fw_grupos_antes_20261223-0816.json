@@ -1,0 +1,33 @@
+{
+  "timestamp": "20261223-0816",
+  "hosts": [
+    {
+      "hostid": "11171",
+      "host": "BRA-CPD-FW01",
+      "name": "BRA-CPD-FW01",
+      "status": "0",
+      "hostgroups": [
+        {
+          "groupid": "98",
+          "name": "Firewalls/BRAS",
+          "flags": "0",
+          "uuid": "09300610d7f1473487c1bc4a2bcd5d0d"
+        }
+      ]
+    },
+    {
+      "hostid": "11174",
+      "host": "DEN-CPD-FW01",
+      "name": "DEN-CPD-FW01",
+      "status": "0",
+      "hostgroups": [
+        {
+          "groupid": "99",
+          "name": "Firewalls/DENIM",
+          "flags": "0",
+          "uuid": "466795d1b64840e5b39636322c6ed55e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "resultados": [
+    {
+      "correlationid": "18",
+      "name": "DENIM ISP1: fechar sintomas novos enquanto causa ativa",
+      "result": {
+        "correlationids": [
+          "18"
+        ]
+      }
+    },
+    {
+      "correlationid": "19",
+      "name": "DENIM ISP2: fechar sintomas novos enquanto causa ativa",
+      "result": {
+        "correlationids": [
+          "19"
+        ]
+      }
+    },
+    {
+      "correlationid": "24",
+      "name": "BRAS ISP1 (CLARO): fechar sintomas novos enquanto causa ativa",
+      "result": {
+        "correlationids": [
+          "24"
+        ]
+      }
+    }
+  ],
+  "corrs_final": [
+    {
+      "correlationid": "18",
+      "name": "DENIM ISP1: fechar sintomas novos enquanto causa ativa",
+      "description": "",
+      "status": "0",
+      "filter": {
+        "evaltype": "3",
+        "formula": "A and (B or C) and (D or E or F or G or H or I or J or K)",
+        "eval_formula": "A and (B or C) and (D or E or F or G or H or I or J or K)",
+        "conditions": [
+          {
+            "type": "4",
+            "value": "DENIM_ISP1",
+            "tag": "link-cause",
+            "operator": "0",
+            "formulaid": "A"
+          },
+          {
+            "type": "2",
+            "groupid": "128",
+            "operator": "0",
+            "formulaid": "B"
+          },
+          {
+            "type": "5",
+            "value": "DEN-CPD-FW01",
+            "tag": "source-host",
+            "operator": "0",
+            "formulaid": "C"
+          },
+          {
+            "type": "5",
+            "value": "VPN-SCL-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "D"
+          },
+          {
+            "type": "5",
+            "value": "VPN-BGP-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "E"
+          },
+          {
+            "type": "5",
+            "value": "VPN-MTZ-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "F"
+          },
+          {
+            "type": "5",
+            "value": "wan",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "G"
+          },
+          {
+            "type": "5",
+            "value": "ISP1-FLEXUS",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "H"
+          },
+          {
+            "type": "5",
+            "value": "VPN_SCL",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "I"
+          },
+          {
+            "type": "5",
+            "value": "VPN_BGP",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "J"
+          },
+          {
+            "type": "5",
+            "value": "VPN_SPO",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "K"
+          }
+        ]
+      }
+    },
+    {
+      "correlationid": "19",
+      "name": "DENIM ISP2: fechar sintomas novos enquanto causa ativa",
+      "description": "",
+      "status": "0",
+      "filter": {
+        "evaltype": "3",
+        "formula": "A and (B or C) and (D or E or F or G or H)",
+        "eval_formula": "A and (B or C) and (D or E or F or G or H)",
+        "conditions": [
+          {
+            "type": "4",
+            "value": "DENIM_ISP2",
+            "tag": "link-cause",
+            "operator": "0",
+            "formulaid": "A"
+          },
+          {
+            "type": "2",
+            "groupid": "128",
+            "operator": "0",
+            "formulaid": "B"
+          },
+          {
+            "type": "5",
+            "value": "DEN-CPD-FW01",
+            "tag": "source-host",
+            "operator": "0",
+            "formulaid": "C"
+          },
+          {
+            "type": "5",
+            "value": "VPN-SCL-02",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "D"
+          },
+          {
+            "type": "5",
+            "value": "VPN-BGP-02",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "E"
+          },
+          {
+            "type": "5",
+            "value": "VPN-MTZ-02",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "F"
+          },
+          {
+            "type": "5",
+            "value": "lan3",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "G"
+          },
+          {
+            "type": "5",
+            "value": "ISP2-ALGAR",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "H"
+          }
+        ]
+      }
+    },
+    {
+      "correlationid": "24",
+      "name": "BRAS ISP1 (CLARO): fechar sintomas novos enquanto causa ativa",
+      "description": "",
+      "status": "0",
+      "filter": {
+        "evaltype": "3",
+        "formula": "A and (B or C) and (D or E or F or G or H or I or J or K)",
+        "eval_formula": "A and (B or C) and (D or E or F or G or H or I or J or K)",
+        "conditions": [
+          {
+            "type": "4",
+            "value": "BRAS_ISP1",
+            "tag": "link-cause",
+            "operator": "0",
+            "formulaid": "A"
+          },
+          {
+            "type": "2",
+            "groupid": "127",
+            "operator": "0",
+            "formulaid": "B"
+          },
+          {
+            "type": "5",
+            "value": "BRA-CPD-FW01",
+            "tag": "source-host",
+            "operator": "0",
+            "formulaid": "C"
+          },
+          {
+            "type": "5",
+            "value": "wan",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "D"
+          },
+          {
+            "type": "5",
+            "value": "ISP1-CLARO",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "E"
+          },
+          {
+            "type": "5",
+            "value": "VPN-SCL-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "F"
+          },
+          {
+            "type": "5",
+            "value": "VPN-BGP-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "G"
+          },
+          {
+            "type": "5",
+            "value": "VPN-MTZ-01",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "H"
+          },
+          {
+            "type": "5",
+            "value": "VPN_SCL",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "I"
+          },
+          {
+            "type": "5",
+            "value": "VPN_BGP",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "J"
+          },
+          {
+            "type": "5",
+            "value": "VPN_SPO",
+            "tag": "depends-on",
+            "operator": "2",
+            "formulaid": "K"
+          }
+        ]
+      }
+    }
+  ]
+}
