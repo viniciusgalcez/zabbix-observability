@@ -1,0 +1,134 @@
+[
+  {
+    "triggerid": "42279",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42280",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "10724",
+        "host": "SCL-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42303",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42304",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "10741",
+        "host": "BGP-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42327",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "42328",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "10758",
+        "host": "SPO-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "53739",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "11171",
+        "host": "BRA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "53740",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "11171",
+        "host": "BRA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54213",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54214",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "11173",
+        "host": "FIA-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54348",
+    "description": "SLA {$SITE} {#HNAME} [{#IFNAME}] - perda elevada",
+    "priority": "2",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  },
+  {
+    "triggerid": "54349",
+    "description": "Internet {$SITE} {#HNAME} {#IFNAME} - health-check sem resposta (dead)",
+    "priority": "3",
+    "hosts": [
+      {
+        "hostid": "11174",
+        "host": "DEN-CPD-FW01"
+      }
+    ]
+  }
+]
